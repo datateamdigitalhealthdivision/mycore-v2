@@ -116,6 +116,10 @@ if ($LASTEXITCODE -ne 0) {
 Write-Host 'Checking for duplicate artefacts across migrated and FSH-generated streams...'
 Invoke-PythonScript -ScriptName 'collision-audit.py' -MissingPythonMessage 'Python is required to audit authoring stream collisions.'
 
+# Flat-table downloads (CSV, and Parquet when pyarrow is installed). After SUSHI, before the Publisher.
+Write-Host 'Exporting terminology tables (CSV / Parquet)...'
+Invoke-PythonScript -ScriptName 'export-terminology-tables.py' -MissingPythonMessage 'Python is required to export terminology tables.'
+
 $InputCacheDir = Join-Path $RootDir 'input-cache'
 $PublisherJar = Join-Path $InputCacheDir 'publisher.jar'
 if (-not (Test-Path $PublisherJar)) {
