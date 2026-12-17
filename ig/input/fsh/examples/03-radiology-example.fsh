@@ -11,7 +11,7 @@ Description: "An imaging order carrying both the placer order number and the acc
 * identifier[placerOrder].value = "RAD-2026-330091"
 * identifier[accession].system = "https://id.kkmhub.moh.gov.my/accession/11-10040013"
 * identifier[accession].type = http://terminology.hl7.org/CodeSystem/v2-0203#ACSN
-* identifier[accession].value = "11-10040013-20260824-000731"
+* identifier[accession].value = "F23V000000000731"
 * status = #completed
 * intent = #order
 * code.coding[loinc] = http://loinc.org#42272-5 "XR Chest PA and Lateral"
@@ -43,7 +43,7 @@ Description: "DICOM study metadata published by PACS. Modality comes from the DI
 * identifier[0].value = "urn:oid:1.2.392.200036.9116.2.6.1.48.1215564027.1642148"
 * identifier[1].system = "https://id.kkmhub.moh.gov.my/accession/11-10040013"
 * identifier[1].type = http://terminology.hl7.org/CodeSystem/v2-0203#ACSN
-* identifier[1].value = "11-10040013-20260824-000731"
+* identifier[1].value = "F23V000000000731"
 * status = #available
 * modality = http://dicom.nema.org/resources/ontology/DCM#CR "Computed Radiography"
 * subject = Reference(ExamplePatient)
@@ -69,7 +69,7 @@ Description: "The radiologist's report, linked to the study by accession number.
 * identifier[fillerReport].value = "RADRPT-2026-330091"
 * identifier[accession].system = "https://id.kkmhub.moh.gov.my/accession/11-10040013"
 * identifier[accession].type = http://terminology.hl7.org/CodeSystem/v2-0203#ACSN
-* identifier[accession].value = "11-10040013-20260824-000731"
+* identifier[accession].value = "F23V000000000731"
 * basedOn = Reference(ExampleImagingOrder)
 * status = #final
 * category = http://terminology.hl7.org/CodeSystem/v2-0074#RAD "Radiology"

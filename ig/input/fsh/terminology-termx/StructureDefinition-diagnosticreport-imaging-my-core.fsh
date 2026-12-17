@@ -3,7 +3,7 @@ Parent: DiagnosticReport
 Id: diagnosticreport-imaging-my-core
 Title: "MY Core Radiology Report"
 Description: "The radiologist's report. Narrative plus a rendered form is sufficient for v2.1; structured reporting against RSNA templates and RadElement CDEs is deferred and sits in the annexes."
-* ^version = "2.1.1"
+* ^version = "2.2.0"
 * ^status = #draft
 * identifier 1..* MS
 * identifier ^slicing.discriminator[0].type = #value
@@ -18,6 +18,9 @@ Description: "The radiologist's report. Narrative plus a rendered form is suffic
 * identifier[fillerReport] ^short = "https://id.kkmhub.moh.gov.my/order/{facilityCode}"
 * identifier[accession].system 1..1
 * identifier[accession].type = $V2-0203#ACSN
+* identifier[accession] ^short = "Accession number of the study reported on, exactly as issued by the RIS under the DICOM Data Standard. System is https://id.kkmhub.moh.gov.my/accession/{facilityCode}."
+* identifier[accession].value 1..1
+* identifier[accession] obeys my-core-accession-1 and my-core-accession-2
 * basedOn MS
 * status 1..1 MS
 * category 1..* MS
