@@ -1,0 +1,19 @@
+{
+  "resourceType": "NamingSystem",
+  "id": "accession-number",
+  "name": "MYAccessionNumberNamingSystem",
+  "status": "active",
+  "kind": "identifier",
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "Radiology accession number issued by a facility. The value follows the DICOM Data Standard: the facility accession prefix followed by a 12-digit counter. Each issuing facility has its own namespace: this root followed by \"/\" and the facility code from facility-my-core.",
+  "uniqueId": [
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/accession",
+      "preferred": true
+    }
+  ],
+  "version": "2.1.1",
+  "experimental": false
+}

@@ -4,14 +4,20 @@
   "name": "MYPatientMedicalRecordNumberNamingSystem",
   "status": "active",
   "kind": "identifier",
-  "date": "2026-04-02",
+  "date": "2026-12-17",
   "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
-  "description": "Draft naming system for local patient medical record numbers within the MyEHR publication model.",
+  "description": "Medical record number issued by a facility. Each issuing facility has its own namespace: this root followed by \"/\" and the facility code from facility-my-core.",
   "uniqueId": [
     {
       "type": "uri",
-      "value": "https://id.kkmhub.moh.gov.my/sid/patient-mrn",
+      "value": "https://id.kkmhub.moh.gov.my/patient/mrn",
       "preferred": true
+    },
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/sid/patient-mrn",
+      "preferred": false,
+      "comment": "Address published before MY Core 2.2. Do not use in new data."
     }
   ],
   "version": "2.1.1",

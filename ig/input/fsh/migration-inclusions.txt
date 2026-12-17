@@ -37,10 +37,15 @@ CodeSystem/visit-type-my-core
 CodeSystem/ward-category-my-core
 CodeSystem/ward-class-my-core
 CodeSystem/ward-specialty-my-core
+NamingSystem/accession-number
+NamingSystem/document-id
 NamingSystem/encounter-id
 NamingSystem/my-kad-no
+NamingSystem/order-id
 NamingSystem/organization-id
+NamingSystem/patient-foreign-worker
 NamingSystem/patient-mrn
+NamingSystem/patient-newborn
 NamingSystem/professional-registration-no
 StructureDefinition/address-district-my-core
 StructureDefinition/ethnic-my-core
