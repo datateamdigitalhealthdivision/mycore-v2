@@ -1,0 +1,1616 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "monitoring-order-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/monitoring-order-my-core",
+  "version": "2.2.0",
+  "name": "MonitoringOrderMyCore",
+  "title": "Monitoring Orders (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "National list of monitoring orders: observations and charts ordered for a patient. PROVISIONAL. Harmonised from the order catalogues of three MOH hospitals (Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh), as exported from their hospital information system and received on 16 December 2026. Items were merged only when their descriptions were identical apart from case, spacing and punctuation; spelling is as received. The list has not yet been reviewed by the content team, is not bound by any profile in MY Core 2.2, and its codes may be merged or withdrawn before it is made final. The source of every code is mappings/hospital-order-catalogue-merge.csv.",
+  "caseSensitive": true,
+  "valueSet": "https://standards.moh.gov.my/fhir/my-core/ValueSet/monitoring-order-my-core",
+  "content": "complete",
+  "count": 145,
+  "property": [
+    {
+      "code": "reportedBy",
+      "description": "Facility code (facility-my-core) of a hospital whose order catalogue carries this item.",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "MONIT-0001",
+      "display": "Acapella Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0002",
+      "display": "Addt. Run Of C. Media",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0003",
+      "display": "Airway Pressure Cuff Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0004",
+      "display": "Airway Pressure Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0005",
+      "display": "Alvarado Appendicitis Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0006",
+      "display": "Amblyopia Treatment Progession Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0007",
+      "display": "Anaesthetic Gas Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0008",
+      "display": "Analysis Blood Gas",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0009",
+      "display": "Anorectal Anomaly Check List",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0010",
+      "display": "Ante Natal Visit Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0011",
+      "display": "Anti Coagulant Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0012",
+      "display": "Anti-epileptic Drug Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0013",
+      "display": "Antropometry Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0014",
+      "display": "Art Follicular Tracking Details",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0015",
+      "display": "Automated External Defibrillation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0016",
+      "display": "Baby Observation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0017",
+      "display": "Bladder Diary",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0018",
+      "display": "Blood Preassure Dystolic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0019",
+      "display": "Blood Preassure Systolic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0020",
+      "display": "Blood Pressure Monitoring (Non Invasive)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0021",
+      "display": "Burns Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0022",
+      "display": "Capnography",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0023",
+      "display": "Cara Penyusuan Bayi Baru Lahir / Newborn Breastfeeding Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0024",
+      "display": "Cardiac Output Monitoring PAP",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0025",
+      "display": "Cardiac Output Monitoring PICCO",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0026",
+      "display": "Cardiac Rehab Exercise Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0027",
+      "display": "Cardiotocograph - External",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0028",
+      "display": "Cardiotocograph - Internal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0029",
+      "display": "Cardiotocography - External",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0030",
+      "display": "Cardiotocography - Internal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0031",
+      "display": "Care Management For Patient in NCPAP",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0032",
+      "display": "Care Of Tracheostomy Tube Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0033",
+      "display": "Carta Pemerhatian CPAP / BIPAP",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0034",
+      "display": "Cerebral Function Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0035",
+      "display": "Circulation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0036",
+      "display": "Continuous Glucose Monitoring System",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0037",
+      "display": "CPAP BiPAP Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0038",
+      "display": "Cryotherapy Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0039",
+      "display": "CSF / Subdural Drainage Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0040",
+      "display": "CSF Tapping",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0041",
+      "display": "Defibrillation Charge Battery Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0042",
+      "display": "Dengue Spin PCV & Observation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0043",
+      "display": "Dengue Spin PCV And Observation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0044",
+      "display": "Dextrose Stix Monitoring Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0045",
+      "display": "Diabetic Clinic Monitoring Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0046",
+      "display": "Digoxin Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0047",
+      "display": "Drain Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0048",
+      "display": "Eclampsia Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0049",
+      "display": "Epidural Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0050",
+      "display": "Epileptic Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0051",
+      "display": "ESP - Stress Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0052",
+      "display": "Ett Cuff Pressure Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0053",
+      "display": "External Lumbar Drainage Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0054",
+      "display": "External Ventricular Drainage Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0055",
+      "display": "Feeding Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0056",
+      "display": "Fetal Heart Recording At Second Stage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0057",
+      "display": "Fetal Kick Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0058",
+      "display": "Fits Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0059",
+      "display": "Flap Monitoring Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0060",
+      "display": "Gastric Aspirate Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0061",
+      "display": "Gastric Tonometry",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0062",
+      "display": "Gauze, Gamgee Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0063",
+      "display": "GDM Monitoring Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0064",
+      "display": "Glasgow Coma Scale",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0065",
+      "display": "Glassgow Coma Scale",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0066",
+      "display": "Glaucoma Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0067",
+      "display": "Growth Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0068",
+      "display": "Haemoptysis/Haematemesis",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0069",
+      "display": "Hand Foot And Mouth Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0070",
+      "display": "Head Circumference Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0071",
+      "display": "Height Weight Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0072",
+      "display": "Heparin Infusion Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0073",
+      "display": "High Frequency Jet Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0074",
+      "display": "High Frequency Occilation Ventilation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0075",
+      "display": "High Frequency Ventilation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0076",
+      "display": "Hirschsprungs Disease Check List",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0077",
+      "display": "ICL Procedure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0078",
+      "display": "Implantable Cardioverter Device (ICD) Check At Clinic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0079",
+      "display": "Intake And Output Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0080",
+      "display": "Intensive Care Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0081",
+      "display": "Internal Jugular Bulb Oximetry",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0082",
+      "display": "Intra Abdominal Pressure Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0083",
+      "display": "Intra-Aortic Balloon Pump",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0084",
+      "display": "Intracranial Pressure Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0085",
+      "display": "Invasive Blood Pressure Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0086",
+      "display": "Invasive Cardiac Output Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0087",
+      "display": "Isoket Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0088",
+      "display": "Jagaan Postnatal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0089",
+      "display": "Keputusan BSP / Disbetic Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0090",
+      "display": "KOHE Rental/Day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0091",
+      "display": "KOHE System Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0092",
+      "display": "Labour Progress Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0093",
+      "display": "Lung Function Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0094",
+      "display": "Mestrual Calendar",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0095",
+      "display": "Neonatal aEEG",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0096",
+      "display": "Neonatal Hypothermia Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0097",
+      "display": "Neonatal Hypothermia Rewarming",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0098",
+      "display": "Neonatal Immediate Care Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0099",
+      "display": "Nephrotic Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0100",
+      "display": "Neurological Observation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0101",
+      "display": "Neurosurgical Observation Chart 1 - Below 5 Years Old",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0102",
+      "display": "Neurosurgical Observation Chart 2 - 5 Years Old And Above",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0103",
+      "display": "Nitrous Oxide Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0104",
+      "display": "Non Ambulatory Patient And Incident Of Pressure Injury",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0105",
+      "display": "Non Invasive Cardiac Output Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0106",
+      "display": "Obesity Clinic Initial Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0107",
+      "display": "Obesity Clinic Questionnaire Charting",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0108",
+      "display": "Observation Chart For Ante Natal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0109",
+      "display": "Observation Chart For Post Natal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0110",
+      "display": "Pad Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0111",
+      "display": "Paed Gen Observation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0112",
+      "display": "Paed IV Drip Intake Output Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0113",
+      "display": "Peak Flow Meter Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0114",
+      "display": "Pediatric Glasgow Coma Scale",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0115",
+      "display": "Pemantauan Pemasangan Sensor Pulse Oxymeter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0116",
+      "display": "Peripheral Nerve Stimulator",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0117",
+      "display": "Peritional Dialysis Observation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0118",
+      "display": "Positioning Chart For Non Ambulatory Patients",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0119",
+      "display": "Post Renal Biopsy Vital Sign Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0120",
+      "display": "Programmable Shunt Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0121",
+      "display": "Pulmonary Capillary Wedge Pressure Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0122",
+      "display": "Pulse",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0123",
+      "display": "Pulse Oxymeterv Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0124",
+      "display": "Renal Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0125",
+      "display": "Respiration",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0126",
+      "display": "Rhythm Card Rental (Per day)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0127",
+      "display": "Rhythm Card System Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0128",
+      "display": "Risk Factor Profile Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0129",
+      "display": "Sliding Scale",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0130",
+      "display": "Stool Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0131",
+      "display": "Subsequent Hours Charge For GA",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0132",
+      "display": "Subsequent Hours Charge For PCS Adult",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0133",
+      "display": "Temperature",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0134",
+      "display": "Time Contraction",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0135",
+      "display": "Turning Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0136",
+      "display": "Type Name Of Procedure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0137",
+      "display": "Urine Dip Test Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0138",
+      "display": "Urine Monitoring Hourly",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0139",
+      "display": "Urine Output Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0140",
+      "display": "Ventricular Tapping Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0141",
+      "display": "Vital Sign Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0142",
+      "display": "Vital Signs Chart OLD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0143",
+      "display": "Vital Signs OLD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0144",
+      "display": "Vomit Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MONIT-0145",
+      "display": "Weight and Medication Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    }
+  ]
+}
