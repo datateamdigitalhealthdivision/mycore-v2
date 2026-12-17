@@ -6,7 +6,7 @@
     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h2>CodeSystemDrugDoseForm (MY Core)</h2><tt>https://standards.moh.gov.my/fhir/my-core/CodeSystem/drug-dose-form-my-core</tt><p>Drug Dose Form</p></div>"
   },
   "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/drug-dose-form-my-core",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "name": "CodeSystemDrugDoseFormMyCore",
   "title": "Drug Dose Form",
   "status": "active",

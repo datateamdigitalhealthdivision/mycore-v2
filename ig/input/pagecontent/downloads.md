@@ -25,29 +25,28 @@ Implementation partners should be able to obtain:
 
 The canonical root for this guide is `https://standards.moh.gov.my/fhir/my-core`. During the current GitHub Pages phase, the rendered HTML site is a draft publication route and does not replace the canonical URLs embedded in the artefacts.
 
-## Terminology published by this guide
+## Terminology downloads
 
-Every artefact below links to its own page, where the full content is browsable and downloadable as JSON or XML. All of it is also in the [package download](https://github.com/datateamdigitalhealthdivision/mycore-v2/releases).
+{% include terminology-table-downloads.md %}
 
-| Artefact | Concepts | Terms |
+## Terminology available on request
+
+Three terminologies used by MY Core are not published in this guide. Each can be requested.
+
+| Terminology | Owner | In this guide |
 |---|---|---|
-| [pathology-orderable-my-core](CodeSystem-pathology-orderable-my-core.html) | 2,934 | Open |
-| [pathology-panel-my-core](CodeSystem-pathology-panel-my-core.html) | 291 | Open |
-| [pathology-local-code-my-core](CodeSystem-pathology-local-code-my-core.html) | 1,398 | Open |
-| [smrp-workload-my-core](CodeSystem-smrp-workload-my-core.html) | 78 | Open |
-| [pathology-orderable-to-loinc](ConceptMap-pathology-orderable-to-loinc.html) | 1,536 mappings | LOINC licence, attribution required |
-| [pathology-orderable-to-local-code](ConceptMap-pathology-orderable-to-local-code.html) | 1,398 mappings | Open |
-| [imaging-my-core](CodeSystem-imaging-my-core.html) | 762 | Open |
-| [imaging-region-my-core](CodeSystem-imaging-region-my-core.html) | 110 | Open |
-| Local demographic and administrative code systems - see the [Artefact Index](artifacts.html) | ~440 | Open |
+| **SNOMED CT** | SNOMED International. The National Release Centre is the Health Informatics Centre, Planning Division, MOH | Referenced by URL. No content published |
+| **ICD-11 MMS** | World Health Organization | Referenced by URL. No content published |
+| **Malaysian Drug Code (MDC)** | Ministry of Health Malaysia | Named as a code system with no content. The codes are not published |
+
+To request any of them, write to **<datadigitalph@moh.gov.my>**.
 
 ## Terminology referenced but not redistributed here
 
 | Terminology | How to obtain it |
 |---|---|
-| **SNOMED CT International Edition** | Malaysia has been a SNOMED International Member since December 2012. The National Release Centre is the Health Informatics Centre, Planning Division, MOH. There is no licence fee for use in a Member country - any organisation operating in Malaysia, public or private, registers with the NRC. This guide publishes intensional value sets only; RF2 files come from HIC. |
 | **LOINC** | Freely available from Regenstrief under the LOINC licence, with attribution. This guide enumerates LOINC codes in value sets and concept maps; it does not redistribute or modify the LOINC table. |
-| **ICD-11 MMS** | WHO, under CC BY-ND 3.0 IGO. Referenced by canonical URL; no derivative code system is created. |
+| **WHO ATC** | WHO Collaborating Centre for Drug Statistics Methodology. Referenced by canonical URL. |
 | **ICD-10** | WHO licence terms apply. Referenced as a naming system for casemix continuity only. |
 | **RadLex** | RSNA, free to use with attribution. |
 | **DICOM** | NEMA PS3.16. Referenced by canonical URL. |

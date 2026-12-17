@@ -6,7 +6,7 @@
     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h2>CodeSystemPhisRoute (MY Core)</h2><tt>https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-route-my-core</tt><p>Phis Route</p></div>"
   },
   "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-route-my-core",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "name": "CodeSystemPhisRouteMyCore",
   "title": "PhIS Route Of Administration",
   "status": "active",

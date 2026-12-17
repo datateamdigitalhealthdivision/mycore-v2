@@ -6,7 +6,7 @@
     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h2>CodeSystemPhisUom (MY Core)</h2><tt>https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-uom-my-core</tt><p>Occupational Sector</p></div>"
   },
   "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-uom-my-core",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "name": "CodeSystemPhisUomMyCore",
   "title": "PhIS Unit Of Measure",
   "status": "active",

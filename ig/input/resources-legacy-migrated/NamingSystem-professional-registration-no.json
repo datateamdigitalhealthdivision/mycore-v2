@@ -20,6 +20,6 @@
       "comment": "Address published before MY Core 2.2. Do not use in new data."
     }
   ],
-  "version": "2.1.1",
+  "version": "2.2.0",
   "experimental": false
 }

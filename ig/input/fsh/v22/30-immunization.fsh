@@ -7,7 +7,7 @@
 //                              Built directly on WHO's draft profile.
 //
 // WHO's ICVP profile accepts only vaccines of an ICVP vaccine type (yellow fever
-// and poliomyelitis in WHO's 0.3.0 draft) that carry a product identifier from the
+// and poliomyelitis in WHO's 0.2.0 release) that carry a product identifier from the
 // WHO prequalification catalogue. It cannot hold an ordinary vaccination, which is
 // why the general profile exists alongside it.
 
@@ -71,7 +71,7 @@ Profile: MyCoreImmunizationIcvp
 Parent: $WHO-ICVP-IMMUNIZATION
 Id: immunization-icvp-my-core
 Title: "MY Core ICVP Vaccination"
-Description: "A vaccination that can back a WHO International Certificate of Vaccination or Prophylaxis (ICVP). PROVISIONAL. Built directly on the WHO SMART ICVP profile 'DVC - WHO ICVP Immunization for IPS' (smart.who.int.icvp 0.3.0), which WHO publishes as a draft: when WHO changes it, this profile and every system built on it change with it. WHO's profile requires a vaccine of an ICVP vaccine type and a product identifier from the WHO prequalification catalogue. MY Core adds what the certificate needs and WHO's vaccination record leaves optional: the batch number, the manufacturer, the person or facility that gave the vaccine and the disease targeted. WHO fixes the patient reference to the IPS Patient profile; a MY Core Patient that carries a name and a date of birth satisfies both."
+Description: "A vaccination that can back a WHO International Certificate of Vaccination or Prophylaxis (ICVP). PROVISIONAL. Built directly on the WHO SMART ICVP profile 'DVC - WHO ICVP Immunization for IPS' (smart.who.int.icvp 0.2.0), which WHO publishes as a draft: when WHO changes it, this profile and every system built on it change with it. WHO's profile requires a vaccine of an ICVP vaccine type and a product identifier from the WHO prequalification catalogue. MY Core adds what the certificate needs and WHO's vaccination record leaves optional: the batch number, the manufacturer, the person or facility that gave the vaccine and the disease targeted. WHO fixes the patient reference to the IPS Patient profile; a MY Core Patient that carries a name and a date of birth satisfies both."
 * ^version = "2.2.0"
 * ^status = #draft
 * insert MyCoreImmunizationCommon

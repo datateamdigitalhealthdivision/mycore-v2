@@ -1,6 +1,8 @@
 # Malaysian National MY Core Implementation Guide
 
-Version 2.1 scopes this guide to three use cases: **ADT and discharge summary**, **laboratory reports** including the EMR to LIS integration, and **radiology reports** including the EMR to RIS/PACS integration. It publishes the national terminology those use cases bind to.
+This guide covers three use cases: **ADT and clinical summary**, **laboratory reports** including the EMR to LIS integration, and **radiology reports** including the EMR to RIS/PACS integration. It publishes the national terminology those use cases bind to.
+
+Version 2.2 adds a clinical summary with every section of the International Patient Summary, medication and vaccination profiles, a DICOM data standard, and terminology downloads as CSV and Parquet.
 
 This is the computable FHIR R4 core of the national MY Core repository, for implementation partners, integrators, testers and governance stakeholders who need a coherent national baseline to build and exchange against.
 
@@ -11,10 +13,20 @@ For implementation, read in this order:
 1. [Use Cases](use-cases-v21.html) — what this release covers and what it excludes
 2. [Examples](examples.html) — three worked chains, end to end
 3. [Capability Statements](capability-statements.html) — the actor your system is, and what it must support
-4. [Profiles And Extensions](profile-families.html) — the thirty profiles, grouped into a shared spine and one group per use case
+4. [Profiles And Extensions](profile-families.html) — the thirty-five profiles, grouped into a shared spine, one group per use case, medication and vaccination, and consent
 5. [Terminology Index](terminology-index.html) — every standard the guide uses, with download links for all national terminology
 
 For review, start with the [Reviewer Guide](reviewer-guide.html).
+
+## New in 2.2
+
+- [Clinical Summary](clinical-summary.html) — one document for every kind of summary, with all sections of the International Patient Summary
+- [Medication](medication.html) — the drug and the prescription, and the Malaysian Drug Code
+- [Vaccination And ICVP](vaccination-and-icvp.html) — vaccination records, and the record behind a WHO international certificate
+- [DICOM Data Standard](dicom-data-standard.html) — how image headers are written, including the accession number
+- [Consent And Patient Access](consent-and-patient-access.html) — provisional building blocks
+- [Downloads](downloads.html) — every terminology as JSON, XML, CSV and Parquet
+- [Change Log](change-log.html) — what a system built on 2.1.1 must change
 
 Before building, read the [Conformance Model](conformance-model.html) for what Must Support obliges, and [Endpoints And Publication Model](endpoints-and-publication-model.html) for the separation of publication and runtime.
 
@@ -22,12 +34,12 @@ Before building, read the [Conformance Model](conformance-model.html) for what M
 
 | | |
 |---|---|
-| Resource profiles | 30, in four groups — spine, ADT, laboratory, radiology |
+| Resource profiles | 35, in six groups — spine, ADT, laboratory, radiology, medication and vaccination, consent |
 | Extensions | 5 |
-| Code systems | 37, carrying 10,274 concepts |
-| Value sets | 320, including 291 pathology panel lists |
-| Concept maps | 4 |
-| Worked examples | 17, across three complete chains |
+| Code systems | 49, carrying 14,462 concepts |
+| Value sets | 343, including 291 pathology panel lists |
+| Concept maps | 11 |
+| Worked examples | 27, across three complete chains and the 2.2 additions |
 
 Everything downloads as a FHIR package from [Downloads](downloads.html), or artefact by artefact from the [Terminology Index](terminology-index.html) and the [Artefact Index](artifacts.html).
 
@@ -43,6 +55,6 @@ This guide is the computable publication core of a single repository that also h
 
 ## Status
 
-Version 2.1 is published for vendor and provider review ahead of national adoption. Items set by national policy are marked `PROVISIONAL` where they appear and should be held in configuration.
+Version 2.2 is published for vendor and provider review ahead of national adoption. Items set by national policy are marked `PROVISIONAL` where they appear and should be held in configuration.
 
-Changes since v2.0 are in the [Change Log](change-log.html). Licence terms, including third-party terminology, are in [Licence And Legal](licence-and-legal.html).
+Changes since 2.1 are in the [Change Log](change-log.html). Licence terms, including third-party terminology, are in [Licence And Legal](licence-and-legal.html).

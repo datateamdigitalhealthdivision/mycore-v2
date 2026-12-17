@@ -1,8 +1,10 @@
 # Profile Families
 
-Version 2.1 publishes **30 profiles** in four groups: a shared spine, and one group for each of the three use cases. Nothing else is profiled. Where a resource is not listed here, this guide places no Malaysian constraint on it and implementers use base FHIR R4.
+Version 2.2 publishes **35 profiles** in six groups: a shared spine, one group for each of the three use cases, a medication and vaccination group, and consent. Nothing else is profiled. Where a resource is not listed here, this guide places no Malaysian constraint on it and implementers use base FHIR R4.
 
 The spine carries identity, place and the document envelope. Each use-case group adds what that integration requires on top of it. A vendor building only the laboratory integration reads the spine and the laboratory group.
+
+New in 2.2: the medication and vaccination group, the consent profile, and the widening of the ADT note into the [Clinical Summary](clinical-summary.html).
 
 ## How to read a profile page
 
@@ -59,17 +61,36 @@ Identity, place, workforce and the document envelope. Every use case depends on 
 
 ## ADT — 5 profiles
 
-The ADT use case is a clinical document. The discharge note is a `Composition` inside a document `Bundle`, with LOINC section codes throughout.
+The ADT use case is a clinical document. The summary is a `Composition` inside a document `Bundle`, with LOINC section codes throughout. From 2.2 the same profile carries every kind of summary; see [Clinical Summary](clinical-summary.html).
 
 | Profile | Base resource | What it constrains |
 |---|---|---|
-| [MY Core ADT Note](StructureDefinition-composition-adt-my-core.html) | `Composition` | Discharge summary as LOINC 18842-5; ten LOINC-coded sections covering admission and discharge diagnosis, hospital course, medications, allergies, past history, procedures, results, instructions and plan |
+| [MY Core Clinical Summary](StructureDefinition-composition-adt-my-core.html) | `Composition` | One document for every kind of summary, the kind given in `type`: discharge summary, transfer summary, admission note, encounter summary, patient summary. Twenty LOINC-coded sections: the sixteen sections of the International Patient Summary and four hospital-stay sections. Problems, allergies and medications are compulsory. Called MY Core ADT Note until 2.1.1; the identifier is unchanged |
 | [MY Core Admitted Encounter](StructureDefinition-encounter-admission-my-core.html) | `MyCoreEncounter` | Admission source bound to HL7 admit-source; discharge disposition bound to the national list, with a ConceptMap published to HL7 Terminology |
 | [MY Core AllergyIntolerance](StructureDefinition-allergyintolerance-my-core.html) | `AllergyIntolerance` | The allergies section of the note |
-| [MY Core Medication Statement](StructureDefinition-medicationstatement-my-core.html) | `MedicationStatement` | The medications section of the note. What the patient is on, not a prescribing workflow |
+| [MY Core Medication Statement](StructureDefinition-medicationstatement-my-core.html) | `MedicationStatement` | A medicine the patient is on. From 2.2 the medicine may be a reference to a [MY Core Medication](StructureDefinition-medication-my-core.html) |
 | [MY Core Vital Sign](StructureDefinition-observation-vitals-my-core.html) | FHIR `vitalsigns` | Vital signs, derived from the international vital-signs profile |
 
 All 21 PERDS2015 discharge fields map into this structure, with no local extensions beyond ethnicity, religion and district.
+
+## Medication and vaccination — 4 profiles
+
+New in 2.2. See [Medication](medication.html) and [Vaccination and ICVP](vaccination-and-icvp.html).
+
+| Profile | Base resource | What it constrains |
+|---|---|---|
+| [MY Core Medication](StructureDefinition-medication-my-core.html) | `Medication` | The drug. Code sliced into the Malaysian Drug Code, WHO ATC and SNOMED CT, none individually mandatory; text mandatory; dose form bound to the national list |
+| [MY Core Prescription](StructureDefinition-medicationrequest-my-core.html) | `MedicationRequest` | One drug ordered for one patient. Mandatory prescription number, prescriber, date and dose instruction; frequency and route bound to the PhIS lists |
+| [MY Core Vaccination](StructureDefinition-immunization-my-core.html) | `Immunization` | Any vaccination. Vaccine code sliced into the Malaysian Drug Code, WHO ATC, ICD-11 and SNOMED CT; text and date mandatory |
+| [MY Core ICVP Vaccination](StructureDefinition-immunization-icvp-my-core.html) | WHO `Immunization-uv-ips-ICVP` | **PROVISIONAL.** A vaccination that can back a WHO international certificate. Built on WHO's draft profile; batch number, manufacturer, performer and target disease mandatory |
+
+## Consent — 1 profile
+
+New in 2.2 and **PROVISIONAL**. See [Consent and Patient Access](consent-and-patient-access.html).
+
+| Profile | Base resource | What it constrains |
+|---|---|---|
+| [MY Core Consent](StructureDefinition-consent-my-core.html) | `Consent` | A record that a patient permitted or refused the sharing of their information. It records the decision and sets no policy |
 
 ## Laboratory — 5 profiles
 
@@ -83,7 +104,7 @@ Order to specimen to result to report, plus the task that carries fulfilment sta
 | [MY Core Laboratory Report](StructureDefinition-diagnosticreport-lab-my-core.html) | `DiagnosticReport` | Mandatory filler report identifier; category bound to HL7 v2 table 0074; code sliced the same way as the order, so an order and its report carry matching codes; the rendered report travels alongside the structured results |
 | [MY Core Laboratory Task](StructureDefinition-task-lab-my-core.html) | `Task` | Business status bound to the national laboratory task-status list |
 
-Every one of the 2,934 orderable tests carries a national code. 1,536 of them also carry a LOINC code, and the remaining 1,398 carry an MOH interim code until LOINC issues one, so there is no test without a code. An order placed as a panel carries the national panel code in place of a test code, with LOINC alongside where a mapping exists. **A missing LOINC mapping is not a conformance failure.**
+Every one of the 2,934 orderable tests carries a national code. 1,537 of them also carry a LOINC code, and 1,398 carry an MOH interim code until LOINC issues one, so there is no test without a code. An order placed as a panel carries the national panel code in place of a test code, with LOINC alongside where a mapping exists. **A missing LOINC mapping is not a conformance failure.**
 
 ## Radiology — 8 profiles
 
@@ -93,7 +114,7 @@ Radiology procedures bind to the LOINC/RSNA Radiology Playbook and body site bin
 
 | Profile | Base resource | What it constrains |
 |---|---|---|
-| [MY Core Imaging Order](StructureDefinition-servicerequest-imaging-my-core.html) | `ServiceRequest` | Mandatory placer order identifier; accession number optional in v2.1; procedure code sliced into the LOINC/RSNA Radiology Playbook and an optional national imaging code; body site bound to RadLex anatomy |
+| [MY Core Imaging Order](StructureDefinition-servicerequest-imaging-my-core.html) | `ServiceRequest` | Mandatory placer order identifier; accession number optional, and when sent it is 16 characters or fewer in the national format; procedure code sliced into the LOINC/RSNA Radiology Playbook and an optional national imaging code; body site bound to RadLex anatomy |
 | [MY Core Imaging Task](StructureDefinition-task-imaging-my-core.html) | `Task` | Fulfilment state between the EMR and the RIS |
 | [MY Core Imaging Study](StructureDefinition-imagingstudy-my-core.html) | `ImagingStudy` | Study Instance UID as a `urn:oid` plus the accession number; procedure code bound to the LOINC/RSNA Radiology Playbook; series body site bound to RadLex anatomy; modality carries the DICOM CID 29 binding from base FHIR R4 |
 | [MY Core DICOMweb Endpoint](StructureDefinition-endpoint-dicomweb-my-core.html) | `Endpoint` | The DICOMweb service base URL, with QIDO-RS, WADO-RS and STOW-RS paths relative to it |
@@ -102,21 +123,23 @@ Radiology procedures bind to the LOINC/RSNA Radiology Playbook and body site bin
 | [MY Core MHD SubmissionSet](StructureDefinition-list-mhd-submissionset-my-core.html) | `List` | **Annex.** IHE Mobile access to Health Documents, for document-sharing deployments |
 | [MY Core AuditEvent](StructureDefinition-auditevent-my-core.html) | `AuditEvent` | **Annex.** IHE Basic Audit Log Patterns |
 
-The accession number is the join between the EMR, the RIS and the PACS. Its minting authority and format are set by national policy, so the profile publishes the identifier slice and leaves the format to configuration.
+The accession number is the join between the EMR, the RIS and the PACS. From 2.2 its format is set by the [DICOM Data Standard](dicom-data-standard.html): the facility's four-character accession prefix followed by a 12-digit counter, 16 characters in all.
 
 ## Actors
 
-Six `CapabilityStatement` resources describe the system roles:
+Eight `CapabilityStatement` resources describe the system roles:
 
-- EMR as ADT Document Source
+- EMR as Summary Document Source
 - EMR as Order Placer
 - LIS as Result Producer
 - RIS as Workflow Manager
 - PACS or VNA as Metadata Publisher
+- Vaccination Record Source, new in 2.2
+- Personal Health Record, new in 2.2 and PROVISIONAL
 - MyEHR National Repository
 
 A vendor claiming conformance claims it as one or more of these actors. That is the unit the conformance tests are written against.
 
 ## What is not profiled
 
-Medication prescribing and dispensing, immunisation, appointments and scheduling, care plans, consent, financial resources, questionnaires, and the maternal and child health programme content carried by the v2.0 line. These sit outside the three use cases this release commits to. Some return in a later release, driven by a named integration.
+Medication dispensing and administration, appointments and scheduling, care plans, financial resources, questionnaires, and the maternal and child health programme content carried by the v2.0 line. These sit outside what this release commits to. Some return in a later release, driven by a named integration.
