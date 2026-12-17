@@ -43,7 +43,7 @@ An EMR places a full blood count order on the laboratory information system; the
 
 **What to look at.** A full blood count is ordered as one thing and resulted as many. The order and the report carry the national panel code `H-P1` with LOINC `58410-2` alongside it. The panel Observation carries no value of its own; the measured analytes hang off `hasMember`.
 
-Compare the four analytes. Haematocrit, white cells and platelets each carry a national code and a LOINC code side by side. **Haemoglobin carries the national code alone**, because the published ConceptMap has no LOINC mapping for `H-T187` — twenty-five of the other twenty-six panel members do have one, so that gap looks like a missing row in the source mapping rather than a decision. It is on the review agenda, and it is also the clearest possible demonstration that a missing LOINC mapping is not a conformance failure.
+Compare the four analytes. Each carries a national code and a LOINC code side by side. Haemoglobin (`H-T187`) had no LOINC mapping before 2.2; this release adds `718-7`, marked *wider* because that code does not specify the method. **A missing LOINC mapping is not a conformance failure**: 1,397 orderables still have none, and an analyte that carries its national code alone is conformant.
 
 ## Radiology
 

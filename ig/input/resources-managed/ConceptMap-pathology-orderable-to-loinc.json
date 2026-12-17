@@ -2,13 +2,13 @@
   "resourceType": "ConceptMap",
   "id": "pathology-orderable-to-loinc",
   "url": "https://standards.moh.gov.my/fhir/my-core/ConceptMap/pathology-orderable-to-loinc",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "PathologyOrderableToLoinc",
   "title": "Malaysian Pathology Catalogue - Orderable to LOINC",
   "status": "draft",
   "experimental": false,
   "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
-  "description": "Maps the Malaysian Pathology Catalogue to LOINC. 1,536 of the 2,934 orderable tests are covered; mapping of the remainder is in progress. Vendors send the national code and, where a mapping exists, the LOINC code alongside it.",
+  "description": "Maps the Malaysian Pathology Catalogue to LOINC. 1,537 of the 2,934 orderable tests are covered; mapping of the remainder is in progress. Vendors send the national code and, where a mapping exists, the LOINC code alongside it. Two mappings (C-T655 HbA1c, C-T150 Urea) are under pathologist review and carry a comment.",
   "sourceUri": "https://standards.moh.gov.my/fhir/my-core/ValueSet/pathology-orderable-my-core",
   "group": [
     {
@@ -5890,8 +5890,9 @@
           "display": "Fasting Glucose",
           "target": [
             {
-              "code": "60017-1",
-              "equivalence": "equivalent"
+              "code": "14771-0",
+              "equivalence": "equivalent",
+              "comment": "Corrected in 2.2 (issue #39). Previously 60017-1, which is lactate dehydrogenase in body fluid."
             }
           ]
         },
@@ -7101,7 +7102,8 @@
           "target": [
             {
               "code": "59261-8",
-              "equivalence": "equivalent"
+              "equivalence": "equivalent",
+              "comment": "Under pathologist review (issue #39). The catalogue reports HbA1c in %, while 59261-8 is the IFCC code reported in mmol/mol; 4548-4 is the code reported in %. Mapping unchanged pending the pathology catalogue owners."
             }
           ]
         },
@@ -7362,6 +7364,17 @@
             {
               "code": "41654-5",
               "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "H-T187",
+          "display": "Hemoglobin",
+          "target": [
+            {
+              "code": "718-7",
+              "equivalence": "wider",
+              "comment": "Added in 2.2 (issue #39). 718-7 does not specify a method; the catalogue records automated count and holds interim code H-Temp L275 pending a LOINC request."
             }
           ]
         },
@@ -14621,7 +14634,8 @@
           "target": [
             {
               "code": "14937-7",
-              "equivalence": "equivalent"
+              "equivalence": "equivalent",
+              "comment": "Under pathologist review (issue #39). 14937-7 is urea nitrogen; 22664-7 is urea [Moles/volume] in Serum or Plasma. Mapping unchanged pending the pathology catalogue owners."
             }
           ]
         },
