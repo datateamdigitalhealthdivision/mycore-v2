@@ -72,6 +72,32 @@ def write_cs(path, header, concepts):
 def norm(s):
     return re.sub(r'\s+', ' ', (s or '').replace('\n', ' ')).strip()
 
+def norm_code(s):
+    # A facility code never contains white space. The register has six codes with a stray
+    # space or line break in or around them (for example '31-\n16010011D'); remove it.
+    return re.sub(r'\s+', '', s or '')
+
+# A register code is two digits, a hyphen and eight digits, with a trailing D for a dental
+# clinic housed in another facility. A row whose code has any other shape is not added.
+CODE_SHAPE = re.compile(r'\d{2}-\d{8}D?')
+
+# Register codes that are the permanent code of a facility MY Core carried under a
+# provisional code. The provisional code is retired and points to the permanent one.
+# Evidence: same facility name and same state; the provisional code is not in the register.
+PERMANENT_FOR_PROVISIONAL = {
+    '11-10010023': 'PROV-000002',   # Pusat Kawalan Kusta Negara (issue #37)
+    '21-01021182': 'PROV-000023',   # Klinik Kesihatan Taman Cendana (found in the 2.2 duplicate check)
+}
+
+# Added, because the register lists them, but each has the same name and state as a code
+# MY Core already carries that the register does not list. Needs a ruling from the register owner.
+POSSIBLE_DUPLICATE = {
+    '21-10010288': '21-10060288',   # Klinik Komuniti Bandar Tasik Puteri
+}
+
+# Register rows that are not added, with the reason.
+NOT_ADDED = ROOT / 'mappings/facility-register-rows-not-added.csv'
+
 def slug(s):
     s = norm(s).lower()
     s = s.replace('(kkia)', '').replace('(standalone)', 'standalone').replace('(pusat pergigian sekolah)', '')
@@ -123,7 +149,7 @@ def main():
     th, types = read_cs(type_path)
     _, dist = read_cs(TX / 'CodeSystem-district-my-core.fsh')
     rows = list(csv.DictReader(open(REGISTER, encoding='utf-8-sig', newline='')))
-    reg = {norm(r['KOD_FASILITI']): r for r in rows}
+    reg = {norm_code(r['KOD_FASILITI']): r for r in rows}
 
     by_state_display = collections.defaultdict(dict); per_state = collections.defaultdict(list)
     for code, d in dist.items():
@@ -156,14 +182,19 @@ def main():
         if len(per_state[st]) == 1: return per_state[st][0], 'state has a single district'
         return '', 'left absent: register label not resolved to a district code'
 
-    audit, new_types = [], collections.OrderedDict()
+    audit, new_types, not_added = [], collections.OrderedDict(), []
     added = 0
     for code in sorted(reg):
         if code in fac: continue
         r = reg[code]
+        if not CODE_SHAPE.fullmatch(code):
+            not_added.append({'register_code': code, 'register_name': norm(r['NAMA']), 'register_state': norm(r['NEGERI']), 'register_district': norm(r['DAERAH']),
+                              'register_type': norm(r['JENIS_FASILITI']), 'reason': 'code is not two digits, a hyphen and eight digits (optionally followed by D)'})
+            continue
         st, st_how = resolve_state(r)
-        if code == '11-10010023' and 'PROV-000002' in fac:      # same facility as the provisional code
-            dcode = fac['PROV-000002']['props'].get('district', ('', ''))[1].lstrip('#'); d_how = 'carried over from PROV-000002 (same facility)'
+        prov = PERMANENT_FOR_PROVISIONAL.get(code)
+        if prov and prov in fac:      # same facility as the provisional code
+            dcode = fac[prov]['props'].get('district', ('', ''))[1].lstrip('#'); d_how = f'carried over from {prov} (same facility)'
         else:
             dcode, d_how = resolve_district(st, r)
         jenis = norm(r['JENIS_FASILITI']).upper()
@@ -181,11 +212,14 @@ def main():
         added += 1
         audit.append({'code': code, 'display': norm(r['NAMA']), 'register_subsector': norm(r['SUBSEKTOR']), 'register_category': norm(r['KATEGORI_FASILITI']),
                       'register_type': norm(r['JENIS_FASILITI']), 'facility_type': tcode, 'register_state': norm(r['NEGERI']), 'state': st, 'state_method': st_how,
-                      'register_district': norm(r['DAERAH']), 'district': dcode, 'district_method': d_how})
+                      'register_district': norm(r['DAERAH']), 'district': dcode, 'district_method': d_how,
+                      'note': (f'permanent code for {prov}, which is retired' if prov else
+                               f'possible duplicate of {POSSIBLE_DUPLICATE[code]}: same name and state, and that code is not in the register' if code in POSSIBLE_DUPLICATE else '')})
 
-    if 'PROV-000002' in fac and '11-10010023' in fac:
-        p = fac['PROV-000002']['props']
-        p['conceptStatus'] = ('Code', '#retired'); p['inactive'] = ('Boolean', 'true'); p['replacedBy'] = ('Code', '#11-10010023')
+    for permanent, prov in PERMANENT_FOR_PROVISIONAL.items():
+        if prov in fac and permanent in fac:
+            p = fac[prov]['props']
+            p['conceptStatus'] = ('Code', '#retired'); p['inactive'] = ('Boolean', 'true'); p['replacedBy'] = ('Code', f'#{permanent}')
 
     for tcode, (display, category) in new_types.items():
         if tcode not in types:
@@ -241,6 +275,10 @@ def main():
     if audit:
         with open(AUDIT, 'w', newline='', encoding='utf-8') as fhn:
             w = csv.DictWriter(fhn, fieldnames=list(audit[0].keys())); w.writeheader(); w.writerows(audit)
+    if not_added:
+        with open(NOT_ADDED, 'w', newline='', encoding='utf-8') as fhn:
+            w = csv.DictWriter(fhn, fieldnames=list(not_added[0].keys())); w.writeheader(); w.writerows(not_added)
+        print(f'register rows not added: {len(not_added)} (see {NOT_ADDED.relative_to(ROOT)})')
     status = collections.Counter(c['props']['conceptStatus'][1] for c in fac.values())
     print(f'facility-my-core: {len(fac)} codes ({added} added this run); conceptStatus {dict(status)}')
     print(f'facility-type-my-core: {len(types)} types; new this run: {len([t for t in new_types])}')

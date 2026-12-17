@@ -33586,19 +33586,6 @@ Description: "NATIONAL. MOH-maintained healthcare facility register. Codes are o
 * #21-07010266 ^property[=].valueCode = #Operational
 * #21-07010266 ^property[+].code = #state
 * #21-07010266 ^property[=].valueCode = #07
-* #21-0701360 "KK RELAU"
-* #21-0701360 ^property[0].code = #accessionPrefix
-* #21-0701360 ^property[=].valueString = "PSCH"
-* #21-0701360 ^property[+].code = #conceptStatus
-* #21-0701360 ^property[=].valueCode = #active
-* #21-0701360 ^property[+].code = #district
-* #21-0701360 ^property[=].valueCode = #0705
-* #21-0701360 ^property[+].code = #facilityType
-* #21-0701360 ^property[=].valueCode = #klinik-kesihatan
-* #21-0701360 ^property[+].code = #operationalStatus
-* #21-0701360 ^property[=].valueCode = #Operational
-* #21-0701360 ^property[+].code = #state
-* #21-0701360 ^property[=].valueCode = #07
 * #21-07020025 "Klinik Kesihatan Bukit Panchor"
 * #21-07020025 ^property[0].code = #accessionPrefix
 * #21-07020025 ^property[=].valueString = "HX28"
@@ -65750,19 +65737,6 @@ Description: "NATIONAL. MOH-maintained healthcare facility register. Codes are o
 * #21-16010077 ^property[=].valueCode = #Operational
 * #21-16010077 ^property[+].code = #state
 * #21-16010077 ^property[=].valueCode = #16
-* #31- 16010011D "PUSAT PEMERIKSAAN KESIHATAN PENJAWAT AWAM, KOMPLEKS PERBADANAN PUTRAJAYA"
-* #31- 16010011D ^property[0].code = #accessionPrefix
-* #31- 16010011D ^property[=].valueString = "S0RY"
-* #31- 16010011D ^property[+].code = #conceptStatus
-* #31- 16010011D ^property[=].valueCode = #active
-* #31- 16010011D ^property[+].code = #district
-* #31- 16010011D ^property[=].valueCode = #1601
-* #31- 16010011D ^property[+].code = #facilityType
-* #31- 16010011D ^property[=].valueCode = #klinik-pergigian-di-institusi-lain
-* #31- 16010011D ^property[+].code = #operationalStatus
-* #31- 16010011D ^property[=].valueCode = #Operational
-* #31- 16010011D ^property[+].code = #state
-* #31- 16010011D ^property[=].valueCode = #16
 * #31-01011187 "MENTARI BATU PAHAT"
 * #31-01011187 ^property[0].code = #accessionPrefix
 * #31-01011187 ^property[=].valueString = "GRWD"
@@ -66916,6 +66890,19 @@ Description: "NATIONAL. MOH-maintained healthcare facility register. Codes are o
 * #31-15010040 ^property[=].valueCode = #Operational
 * #31-15010040 ^property[+].code = #state
 * #31-15010040 ^property[=].valueCode = #15
+* #31-16010011D "PUSAT PEMERIKSAAN KESIHATAN PENJAWAT AWAM, KOMPLEKS PERBADANAN PUTRAJAYA"
+* #31-16010011D ^property[0].code = #accessionPrefix
+* #31-16010011D ^property[=].valueString = "DTN7"
+* #31-16010011D ^property[+].code = #conceptStatus
+* #31-16010011D ^property[=].valueCode = #active
+* #31-16010011D ^property[+].code = #district
+* #31-16010011D ^property[=].valueCode = #1601
+* #31-16010011D ^property[+].code = #facilityType
+* #31-16010011D ^property[=].valueCode = #klinik-pergigian-di-institusi-lain
+* #31-16010011D ^property[+].code = #operationalStatus
+* #31-16010011D ^property[=].valueCode = #Operational
+* #31-16010011D ^property[+].code = #state
+* #31-16010011D ^property[=].valueCode = #16
 * #31-16010090 "MENTARI PUTRAJAYA"
 * #31-16010090 ^property[0].code = #accessionPrefix
 * #31-16010090 ^property[=].valueString = "RNSP"
@@ -71136,13 +71123,17 @@ Description: "NATIONAL. MOH-maintained healthcare facility register. Codes are o
 * #PROV-000023 ^property[0].code = #accessionPrefix
 * #PROV-000023 ^property[=].valueString = "FPSN"
 * #PROV-000023 ^property[+].code = #conceptStatus
-* #PROV-000023 ^property[=].valueCode = #experimental
+* #PROV-000023 ^property[=].valueCode = #retired
 * #PROV-000023 ^property[+].code = #district
 * #PROV-000023 ^property[=].valueCode = #0102
 * #PROV-000023 ^property[+].code = #facilityType
 * #PROV-000023 ^property[=].valueCode = #klinik-kesihatan
+* #PROV-000023 ^property[+].code = #inactive
+* #PROV-000023 ^property[=].valueBoolean = true
 * #PROV-000023 ^property[+].code = #operationalStatus
 * #PROV-000023 ^property[=].valueCode = #"Not Operational"
+* #PROV-000023 ^property[+].code = #replacedBy
+* #PROV-000023 ^property[=].valueCode = #21-01021182
 * #PROV-000023 ^property[+].code = #state
 * #PROV-000023 ^property[=].valueCode = #01
 * #PROV-000024 "Klinik Kesihatan Tenom"
