@@ -1,0 +1,24 @@
+{
+  "resourceType": "ValueSet",
+  "id": "phis-route-my-core",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h2>ValueSetPhisRoute (MY Core)</h2><tt>https://standards.moh.gov.my/fhir/my-core/ValueSet/phis-route-my-core</tt><p>Phis route</p></div>"
+  },
+  "url": "https://standards.moh.gov.my/fhir/my-core/ValueSet/phis-route-my-core",
+  "name": "ValueSetPhisRouteMyCore",
+  "title": "PhIS Route Of Administration (value set)",
+  "status": "active",
+  "date": "2023-03-31T00:47:28.8476721+00:00",
+  "description": "Routes of administration as coded in the Pharmacy Information System (PhIS). PROVISIONAL. Republished unchanged from MY Core 2.0 for the 2.2 medication profiles; the content has not been reviewed for 2.2 and the bindings to it are extensible.",
+  "compose": {
+    "include": [
+      {
+        "system": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-route-my-core"
+      }
+    ]
+  },
+  "version": "2.1.1",
+  "experimental": false,
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia"
+}

@@ -319,6 +319,18 @@ def _ig_version() -> str:
 IG_VERSION = _ig_version()
 
 
+# Titles and descriptions for legacy lists returned to publication in MY Core 2.2.
+# Metadata only: the concepts are exactly as published in MY Core 2.0.
+_PHIS_NOTE = (' PROVISIONAL. Republished unchanged from MY Core 2.0 for the 2.2 medication profiles; '
+              'the content has not been reviewed for 2.2 and the bindings to it are extensible.')
+PUBLICATION_OVERRIDES = {
+    'phis-route-my-core': ('PhIS Route Of Administration', 'Routes of administration as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+    'phis-frequency-my-core': ('PhIS Dose Frequency', 'Dose frequencies as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+    'phis-uom-my-core': ('PhIS Unit Of Measure', 'Units of measure as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+    'drug-dose-form-my-core': ('Drug Dose Form', 'Pharmaceutical dose forms as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+}
+
+
 def stamp_publication_metadata(resource: dict) -> None:
     """Normalise publication metadata on every regenerated artefact (CHG-42).
 
@@ -331,6 +343,11 @@ def stamp_publication_metadata(resource: dict) -> None:
     """
     rt = resource.get('resourceType', '')
     resource['version'] = IG_VERSION
+    override = PUBLICATION_OVERRIDES.get(resource.get('id', ''))
+    if override and rt in ('CodeSystem', 'ValueSet'):
+        resource['title'] = override[0] if rt == 'CodeSystem' else override[0] + ' (value set)'
+        resource['description'] = override[1]
+        resource['publisher'] = DEFAULT_PUBLISHER
     resource.setdefault('status', 'active')
     resource['experimental'] = False
     if rt == 'CodeSystem':

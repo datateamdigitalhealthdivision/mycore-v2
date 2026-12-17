@@ -108,6 +108,10 @@ dependencies:
   hl7.terminology.r4: 7.1.0
   hl7.fhir.uv.extensions.r4: 5.2.0
   hl7.fhir.uv.tools.r4: 1.1.2
+  # MY Core ICVP Vaccination (immunization-icvp-my-core) is built directly on WHO's
+  # draft ICVP profile, by decision for 2.2. WHO publishes this package as a draft;
+  # when WHO changes or withdraws it, this build is affected. See docs/20-vaccination-and-icvp.md.
+  smart.who.int.icvp: 0.3.0
 
 groups:
   PathologyCatalogueCore:
