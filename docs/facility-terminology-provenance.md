@@ -22,7 +22,7 @@ Source: `source/facility-register/facilities_master_2025-12-31.csv`, the MOH pub
 |---|---|
 | Which codes are added | Every register code that `facility-my-core` did not carry: 2,100 codes |
 | Code shape | Two digits, a hyphen and eight digits, with a trailing `D` for a dental clinic housed in another facility. Codes are therefore 11 or 12 characters |
-| Stray white space | Six register codes carry a space or a line break in or around them. It is removed |
+| Stray white space | Five register codes carry a space or a line break in or around them. It is removed |
 | Malformed code | One register row is not added: `21-0701360`, KK Relau, ten characters. MY Core already carries Klinik Kesihatan Relau as `21-07051360`. See `mappings/facility-register-rows-not-added.csv` |
 | Display | The register name, unchanged, in capitals as the register writes it |
 | State | From the register state |

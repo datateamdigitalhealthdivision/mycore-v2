@@ -73,7 +73,7 @@ def norm(s):
     return re.sub(r'\s+', ' ', (s or '').replace('\n', ' ')).strip()
 
 def norm_code(s):
-    # A facility code never contains white space. The register has six codes with a stray
+    # A facility code never contains white space. The register has five codes with a stray
     # space or line break in or around them (for example '31-\n16010011D'); remove it.
     return re.sub(r'\s+', '', s or '')
 
