@@ -1,0 +1,618 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "miscellaneous-order-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/miscellaneous-order-my-core",
+  "version": "2.2.0",
+  "name": "MiscellaneousOrderMyCore",
+  "title": "Miscellaneous Orders (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "National list of miscellaneous orders: forms, consents and requests carried in the order catalogue. PROVISIONAL. Harmonised from the order catalogues of three MOH hospitals (Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh), as exported from their hospital information system and received on 16 December 2026. Items were merged only when their descriptions were identical apart from case, spacing and punctuation; spelling is as received. The list has not yet been reviewed by the content team, is not bound by any profile in MY Core 2.2, and its codes may be merged or withdrawn before it is made final. The source of every code is mappings/hospital-order-catalogue-merge.csv.",
+  "caseSensitive": true,
+  "valueSet": "https://standards.moh.gov.my/fhir/my-core/ValueSet/miscellaneous-order-my-core",
+  "content": "complete",
+  "count": 58,
+  "property": [
+    {
+      "code": "reportedBy",
+      "description": "Facility code (facility-my-core) of a hospital whose order catalogue carries this item.",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "MISC-0001",
+      "display": "Akuan Harta Benda",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0002",
+      "display": "Akuan Keluar Hospital",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0003",
+      "display": "Akuan Keluar Keselamatan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0004",
+      "display": "Akuan Keselamatan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0005",
+      "display": "Asthma Action Plan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0006",
+      "display": "Clinical Postmortem",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0007",
+      "display": "CONS - Arterial Line set",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0008",
+      "display": "CONS - CVP set",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0009",
+      "display": "CONS - Double Lument Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0010",
+      "display": "CONS - Flexo Metalic Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0011",
+      "display": "CONS - LMA Proseal per Use (up to 40 times)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0012",
+      "display": "CONS - Nasal Rea Tube (cuff)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0013",
+      "display": "CONS - Nasal Rea Tube (uncuff)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0014",
+      "display": "CONS - Oral Rea Tube (cuff)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0015",
+      "display": "CONS - Oral Rea Tube (uncuff)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0016",
+      "display": "Cons -Elective PCI (Femoral)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0017",
+      "display": "Cons Anest GICU",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0018",
+      "display": "Consent (Off-Label Medication)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0019",
+      "display": "Consent for Blood Transfusion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0020",
+      "display": "Consent for GA",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0021",
+      "display": "ICL Rental (1 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0022",
+      "display": "ICL Rental (2 hours)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0023",
+      "display": "ICL Rental (3 hours)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0024",
+      "display": "ICL Rental (4 hours)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0025",
+      "display": "ICL Rental (5 hours)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0026",
+      "display": "ICL Rental (6 hours)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0027",
+      "display": "Kereta Jenazah < 30 Km",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0028",
+      "display": "Kereta Jenazah > 30 Km- 800 km",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0029",
+      "display": "Kereta Jenazah > 800 km",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0030",
+      "display": "MAC Normal Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0031",
+      "display": "MAC Nurseri",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0032",
+      "display": "MAC Nurseri dengan Rawatan Incubator",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0033",
+      "display": "MAC Nurseri Rawatan Khas",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0034",
+      "display": "Medico Legal Postmortem",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0035",
+      "display": "Opt Out Consent HIV",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0036",
+      "display": "OT Rental (1 Hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0037",
+      "display": "OT Rental (10 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0038",
+      "display": "OT Rental (11 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0039",
+      "display": "OT Rental (12 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0040",
+      "display": "OT Rental (2 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0041",
+      "display": "OT Rental (3 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0042",
+      "display": "OT Rental (4 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0043",
+      "display": "OT Rental (5 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0044",
+      "display": "OT Rental (6 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0045",
+      "display": "OT Rental (7 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0046",
+      "display": "OT Rental (8 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0047",
+      "display": "OT Rental (9 hour)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0048",
+      "display": "Patient Drug Counseling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0049",
+      "display": "Penfil Device Counseling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0050",
+      "display": "Pharmacy Counseling Notification",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0051",
+      "display": "Pre Anaes Review",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0052",
+      "display": "Pre anaesthesia evaluation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0053",
+      "display": "Request For Ambulance",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0054",
+      "display": "Request For Ambulance ( Charge )",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0055",
+      "display": "Request For Ambulance (not charge)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0056",
+      "display": "Request For Hearst < 30 Km",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0057",
+      "display": "Request For Hearst > 800 km",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "MISC-0058",
+      "display": "Request For Hearst> 30 Km- 800 km",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    }
+  ]
+}

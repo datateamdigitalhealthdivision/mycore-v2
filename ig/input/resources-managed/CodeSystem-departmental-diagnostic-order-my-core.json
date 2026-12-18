@@ -1,0 +1,1472 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "departmental-diagnostic-order-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/departmental-diagnostic-order-my-core",
+  "version": "2.2.0",
+  "name": "DepartmentalDiagnosticOrderMyCore",
+  "title": "Departmental Diagnostic Orders (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "National list of departmental diagnostic orders: diagnostic tests performed by a clinical department rather than the laboratory or radiology. PROVISIONAL. Harmonised from the order catalogues of three MOH hospitals (Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh), as exported from their hospital information system and received on 16 December 2026. Items were merged only when their descriptions were identical apart from case, spacing and punctuation; spelling is as received. The list has not yet been reviewed by the content team, is not bound by any profile in MY Core 2.2, and its codes may be merged or withdrawn before it is made final. The source of every code is mappings/hospital-order-catalogue-merge.csv.",
+  "caseSensitive": true,
+  "valueSet": "https://standards.moh.gov.my/fhir/my-core/ValueSet/departmental-diagnostic-order-my-core",
+  "content": "complete",
+  "count": 133,
+  "property": [
+    {
+      "code": "reportedBy",
+      "description": "Facility code (facility-my-core) of a hospital whose order catalogue carries this item.",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "DDIAG-0001",
+      "display": "Abdominal Angiogram",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0002",
+      "display": "Abdominal Ultrasound Scan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0003",
+      "display": "Adenosine Areas Perfusion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0004",
+      "display": "Angiogram",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0005",
+      "display": "Aortic Valvuloplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0006",
+      "display": "Arteriogram",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0007",
+      "display": "ASD Device Closure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0008",
+      "display": "Ballon Angioplasty with Stents (BAS)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0009",
+      "display": "Balloon Atrial Septostomy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0010",
+      "display": "Balloon Dilat. (Valvuloplasty)(Aortic)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0011",
+      "display": "Balloon Dilat. (Valvuloplasty-Pulmonary)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0012",
+      "display": "Balloon Dilatition Of Coarctation Of Aorta (Paed)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0013",
+      "display": "Balloon Valvuloplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0014",
+      "display": "Bronchoscopy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0015",
+      "display": "Cardiac CT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0016",
+      "display": "Cardiac MRI",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0017",
+      "display": "Carotid Angiogram / Angioplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0018",
+      "display": "Coil Embolization Of Coronary Fistulae",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0019",
+      "display": "Cranial Ultrasound",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0020",
+      "display": "Cystoscopy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0021",
+      "display": "Digital Camera / Arthroscopy Image",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0022",
+      "display": "Digital Camera Imaging",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0023",
+      "display": "Dobutamine Areas Perfusion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0024",
+      "display": "Doppler Study-Gynae",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0025",
+      "display": "ECG (12 Lead)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0026",
+      "display": "ECG (Holter)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0027",
+      "display": "ECG (Resting)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0028",
+      "display": "ECG (Stress)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0029",
+      "display": "Echocardiogram (TTE) (2D)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0030",
+      "display": "Echocardiogram (TTE) (3D) - C/thorasic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0031",
+      "display": "Echocardiogram (TTE) 2D - C/thorasic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0032",
+      "display": "EEG",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0033",
+      "display": "Electrocardiogram (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0034",
+      "display": "Electrocardiography (ECG)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0035",
+      "display": "Electrophysiology Study (EPS)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0036",
+      "display": "Endoultrasound",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0037",
+      "display": "EP STUDY",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0038",
+      "display": "Epicardial Echo",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0039",
+      "display": "Epicardial Echocardiogram (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0040",
+      "display": "ERCP - Dudodenoscopy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0041",
+      "display": "Examination Under Microscope",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0042",
+      "display": "FAST",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0043",
+      "display": "FESS",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0044",
+      "display": "Foetal Echocardiogram",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0045",
+      "display": "Foetal Echocardiogram (Paed Cardio)(2D)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0046",
+      "display": "Graft Study",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0047",
+      "display": "Heart Catheterization & Angiogram (Adult)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0048",
+      "display": "Heart Catheterization & Angiogram (Paediatric)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0049",
+      "display": "Holter Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0050",
+      "display": "Holter Monitoring (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0051",
+      "display": "I.A.B.P",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0052",
+      "display": "I/I Orthopaedic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0053",
+      "display": "Image for Endoscopy (ORL)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0054",
+      "display": "Image for Laparoscopy (OBGYN)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0055",
+      "display": "Implantable Cardioverter Device (ICD) - Implantation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0056",
+      "display": "Implantable Cardioverter Device (ICD) Check",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0057",
+      "display": "Implantable Cardioverter Device (ICD) Check At Clinic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0058",
+      "display": "Intra Oral Oclusal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0059",
+      "display": "Intra Oral Periapical",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0060",
+      "display": "Intra-Operative Ultrasound",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0061",
+      "display": "Intracardiac Echocardiogram (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0062",
+      "display": "Laparoscopy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0063",
+      "display": "Loop Recorder Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0064",
+      "display": "Lower GI Endoscopy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0065",
+      "display": "Myringoplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0066",
+      "display": "Myringotomy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0067",
+      "display": "NCS/EMG",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0068",
+      "display": "Pacemaker Check - Biventricular",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0069",
+      "display": "Pacemaker Check - Dual Chamber",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0070",
+      "display": "Pacemaker Check - Single Chamber",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0071",
+      "display": "Pacemaker Permanent Biventricular Check",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0072",
+      "display": "Pacemaker Permanent Dual Chamber Program",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0073",
+      "display": "Pacemaker Permanent Dual Check",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0074",
+      "display": "Pacemaker Permanent Program",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0075",
+      "display": "Pacemaker Permanent Single Chamber Program",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0076",
+      "display": "Pacemaker Permanent Single Check",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0077",
+      "display": "Pacemaker Temporary",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0078",
+      "display": "Patent Ductus Arteriosus (PDA) Occlusion By Occluder Device",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0079",
+      "display": "Patent Ductus Ateriosus Occlusion By Coil",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0080",
+      "display": "Percut. Transluminal Coron. Angioplasty (PTCA)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0081",
+      "display": "Percut. Transluminal Coron. Rotational Ablation (PTCRA)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0082",
+      "display": "Percutaneous Transeptal Myocardium Ablation (PTSMA)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0083",
+      "display": "Percutt. Transeptal Mitral Commisurotomy (PTMC)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0084",
+      "display": "Pericardiocentisis (Blind)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0085",
+      "display": "Pericardiocentisis with Echo Guidance",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0086",
+      "display": "Peripheral Angiogram / Angioplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0087",
+      "display": "PFO Device Closure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0088",
+      "display": "Photomicrography",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0089",
+      "display": "Portable Echo",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0090",
+      "display": "Portable Echo - C/thorasic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0091",
+      "display": "PPM Check (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0092",
+      "display": "Pulmonary Angiogram/Angioplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0093",
+      "display": "Radiofrequency Catheter Ablation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0094",
+      "display": "Renal Allograft Ultrasound",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0095",
+      "display": "Renal Allograft Ultrasound Doppler",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0096",
+      "display": "Renal Angiogram / Angioplasty",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0097",
+      "display": "Renal Ultrasound",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0098",
+      "display": "Rhythm Card Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0099",
+      "display": "Rigid Endoscopic Procedure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0100",
+      "display": "Rt & Lt Heart Catheterization (Coron. Angiogram- Adult)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0101",
+      "display": "Rt & Lt Heart Catheterization For Cardiac Output - Adult",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0102",
+      "display": "Rt Heart Catheterization (No Angiogram)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0103",
+      "display": "Signal Averaging ECG (SAECG)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0104",
+      "display": "Stent Study",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0105",
+      "display": "Stress Echo (Dobutamine)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0106",
+      "display": "Stress Echo (Exercise)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0107",
+      "display": "Stress Test (Exercise)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0108",
+      "display": "Stress Test (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0109",
+      "display": "Swan-Gantz Insertion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0110",
+      "display": "TCD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0111",
+      "display": "Tilt Table Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0112",
+      "display": "Transesophageal Echo (TEE)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0113",
+      "display": "Transesophageal Echo (TEE)-Anest",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0114",
+      "display": "Transesophageal Echo (TEE)-C/thorasic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0115",
+      "display": "Transthoracic Echocardiogram (Paeds Cardio)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0116",
+      "display": "Transvaginal Scan - Gynae",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0117",
+      "display": "TRUS",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0118",
+      "display": "Ultrasound - Detail Scan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0119",
+      "display": "Ultrasound - Fetal doppler",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0120",
+      "display": "Ultrasound - Screening",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0121",
+      "display": "Ultrasound - Uterine artery doppler",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0122",
+      "display": "Ultrasound A-scan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0123",
+      "display": "Ultrasound B-scan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0124",
+      "display": "Ultrasound Gynae",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0125",
+      "display": "Ultrasound Kidney",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0126",
+      "display": "Ultrasound KUB",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0127",
+      "display": "Ultrasound Obstetrics",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0128",
+      "display": "Upper GI Endoscopy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0129",
+      "display": "US GYNAECOLOGY",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0130",
+      "display": "US OBSTETRICS",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0131",
+      "display": "Vascular Access Study (Transonic)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0132",
+      "display": "Vascular Access Ultrasound Doppler",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DDIAG-0133",
+      "display": "Vena Cava Filter Insertion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    }
+  ]
+}

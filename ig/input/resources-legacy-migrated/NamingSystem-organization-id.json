@@ -4,16 +4,22 @@
   "name": "MYOrganizationIdentifierNamingSystem",
   "status": "active",
   "kind": "identifier",
-  "date": "2026-04-02",
+  "date": "2026-12-17",
   "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
-  "description": "Draft naming system for organisation identifiers used in the MY Core baseline.",
+  "description": "National facility code from facility-my-core. This is the system of Organization.identifier[facilityCode].",
   "uniqueId": [
     {
       "type": "uri",
-      "value": "https://id.kkmhub.moh.gov.my/sid/organization-id",
+      "value": "https://id.kkmhub.moh.gov.my/facility",
       "preferred": true
+    },
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/sid/organization-id",
+      "preferred": false,
+      "comment": "Address published before MY Core 2.2. Do not use in new data."
     }
   ],
-  "version": "2.1.1",
+  "version": "2.2.0",
   "experimental": false
 }

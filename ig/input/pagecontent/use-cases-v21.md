@@ -27,7 +27,21 @@ The ADT use case is built as a discharge summary in clinical document form, whic
 
 ### Laboratory terminology is already published
 
-The Malaysian Pathology Catalogue ships with this guide: 2,934 orderable tests, 291 panels, 1,398 interim local codes, and a ConceptMap covering 1,536 orderables to LOINC. Vendors send the national code, and LOINC alongside it where a mapping is published. Storing LOINC natively is not required.
+The Malaysian Pathology Catalogue ships with this guide: 2,934 orderable tests, 291 panels, 1,398 interim local codes, and a ConceptMap covering 1,537 orderables to LOINC. Vendors send the national code, and LOINC alongside it where a mapping is published. Storing LOINC natively is not required.
+
+### What version 2.2 adds
+
+The three use cases are unchanged. Version 2.2 adds content around them:
+
+| Addition | Page |
+|---|---|
+| The ADT note becomes the Clinical Summary: one document for every kind of summary, with all sections of the International Patient Summary | [Clinical Summary](clinical-summary.html) |
+| The drug and the prescription | [Medication](medication.html) |
+| Vaccination records, and a record that can back a WHO international certificate | [Vaccination and ICVP](vaccination-and-icvp.html) |
+| How image headers are written, including the accession number | [DICOM Data Standard](dicom-data-standard.html) |
+| Consent, the personal health record role and the patient summary. PROVISIONAL | [Consent and Patient Access](consent-and-patient-access.html) |
+
+A consent check sits at the same point in all three use cases: before the sending system sends, and before the national repository releases content to another party. The steps are set out in [Consent and Patient Access](consent-and-patient-access.html#the-consent-step). In 2.2 no message format changes because of it.
 
 ### What is out of scope
 
@@ -35,6 +49,6 @@ Microbiology and histopathology profiles, structured radiology reporting, and th
 
 ### Status
 
-Version 2.1.0 is published for vendor and provider review ahead of national adoption. Profiles carry Must Support where the MySejahtera API Gateway specification or PERDS2015 shows the element is populated in Malaysian systems today. Bindings tighten in later releases; the guide will not relax one after vendors have built against it.
+Version 2.2.0 is published for vendor and provider review ahead of national adoption. Profiles carry Must Support where the MySejahtera API Gateway specification or PERDS2015 shows the element is populated in Malaysian systems today. Bindings tighten in later releases; the guide will not relax one after vendors have built against it.
 
 Judgements made while authoring this release are recorded in `mappings/v2.1-decision-register.csv` with their basis and a confidence marker. That register is the agenda for the profile-by-profile review.

@@ -4,16 +4,22 @@
   "name": "MYProfessionalRegistrationNumberNamingSystem",
   "status": "active",
   "kind": "identifier",
-  "date": "2026-04-02",
+  "date": "2026-12-17",
   "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
-  "description": "Draft naming system for healthcare professional registration numbers used in MY Core examples.",
+  "description": "Registration number issued to a health professional by the registering body.",
   "uniqueId": [
     {
       "type": "uri",
-      "value": "https://id.kkmhub.moh.gov.my/sid/professional-registration-no",
+      "value": "https://id.kkmhub.moh.gov.my/practitioner/registration",
       "preferred": true
+    },
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/sid/professional-registration-no",
+      "preferred": false,
+      "comment": "Address published before MY Core 2.2. Do not use in new data."
     }
   ],
-  "version": "2.1.1",
+  "version": "2.2.0",
   "experimental": false
 }

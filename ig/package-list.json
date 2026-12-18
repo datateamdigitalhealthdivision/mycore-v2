@@ -2,7 +2,7 @@
   "package-id": "my.moh.kkmhub.myehr.core",
   "canonical": "https://standards.moh.gov.my/fhir/my-core",
   "title": "Malaysian National MY Core v2 Implementation Guide",
-  "introduction": "National baseline FHIR R4 implementation guide for Malaysia. The current release, MY Core v2.1.1, is published for trial use; artefact identifiers are under the standards.moh.gov.my publication model.",
+  "introduction": "National baseline FHIR R4 implementation guide for Malaysia. The current release, MY Core v2.2.0, is published for trial use; artefact identifiers are under the standards.moh.gov.my publication model.",
   "list": [
     {
       "version": "current",
@@ -11,12 +11,20 @@
       "status": "ci-build"
     },
     {
+      "version": "2.2.0",
+      "date": "2026-12-17",
+      "desc": "Adds the Clinical Summary with all International Patient Summary sections, medication and prescription profiles, vaccination and ICVP profiles, a provisional consent profile, the DICOM Data Standard page, 2,100 facilities from the MOH register, and CSV and Parquet terminology downloads. The three use cases of 2.1 are unchanged.",
+      "path": "https://datateamdigitalhealthdivision.github.io/mycore-v2/2.2.0",
+      "status": "trial-use",
+      "current": true,
+      "sequence": "Trial Use"
+    },
+    {
       "version": "2.1.1",
       "date": "2026-10-01",
       "desc": "Canonical re-cut of the three use case release. Identical scope to 2.1.0 -- ADT notes, laboratory reports, radiology reports and the Malaysian Pathology Catalogue -- with every artefact identifier moved to the standards.moh.gov.my namespace, and terminology and profiles now published from TermX.",
       "path": "https://datateamdigitalhealthdivision.github.io/mycore-v2/2.1.1",
       "status": "trial-use",
-      "current": true,
       "sequence": "Trial Use"
     },
     {

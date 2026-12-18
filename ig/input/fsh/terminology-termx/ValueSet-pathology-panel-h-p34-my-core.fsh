@@ -1,7 +1,7 @@
 ValueSet: PathologyPanelHP34MyCore
 Id: pathology-panel-h-p34-my-core
-Title: "Malaysian Pathology Catalogue - Panel: JAK2V617F Mutation Anaysis"
-Description: "Member orderable tests of Malaysian pathology panel H-P34 (JAK2V617F Mutation Anaysis). Membership is derived from the catalogue's orderable test code list."
+Title: "Malaysian Pathology Catalogue - Panel: JAK2V617F Mutation Analysis"
+Description: "Member orderable tests of Malaysian pathology panel H-P34 (JAK2V617F Mutation Analysis). Membership is derived from the catalogue's orderable test code list."
 * ^url = "https://standards.moh.gov.my/fhir/my-core/ValueSet/pathology-panel-h-p34-my-core"
 * ^version = "1.0.0"
 * ^status = #active

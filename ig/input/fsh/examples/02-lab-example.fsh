@@ -40,10 +40,11 @@ Description: "The specimen the count was performed on."
 // Observation below carries the panel code and points at its members through
 // hasMember; each member carries its own analyte code, value and unit.
 //
-// Four of the twenty-six members are shown. Three carry a national code and a
-// LOINC code side by side. Haemoglobin carries the national code ALONE, because
-// the published ConceptMap has no LOINC mapping for H-T187 — see the note on
-// that instance. That is a conformant order: a missing mapping is not a failure.
+// Four of the twenty-six members are shown. Each carries a national code and a
+// LOINC code side by side. Until 2.2 the published ConceptMap had no LOINC
+// mapping for haemoglobin (H-T187); 2.2 adds 718-7. An analyte whose national
+// code has no LOINC mapping is still conformant when it carries the national
+// code alone: a missing mapping is not a failure.
 // ---------------------------------------------------------------------------
 
 Instance: ExampleFbcPanel
@@ -68,9 +69,10 @@ Instance: ExampleHaemoglobin
 InstanceOf: MyCoreObservationLabResult
 Usage: #example
 Title: "Example - Haemoglobin"
-Description: "A single analyte, low. This instance carries the national orderable code WITHOUT a LOINC code, because ConceptMap/pathology-orderable-to-loinc publishes no LOINC mapping for H-T187. Twenty-five of the other twenty-six members of this panel do have one, so the absence looks like a gap in the source mapping rather than a deliberate exclusion, and it is on the review agenda."
+Description: "A single analyte, low. It carries the national orderable code and the LOINC code that ConceptMap/pathology-orderable-to-loinc publishes for it from 2.2 (718-7). The mapping is marked wider, because 718-7 does not specify the method and the catalogue records automated count."
 * status = #final
 * code.coding[national] = https://standards.moh.gov.my/fhir/my-core/CodeSystem/pathology-orderable-my-core#H-T187 "Hemoglobin"
+* code.coding[loinc] = http://loinc.org#718-7 "Hemoglobin [Mass/volume] in Blood"
 * code.text = "Haemoglobin"
 * subject = Reference(ExamplePatient)
 * effectiveDateTime = "2026-08-24T10:42:00+08:00"

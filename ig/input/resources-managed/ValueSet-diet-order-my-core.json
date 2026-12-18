@@ -1,0 +1,20 @@
+{
+  "resourceType": "ValueSet",
+  "id": "diet-order-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/ValueSet/diet-order-my-core",
+  "version": "2.2.0",
+  "name": "DietOrderMyCoreVS",
+  "title": "Dietary Orders (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "All codes of the provisional national list of dietary orders: diets, feeds and nutritional products ordered for a patient. PROVISIONAL. Harmonised from the order catalogues of three MOH hospitals (Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh), as exported from their hospital information system and received on 16 December 2026. Items were merged only when their descriptions were identical apart from case, spacing and punctuation; spelling is as received. The list has not yet been reviewed by the content team, is not bound by any profile in MY Core 2.2, and its codes may be merged or withdrawn before it is made final. The source of every code is mappings/hospital-order-catalogue-merge.csv.",
+  "compose": {
+    "include": [
+      {
+        "system": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/diet-order-my-core"
+      }
+    ]
+  }
+}

@@ -4,16 +4,22 @@
   "name": "MYKadNumberNamingSystem",
   "status": "active",
   "kind": "identifier",
-  "date": "2026-04-02",
+  "date": "2026-12-17",
   "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
-  "description": "Draft naming system for the Malaysian civil identity number namespace used in MY Core examples.",
+  "description": "Malaysian civil identity number issued by JPN. MyKad, MyKid, MyTentera and MyPolis are one identifier and share this namespace.",
   "uniqueId": [
     {
       "type": "uri",
-      "value": "https://id.kkmhub.moh.gov.my/sid/my-kad-no",
+      "value": "https://id.kkmhub.moh.gov.my/patient/nric",
       "preferred": true
+    },
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/sid/my-kad-no",
+      "preferred": false,
+      "comment": "Address published before MY Core 2.2. Do not use in new data."
     }
   ],
-  "version": "2.1.1",
+  "version": "2.2.0",
   "experimental": false
 }

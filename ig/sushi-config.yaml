@@ -4,7 +4,7 @@ name: MYCoreImplementationGuide
 title: Malaysian National MY Core Implementation Guide
 description: National baseline FHIR R4 implementation guide for Malaysia. Version 2.1 is scoped to three use cases — ADT notes, laboratory reports including the EMR to LIS integration, and radiology reports including the EMR to RIS/PACS integration — and publishes the national terminology those use cases bind to.
 status: draft
-version: 2.1.1
+version: 2.2.0
 language: en-MY
 fhirVersion: 4.0.1
 copyrightYear: 2026+
@@ -25,6 +25,16 @@ pages:
     title: National Overview
   use-cases-v21.md:
     title: Use Cases (v2.1)
+  clinical-summary.md:
+    title: Clinical Summary
+  medication.md:
+    title: Medication
+  vaccination-and-icvp.md:
+    title: Vaccination And ICVP
+  consent-and-patient-access.md:
+    title: Consent And Patient Access
+  dicom-data-standard.md:
+    title: DICOM Data Standard
   reviewer-guide.md:
     title: Reviewer Guide
   governance-and-scope.md:
@@ -82,6 +92,10 @@ menu:
   Guidance:
     National Overview: overview.html
     Use Cases: use-cases-v21.html
+    Clinical Summary: clinical-summary.html
+    Medication: medication.html
+    Vaccination And ICVP: vaccination-and-icvp.html
+    Consent And Patient Access: consent-and-patient-access.html
     Implementation Partner Guide: implementation-partner-guide.html
     Endpoints And Publication Model: endpoints-and-publication-model.html
     Reviewer Guide: reviewer-guide.html
@@ -91,6 +105,8 @@ menu:
     Terminology And Identifiers: terminology-and-identifiers.html
     Examples: examples.html
     Artefact Index: artifacts.html
+  Additional Standards:
+    DICOM Data Standard: dicom-data-standard.html
   Downloads: downloads.html
   Version History:
     Change Log: change-log.html
@@ -108,6 +124,14 @@ dependencies:
   hl7.terminology.r4: 7.1.0
   hl7.fhir.uv.extensions.r4: 5.2.0
   hl7.fhir.uv.tools.r4: 1.1.2
+  # MY Core ICVP Vaccination (immunization-icvp-my-core) is built directly on WHO's
+  # ICVP profile, by decision for 2.2. Pinned to 0.2.0 because that is the newest
+  # version on the FHIR package registry (checked 17 Dec 2026), and every package it
+  # depends on is itself pinned to a published version. WHO's source repository has
+  # 0.3.0 tags, but 0.3.0 is not on the registry and its CI build depends on
+  # unversioned 'current' packages, so a build pinned to it cannot be reproduced.
+  # WHO marks the guide as a draft. See docs/22-vaccination-and-icvp.md.
+  smart.who.int.icvp: 0.2.0
 
 groups:
   PathologyCatalogueCore:

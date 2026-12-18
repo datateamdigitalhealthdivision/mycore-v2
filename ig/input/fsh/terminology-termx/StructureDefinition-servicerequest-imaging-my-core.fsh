@@ -3,7 +3,7 @@ Parent: ServiceRequest
 Id: servicerequest-imaging-my-core
 Title: "MY Core Imaging Order"
 Description: "An imaging order placed by an EMR on a RIS. The accession number is the identifier that correlates order to study; without it, order-to-study linkage cannot be tested."
-* ^version = "2.1.1"
+* ^version = "2.2.0"
 * ^status = #draft
 * identifier 1..* MS
 * identifier ^slicing.discriminator[0].type = #value
@@ -18,7 +18,9 @@ Description: "An imaging order placed by an EMR on a RIS. The accession number i
 * identifier[placerOrder] ^short = "https://id.kkmhub.moh.gov.my/order/{facilityCode}"
 * identifier[accession].system 1..1
 * identifier[accession].type = $V2-0203#ACSN
-* identifier[accession] ^short = "Accession number. Recommended pattern FACILITYCODE-YYYYMMDD-SEQUENCE. The minting authority is set by national policy, so the format is a configuration point."
+* identifier[accession] ^short = "Accession number, issued by the RIS under the DICOM Data Standard: the facility's 4-character accession prefix followed by a 12-digit counter, 16 characters in all. System is https://id.kkmhub.moh.gov.my/accession/{facilityCode}. The same value is sent in DICOM Accession Number (0008,0050)."
+* identifier[accession].value 1..1
+* identifier[accession] obeys my-core-accession-1 and my-core-accession-2
 * status 1..1 MS
 * intent 1..1 MS
 * category MS

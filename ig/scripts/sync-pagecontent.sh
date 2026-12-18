@@ -28,6 +28,11 @@ copy_page "docs/08-versioning-and-change-management.md" "versioning-and-change-m
 copy_page "docs/09-implementation-partner-guide.md" "implementation-partner-guide.md"
 copy_page "docs/11-endpoints-and-publication-model.md" "endpoints-and-publication-model.md"
 copy_page "docs/12-use-cases-v21.md" "use-cases-v21.md"
+copy_page "docs/19-dicom-data-standard.md" "dicom-data-standard.md"
+copy_page "docs/20-clinical-summary.md" "clinical-summary.md"
+copy_page "docs/21-medication.md" "medication.md"
+copy_page "docs/22-vaccination-and-icvp.md" "vaccination-and-icvp.md"
+copy_page "docs/23-consent-and-patient-access.md" "consent-and-patient-access.md"
 copy_page "docs/13-reviewer-guide.md" "reviewer-guide.md"
 copy_page "annexes/identifier-and-naming/README.md" "annex-identifier-and-naming.md"
 copy_page "annexes/terminology/README.md" "annex-terminology.md"
@@ -39,7 +44,9 @@ copy_page "annexes/glossary.md" "glossary.md"
 cat > "$PAGECONTENT_DIR/index.md" <<'EOF'
 # Malaysian National MY Core Implementation Guide
 
-Version 2.1 scopes this guide to three use cases: **ADT and discharge summary**, **laboratory reports** including the EMR to LIS integration, and **radiology reports** including the EMR to RIS/PACS integration. It publishes the national terminology those use cases bind to.
+This guide covers three use cases: **ADT and clinical summary**, **laboratory reports** including the EMR to LIS integration, and **radiology reports** including the EMR to RIS/PACS integration. It publishes the national terminology those use cases bind to.
+
+Version 2.2 adds a clinical summary with every section of the International Patient Summary, medication and vaccination profiles, a DICOM data standard, and terminology downloads as CSV and Parquet.
 
 This is the computable FHIR R4 core of the national MY Core repository, for implementation partners, integrators, testers and governance stakeholders who need a coherent national baseline to build and exchange against.
 
@@ -50,10 +57,20 @@ For implementation, read in this order:
 1. [Use Cases](use-cases-v21.html) — what this release covers and what it excludes
 2. [Examples](examples.html) — three worked chains, end to end
 3. [Capability Statements](capability-statements.html) — the actor your system is, and what it must support
-4. [Profiles And Extensions](profile-families.html) — the thirty profiles, grouped into a shared spine and one group per use case
+4. [Profiles And Extensions](profile-families.html) — the thirty-five profiles, grouped into a shared spine, one group per use case, medication and vaccination, and consent
 5. [Terminology Index](terminology-index.html) — every standard the guide uses, with download links for all national terminology
 
 For review, start with the [Reviewer Guide](reviewer-guide.html).
+
+## New in 2.2
+
+- [Clinical Summary](clinical-summary.html) — one document for every kind of summary, with all sections of the International Patient Summary
+- [Medication](medication.html) — the drug and the prescription, and the Malaysian Drug Code
+- [Vaccination And ICVP](vaccination-and-icvp.html) — vaccination records, and the record behind a WHO international certificate
+- [DICOM Data Standard](dicom-data-standard.html) — how image headers are written, including the accession number
+- [Consent And Patient Access](consent-and-patient-access.html) — provisional building blocks
+- [Downloads](downloads.html) — every terminology as JSON, XML, CSV and Parquet
+- [Change Log](change-log.html) — what a system built on 2.1.1 must change
 
 Before building, read the [Conformance Model](conformance-model.html) for what Must Support obliges, and [Endpoints And Publication Model](endpoints-and-publication-model.html) for the separation of publication and runtime.
 
@@ -61,12 +78,12 @@ Before building, read the [Conformance Model](conformance-model.html) for what M
 
 | | |
 |---|---|
-| Resource profiles | 30, in four groups — spine, ADT, laboratory, radiology |
+| Resource profiles | 35, in six groups — spine, ADT, laboratory, radiology, medication and vaccination, consent |
 | Extensions | 5 |
-| Code systems | 37, carrying 10,274 concepts |
-| Value sets | 320, including 291 pathology panel lists |
-| Concept maps | 4 |
-| Worked examples | 17, across three complete chains |
+| Code systems | 49, carrying 14,462 concepts |
+| Value sets | 343, including 291 pathology panel lists |
+| Concept maps | 11 |
+| Worked examples | 27, across three complete chains and the 2.2 additions |
 
 Everything downloads as a FHIR package from [Downloads](downloads.html), or artefact by artefact from the [Terminology Index](terminology-index.html) and the [Artefact Index](artifacts.html).
 
@@ -82,9 +99,9 @@ This guide is the computable publication core of a single repository that also h
 
 ## Status
 
-Version 2.1 is published for vendor and provider review ahead of national adoption. Items set by national policy are marked `PROVISIONAL` where they appear and should be held in configuration.
+Version 2.2 is published for vendor and provider review ahead of national adoption. Items set by national policy are marked `PROVISIONAL` where they appear and should be held in configuration.
 
-Changes since v2.0 are in the [Change Log](change-log.html). Licence terms, including third-party terminology, are in [Licence And Legal](licence-and-legal.html).
+Changes since 2.1 are in the [Change Log](change-log.html). Licence terms, including third-party terminology, are in [Licence And Legal](licence-and-legal.html).
 EOF
 
 cat > "$PAGECONTENT_DIR/annexes.md" <<'EOF'
@@ -130,29 +147,28 @@ Implementation partners should be able to obtain:
 
 The canonical root for this guide is `https://standards.moh.gov.my/fhir/my-core`. During the current GitHub Pages phase, the rendered HTML site is a draft publication route and does not replace the canonical URLs embedded in the artefacts.
 
-## Terminology published by this guide
+## Terminology downloads
 
-Every artefact below links to its own page, where the full content is browsable and downloadable as JSON or XML. All of it is also in the [package download](https://github.com/datateamdigitalhealthdivision/mycore-v2/releases).
+{% include terminology-table-downloads.md %}
 
-| Artefact | Concepts | Terms |
+## Terminology available on request
+
+Three terminologies used by MY Core are not published in this guide. Each can be requested.
+
+| Terminology | Owner | In this guide |
 |---|---|---|
-| [pathology-orderable-my-core](CodeSystem-pathology-orderable-my-core.html) | 2,934 | Open |
-| [pathology-panel-my-core](CodeSystem-pathology-panel-my-core.html) | 291 | Open |
-| [pathology-local-code-my-core](CodeSystem-pathology-local-code-my-core.html) | 1,398 | Open |
-| [smrp-workload-my-core](CodeSystem-smrp-workload-my-core.html) | 78 | Open |
-| [pathology-orderable-to-loinc](ConceptMap-pathology-orderable-to-loinc.html) | 1,536 mappings | LOINC licence, attribution required |
-| [pathology-orderable-to-local-code](ConceptMap-pathology-orderable-to-local-code.html) | 1,398 mappings | Open |
-| [imaging-my-core](CodeSystem-imaging-my-core.html) | 762 | Open |
-| [imaging-region-my-core](CodeSystem-imaging-region-my-core.html) | 110 | Open |
-| Local demographic and administrative code systems - see the [Artefact Index](artifacts.html) | ~440 | Open |
+| **SNOMED CT** | SNOMED International. The National Release Centre is the Health Informatics Centre, Planning Division, MOH | Referenced by URL. No content published |
+| **ICD-11 MMS** | World Health Organization | Referenced by URL. No content published |
+| **Malaysian Drug Code (MDC)** | Ministry of Health Malaysia | Named as a code system with no content. The codes are not published |
+
+To request any of them, write to **<datadigitalph@moh.gov.my>**.
 
 ## Terminology referenced but not redistributed here
 
 | Terminology | How to obtain it |
 |---|---|
-| **SNOMED CT International Edition** | Malaysia has been a SNOMED International Member since December 2012. The National Release Centre is the Health Informatics Centre, Planning Division, MOH. There is no licence fee for use in a Member country - any organisation operating in Malaysia, public or private, registers with the NRC. This guide publishes intensional value sets only; RF2 files come from HIC. |
 | **LOINC** | Freely available from Regenstrief under the LOINC licence, with attribution. This guide enumerates LOINC codes in value sets and concept maps; it does not redistribute or modify the LOINC table. |
-| **ICD-11 MMS** | WHO, under CC BY-ND 3.0 IGO. Referenced by canonical URL; no derivative code system is created. |
+| **WHO ATC** | WHO Collaborating Centre for Drug Statistics Methodology. Referenced by canonical URL. |
 | **ICD-10** | WHO licence terms apply. Referenced as a naming system for casemix continuity only. |
 | **RadLex** | RSNA, free to use with attribution. |
 | **DICOM** | NEMA PS3.16. Referenced by canonical URL. |

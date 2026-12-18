@@ -1,0 +1,716 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "miscellaneous-order-hospital-to-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/ConceptMap/miscellaneous-order-hospital-to-my-core",
+  "version": "2.2.0",
+  "name": "MiscellaneousOrderHospitalToMyCore",
+  "title": "Miscellaneous Orders - hospital codes to national codes (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "PROVISIONAL. Maps each hospital's own order catalogue code to the provisional national code in miscellaneous-order-my-core. One group per hospital. The source system of a group is https://id.kkmhub.moh.gov.my/order-catalogue/{facilityCode}, a PROVISIONAL address for that hospital's own order catalogue codes; the hospitals are Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh.",
+  "targetCanonical": "https://standards.moh.gov.my/fhir/my-core/ValueSet/miscellaneous-order-my-core",
+  "group": [
+    {
+      "source": "https://id.kkmhub.moh.gov.my/order-catalogue/11-06050013",
+      "target": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/miscellaneous-order-my-core",
+      "element": [
+        {
+          "code": "AE0001",
+          "display": "Akuan Keluar Hospital",
+          "target": [
+            {
+              "code": "MISC-0002",
+              "display": "Akuan Keluar Hospital",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GA001",
+          "display": "Consent for GA",
+          "target": [
+            {
+              "code": "MISC-0020",
+              "display": "Consent for GA",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GP01",
+          "display": "Akuan Keselamatan",
+          "target": [
+            {
+              "code": "MISC-0004",
+              "display": "Akuan Keselamatan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GP02",
+          "display": "Akuan Keluar Keselamatan",
+          "target": [
+            {
+              "code": "MISC-0003",
+              "display": "Akuan Keluar Keselamatan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MAC001",
+          "display": "MAC Nurseri",
+          "target": [
+            {
+              "code": "MISC-0031",
+              "display": "MAC Nurseri",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MAC002",
+          "display": "MAC Nurseri Rawatan Khas",
+          "target": [
+            {
+              "code": "MISC-0033",
+              "display": "MAC Nurseri Rawatan Khas",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MAC003",
+          "display": "MAC Nurseri dengan Rawatan Incubator",
+          "target": [
+            {
+              "code": "MISC-0032",
+              "display": "MAC Nurseri dengan Rawatan Incubator",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MAC004",
+          "display": "MAC Normal Bed",
+          "target": [
+            {
+              "code": "MISC-0030",
+              "display": "MAC Normal Bed",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MILB001",
+          "display": "Consent for Blood Transfusion",
+          "target": [
+            {
+              "code": "MISC-0019",
+              "display": "Consent for Blood Transfusion",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OB0001",
+          "display": "Opt Out Consent HIV",
+          "target": [
+            {
+              "code": "MISC-0035",
+              "display": "Opt Out Consent HIV",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OB001",
+          "display": "Akuan Harta Benda",
+          "target": [
+            {
+              "code": "MISC-0001",
+              "display": "Akuan Harta Benda",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PANR0001",
+          "display": "Pre Anaes Review",
+          "target": [
+            {
+              "code": "MISC-0051",
+              "display": "Pre Anaes Review",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PN001",
+          "display": "Consent (Off-Label Medication)",
+          "target": [
+            {
+              "code": "MISC-0018",
+              "display": "Consent (Off-Label Medication)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0150",
+          "display": "Request For Ambulance",
+          "target": [
+            {
+              "code": "MISC-0053",
+              "display": "Request For Ambulance",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "RS0001",
+          "display": "Asthma Action Plan",
+          "target": [
+            {
+              "code": "MISC-0005",
+              "display": "Asthma Action Plan",
+              "equivalence": "equivalent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "https://id.kkmhub.moh.gov.my/order-catalogue/11-10090018",
+      "target": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/miscellaneous-order-my-core",
+      "element": [
+        {
+          "code": "ANAES0220",
+          "display": "CONS - Double Lument Tube",
+          "target": [
+            {
+              "code": "MISC-0009",
+              "display": "CONS - Double Lument Tube",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0221",
+          "display": "CONS - Flexo Metalic Tube",
+          "target": [
+            {
+              "code": "MISC-0010",
+              "display": "CONS - Flexo Metalic Tube",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0222",
+          "display": "CONS - LMA Proseal per Use (up to 40 times)",
+          "target": [
+            {
+              "code": "MISC-0011",
+              "display": "CONS - LMA Proseal per Use (up to 40 times)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0223",
+          "display": "CONS - Nasal Rea Tube (cuff)",
+          "target": [
+            {
+              "code": "MISC-0012",
+              "display": "CONS - Nasal Rea Tube (cuff)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0224",
+          "display": "CONS - Nasal Rea Tube (uncuff)",
+          "target": [
+            {
+              "code": "MISC-0013",
+              "display": "CONS - Nasal Rea Tube (uncuff)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0225",
+          "display": "CONS - Oral Rea Tube (cuff)",
+          "target": [
+            {
+              "code": "MISC-0014",
+              "display": "CONS - Oral Rea Tube (cuff)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0226",
+          "display": "CONS - Oral Rea Tube (uncuff)",
+          "target": [
+            {
+              "code": "MISC-0015",
+              "display": "CONS - Oral Rea Tube (uncuff)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0227",
+          "display": "CONS - CVP set",
+          "target": [
+            {
+              "code": "MISC-0008",
+              "display": "CONS - CVP set",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0228",
+          "display": "CONS - Arterial Line set",
+          "target": [
+            {
+              "code": "MISC-0007",
+              "display": "CONS - Arterial Line set",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANAES0229",
+          "display": "Cons Anest GICU",
+          "target": [
+            {
+              "code": "MISC-0017",
+              "display": "Cons Anest GICU",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0004",
+          "display": "Cons -Elective PCI (Femoral)",
+          "target": [
+            {
+              "code": "MISC-0016",
+              "display": "Cons -Elective PCI (Femoral)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0005",
+          "display": "ICL Rental (1 hour)",
+          "target": [
+            {
+              "code": "MISC-0021",
+              "display": "ICL Rental (1 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0006",
+          "display": "ICL Rental (2 hours)",
+          "target": [
+            {
+              "code": "MISC-0022",
+              "display": "ICL Rental (2 hours)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0007",
+          "display": "ICL Rental (3 hours)",
+          "target": [
+            {
+              "code": "MISC-0023",
+              "display": "ICL Rental (3 hours)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0011",
+          "display": "ICL Rental (4 hours)",
+          "target": [
+            {
+              "code": "MISC-0024",
+              "display": "ICL Rental (4 hours)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0012",
+          "display": "ICL Rental (5 hours)",
+          "target": [
+            {
+              "code": "MISC-0025",
+              "display": "ICL Rental (5 hours)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0013",
+          "display": "ICL Rental (6 hours)",
+          "target": [
+            {
+              "code": "MISC-0026",
+              "display": "ICL Rental (6 hours)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CSMB0098",
+          "display": "OT Rental (1 Hour)",
+          "target": [
+            {
+              "code": "MISC-0036",
+              "display": "OT Rental (1 Hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MLPM",
+          "display": "Medico Legal Postmortem",
+          "target": [
+            {
+              "code": "MISC-0034",
+              "display": "Medico Legal Postmortem",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PATCOUNSLE",
+          "display": "Patient Drug Counseling",
+          "target": [
+            {
+              "code": "MISC-0048",
+              "display": "Patient Drug Counseling",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PATCOUSLE2",
+          "display": "Pharmacy Counseling Notification",
+          "target": [
+            {
+              "code": "MISC-0050",
+              "display": "Pharmacy Counseling Notification",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PENFILDEVI",
+          "display": "Penfil Device Counseling",
+          "target": [
+            {
+              "code": "MISC-0049",
+              "display": "Penfil Device Counseling",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0149",
+          "display": "Request For Hearst > 800 km",
+          "target": [
+            {
+              "code": "MISC-0057",
+              "display": "Request For Hearst > 800 km",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0150",
+          "display": "Request For Ambulance",
+          "target": [
+            {
+              "code": "MISC-0053",
+              "display": "Request For Ambulance",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0151",
+          "display": "Request For Ambulance ( Charge )",
+          "target": [
+            {
+              "code": "MISC-0054",
+              "display": "Request For Ambulance ( Charge )",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0154",
+          "display": "Request For Hearst < 30 Km",
+          "target": [
+            {
+              "code": "MISC-0056",
+              "display": "Request For Hearst < 30 Km",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0155",
+          "display": "Request For Hearst> 30 Km- 800 km",
+          "target": [
+            {
+              "code": "MISC-0058",
+              "display": "Request For Hearst> 30 Km- 800 km",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0001",
+          "display": "OT Rental (1 hour)",
+          "target": [
+            {
+              "code": "MISC-0036",
+              "display": "OT Rental (1 Hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0002",
+          "display": "OT Rental (2 hour)",
+          "target": [
+            {
+              "code": "MISC-0040",
+              "display": "OT Rental (2 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0003",
+          "display": "OT Rental (3 hour)",
+          "target": [
+            {
+              "code": "MISC-0041",
+              "display": "OT Rental (3 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0004",
+          "display": "OT Rental (4 hour)",
+          "target": [
+            {
+              "code": "MISC-0042",
+              "display": "OT Rental (4 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0005",
+          "display": "OT Rental (5 hour)",
+          "target": [
+            {
+              "code": "MISC-0043",
+              "display": "OT Rental (5 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0006",
+          "display": "OT Rental (6 hour)",
+          "target": [
+            {
+              "code": "MISC-0044",
+              "display": "OT Rental (6 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0007",
+          "display": "OT Rental (7 hour)",
+          "target": [
+            {
+              "code": "MISC-0045",
+              "display": "OT Rental (7 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0008",
+          "display": "OT Rental (8 hour)",
+          "target": [
+            {
+              "code": "MISC-0046",
+              "display": "OT Rental (8 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0009",
+          "display": "OT Rental (9 hour)",
+          "target": [
+            {
+              "code": "MISC-0047",
+              "display": "OT Rental (9 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0010",
+          "display": "OT Rental (10 hour)",
+          "target": [
+            {
+              "code": "MISC-0037",
+              "display": "OT Rental (10 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0011",
+          "display": "OT Rental (11 hour)",
+          "target": [
+            {
+              "code": "MISC-0038",
+              "display": "OT Rental (11 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTOT0012",
+          "display": "OT Rental (12 hour)",
+          "target": [
+            {
+              "code": "MISC-0039",
+              "display": "OT Rental (12 hour)",
+              "equivalence": "equivalent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "https://id.kkmhub.moh.gov.my/order-catalogue/11-10010019",
+      "target": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/miscellaneous-order-my-core",
+      "element": [
+        {
+          "code": "CPM",
+          "display": "Clinical Postmortem",
+          "target": [
+            {
+              "code": "MISC-0006",
+              "display": "Clinical Postmortem",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "MLPM",
+          "display": "Medico Legal Postmortem",
+          "target": [
+            {
+              "code": "MISC-0034",
+              "display": "Medico Legal Postmortem",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAC",
+          "display": "Pre anaesthesia evaluation",
+          "target": [
+            {
+              "code": "MISC-0052",
+              "display": "Pre anaesthesia evaluation",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0149",
+          "display": "Kereta Jenazah > 800 km",
+          "target": [
+            {
+              "code": "MISC-0029",
+              "display": "Kereta Jenazah > 800 km",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0150",
+          "display": "Request For Ambulance (not charge)",
+          "target": [
+            {
+              "code": "MISC-0055",
+              "display": "Request For Ambulance (not charge)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0151",
+          "display": "Request For Ambulance ( Charge )",
+          "target": [
+            {
+              "code": "MISC-0054",
+              "display": "Request For Ambulance ( Charge )",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0154",
+          "display": "Kereta Jenazah < 30 Km",
+          "target": [
+            {
+              "code": "MISC-0027",
+              "display": "Kereta Jenazah < 30 Km",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PTC0155",
+          "display": "Kereta Jenazah > 30 Km- 800 km",
+          "target": [
+            {
+              "code": "MISC-0028",
+              "display": "Kereta Jenazah > 30 Km- 800 km",
+              "equivalence": "equivalent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

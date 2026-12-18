@@ -1,7 +1,7 @@
 ValueSet: PathologyPanelCP46MyCore
 Id: pathology-panel-c-p46-my-core
-Title: "Malaysian Pathology Catalogue - Panel: Renal Profie"
-Description: "Member orderable tests of Malaysian pathology panel C-P46 (Renal Profie). Membership is derived from the catalogue's orderable test code list."
+Title: "Malaysian Pathology Catalogue - Panel: Renal Profile"
+Description: "Member orderable tests of Malaysian pathology panel C-P46 (Renal Profile). Membership is derived from the catalogue's orderable test code list."
 * ^url = "https://standards.moh.gov.my/fhir/my-core/ValueSet/pathology-panel-c-p46-my-core"
 * ^version = "1.0.0"
 * ^status = #active

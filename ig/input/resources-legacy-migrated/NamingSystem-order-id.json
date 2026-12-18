@@ -1,0 +1,19 @@
+{
+  "resourceType": "NamingSystem",
+  "id": "order-id",
+  "name": "MYOrderIdentifierNamingSystem",
+  "status": "active",
+  "kind": "identifier",
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "Placer and filler order numbers issued by a facility. Each issuing facility has its own namespace: this root followed by \"/\" and the facility code from facility-my-core.",
+  "uniqueId": [
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/order",
+      "preferred": true
+    }
+  ],
+  "version": "2.2.0",
+  "experimental": false
+}

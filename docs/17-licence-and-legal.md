@@ -28,9 +28,23 @@ MY Core **references** the standards below. It does not copy, modify or redistri
 | DICOM | NEMA | Freely available. Referenced by canonical URL. |
 | RadLex | RSNA | Free to use with attribution. |
 | UCUM | Regenstrief Institute | Free. Declared `content = not-present`, per FHIR convention. |
+| WHO ATC | WHO Collaborating Centre for Drug Statistics Methodology | Referenced by canonical URL on medication and vaccine codes. ATC content is not redistributed here. |
+| WHO SMART ICVP | World Health Organization | CC BY-SA 3.0 IGO. A draft guide. A build dependency of the MY Core ICVP Vaccination profile only; its content is not copied into this guide. |
 | HL7 FHIR R4 and HL7 Terminology | HL7 International | Creative Commons Public Domain (CC0). |
 
 FHIR® and HL7® are registered trademarks of Health Level Seven International. Use of these marks does not constitute HL7 endorsement of this guide.
+
+## Terminology available on request
+
+Three terminologies used by MY Core are not published in this guide. Each can be requested.
+
+| Terminology | Owner | In this guide |
+|---|---|---|
+| SNOMED CT | SNOMED International. The National Release Centre is the Health Informatics Centre, Planning Division, MOH | Referenced by URL. No SNOMED CT content is published |
+| ICD-11 MMS | World Health Organization | Referenced by URL. No ICD-11 content is published |
+| Malaysian Drug Code (MDC) | Ministry of Health Malaysia | Named as a code system with no content. MDC codes are not published |
+
+To request any of them, write to **<datadigitalph@moh.gov.my>**.
 
 ## Canonical URLs
 
@@ -40,7 +54,7 @@ The rendered site on GitHub Pages is a publication route for the guide. It does 
 
 ## Status of this release
 
-Version 2.1 is published for vendor and provider review ahead of national adoption. Items subject to national policy are marked `PROVISIONAL` where they appear.
+Version 2.2 is published for vendor and provider review ahead of national adoption. Items subject to national policy are marked `PROVISIONAL` where they appear.
 
 ## Patient data
 

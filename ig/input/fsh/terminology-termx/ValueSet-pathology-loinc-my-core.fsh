@@ -5,7 +5,7 @@ Description: """NATIONAL SELECTION. The LOINC codes that the Malaysian Pathology
 
 The national orderable code remains the operational key for pathology; this value set is the LOINC side of the catalogue, for systems that exchange LOINC. Codes are published without display names: LOINC display text is maintained by Regenstrief and a terminology server holding LOINC supplies it on expansion."""
 * ^url = "https://standards.moh.gov.my/fhir/my-core/ValueSet/pathology-loinc-my-core"
-* ^version = "2.1.1"
+* ^version = "2.2.0"
 * ^status = #active
 * ^experimental = false
 * ^publisher = "Data Team, Digital Health Division, Ministry of Health Malaysia"
@@ -57,6 +57,7 @@ The national orderable code remains the operational key for pathology; this valu
 * http://loinc.org#713-8
 * http://loinc.org#714-6
 * http://loinc.org#716-1
+* http://loinc.org#718-7
 * http://loinc.org#731-0
 * http://loinc.org#736-9
 * http://loinc.org#737-7
@@ -482,6 +483,7 @@ The national orderable code remains the operational key for pathology; this valu
 * http://loinc.org#14745-4
 * http://loinc.org#14749-6
 * http://loinc.org#14768-6
+* http://loinc.org#14771-0
 * http://loinc.org#14788-4
 * http://loinc.org#14789-2
 * http://loinc.org#14796-7
@@ -1238,7 +1240,6 @@ The national orderable code remains the operational key for pathology; this valu
 * http://loinc.org#59615-5
 * http://loinc.org#59826-8
 * http://loinc.org#60014-8
-* http://loinc.org#60017-1
 * http://loinc.org#60033-8
 * http://loinc.org#60277-1
 * http://loinc.org#60474-4

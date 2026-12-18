@@ -1,0 +1,5112 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "patient-care-order-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/patient-care-order-my-core",
+  "version": "2.2.0",
+  "name": "PatientCareOrderMyCore",
+  "title": "Patient Care Orders (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "National list of patient care orders: nursing and ward care ordered for a patient. PROVISIONAL. Harmonised from the order catalogues of three MOH hospitals (Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh), as exported from their hospital information system and received on 16 December 2026. Items were merged only when their descriptions were identical apart from case, spacing and punctuation; spelling is as received. The list has not yet been reviewed by the content team, is not bound by any profile in MY Core 2.2, and its codes may be merged or withdrawn before it is made final. The source of every code is mappings/hospital-order-catalogue-merge.csv.",
+  "caseSensitive": true,
+  "valueSet": "https://standards.moh.gov.my/fhir/my-core/ValueSet/patient-care-order-my-core",
+  "content": "complete",
+  "count": 393,
+  "property": [
+    {
+      "code": "reportedBy",
+      "description": "Facility code (facility-my-core) of a hospital whose order catalogue carries this item.",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "PCARE-0001",
+      "display": "Administer Oxygen",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0002",
+      "display": "Airway Breathing Circulation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0003",
+      "display": "Allow Accompanying Person Pt To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0004",
+      "display": "Allow Breast Milk Up Till 4 Hrs Before Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0005",
+      "display": "Allow Light Breakfast at 7.00 am",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0006",
+      "display": "Allow Only Clear Fluids Up Till 4 hrs Before Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0007",
+      "display": "Ambulate Patient",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0008",
+      "display": "Anthral Feeding",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0009",
+      "display": "Apnoea Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0010",
+      "display": "Apply Bandage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0011",
+      "display": "Apply Condom Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0012",
+      "display": "Apply EMLA Cream On The Dorsum Of Hand 1 Hour Before Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0013",
+      "display": "Apply Hard Collar",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0014",
+      "display": "Apply Pressure Stocking",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0015",
+      "display": "Apply Soft Collar",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0016",
+      "display": "Apply Stockinette",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0017",
+      "display": "Apply Stump Bandage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0018",
+      "display": "Art Line",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0019",
+      "display": "Arterial Line Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0020",
+      "display": "Arterial Puncture For Arterial Blood Gas",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0021",
+      "display": "Aspiration",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0022",
+      "display": "Assist Chest Physio",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0023",
+      "display": "Assist Fiberoptic Intubation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0024",
+      "display": "Assisted Bath",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0025",
+      "display": "Asthma Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0026",
+      "display": "Attainment Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0027",
+      "display": "Barrier Nursing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0028",
+      "display": "Barrier Nursing Reverse",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0029",
+      "display": "Bed Bath",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0030",
+      "display": "Bed Bath (Spongging)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0031",
+      "display": "Behaviour Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0032",
+      "display": "Behavioural Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0033",
+      "display": "Bereavement Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0034",
+      "display": "BIS Sensor",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0035",
+      "display": "Bladder Irrigation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0036",
+      "display": "Blister Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0037",
+      "display": "Blood And Blood Products-Administration",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0038",
+      "display": "Blood Pressure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0039",
+      "display": "Blood Pressure Measurement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0040",
+      "display": "Bowel Preparation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0041",
+      "display": "Break -Fast And Re- Fast",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0042",
+      "display": "Breast Feeding Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0043",
+      "display": "Breathing Circuit",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0044",
+      "display": "Bring Antibiotics Along To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0045",
+      "display": "Capillary Refill Time",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0046",
+      "display": "Cardio Pulmonary Resuscitation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0047",
+      "display": "Care of Episiotomy Wound",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0048",
+      "display": "Care Of Gastrostomy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0049",
+      "display": "Care Of Patient On CRRT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0050",
+      "display": "Care Of Patient With Tracheastomy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0051",
+      "display": "Care Of Perineum (Swabbing)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0052",
+      "display": "Care of Tracheostomy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0053",
+      "display": "Care of Umbilical Cord",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0054",
+      "display": "Case Related Assessment (Other)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0055",
+      "display": "Case Related Consultation (Other)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0056",
+      "display": "Central Line Antibiotic Coated",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0057",
+      "display": "Central Line Non Antibiotic Coated",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0058",
+      "display": "Central Venous Line",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0059",
+      "display": "Cerebral Oximetry Pads",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0060",
+      "display": "Cervical Irrigation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0061",
+      "display": "Change Airway",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0062",
+      "display": "Change Indwelling Urinary Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0063",
+      "display": "Change Of Colostomy Bag",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0064",
+      "display": "Change Of Nasogastric Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0065",
+      "display": "Change of Ryles Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0066",
+      "display": "Change Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0067",
+      "display": "Change Underwater Seal Bottle",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0068",
+      "display": "Chest Physiotherapy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0069",
+      "display": "Chest Physiotherapy Before Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0070",
+      "display": "Chlorhexidine Bath",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0071",
+      "display": "Circulation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0072",
+      "display": "Clamp Urinary Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0073",
+      "display": "Clinical intake Interview",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0074",
+      "display": "Close Method Suction",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0075",
+      "display": "Coagulation Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0076",
+      "display": "Coal Tar Bath",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0077",
+      "display": "Coal Tar Scalp Shampoo",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0078",
+      "display": "Coal Tar Scalp Therapy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0079",
+      "display": "Cold Compress",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0080",
+      "display": "Colostomy Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0081",
+      "display": "Coma Nursing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0082",
+      "display": "Complete Nursing Care-Dil Patients",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0083",
+      "display": "Complete Rest In Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0084",
+      "display": "Consciousness Level Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0085",
+      "display": "Continuous Positive Airway Pressure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0086",
+      "display": "Corn Starch",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0087",
+      "display": "Counsel Patient",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0088",
+      "display": "Court Appearance",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0089",
+      "display": "CRRT Oxiris",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0090",
+      "display": "CRRT Prisma",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0091",
+      "display": "CRRT Prisma Flex",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0092",
+      "display": "Dangerously Ill List",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0093",
+      "display": "Defibrillation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0094",
+      "display": "Destrostix Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0095",
+      "display": "Developmental Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0096",
+      "display": "Diabetic Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0097",
+      "display": "Diabetic Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0098",
+      "display": "Diabetic Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0099",
+      "display": "Dialysis Catherer",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0100",
+      "display": "Dilate Pupil",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0101",
+      "display": "Dressing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0102",
+      "display": "DVT Stoking",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0103",
+      "display": "DVT-Preventive Stockinet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0104",
+      "display": "Ear Toilet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0105",
+      "display": "Elevate Foot of Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0106",
+      "display": "Elevate Head of Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0107",
+      "display": "Elevate Head/Foot Of Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0108",
+      "display": "Elevate Limbs",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0109",
+      "display": "Emergency Intubation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0110",
+      "display": "Enteral Nutrition",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0111",
+      "display": "External Podalic Version-Assist",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0112",
+      "display": "Family Conference (Counseling)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0113",
+      "display": "Family Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0114",
+      "display": "Family System Related Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0115",
+      "display": "Feeding",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0116",
+      "display": "Feeding Set",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0117",
+      "display": "Fetal Heart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0118",
+      "display": "Fetal Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0119",
+      "display": "Fetal Movement Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0120",
+      "display": "Fluid Restriction",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0121",
+      "display": "Foley's Catheater (CBD)-Insertion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0122",
+      "display": "Foley's Catheater (In-Out)-Insertion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0123",
+      "display": "Foot Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0124",
+      "display": "For Fiberoptic Intubation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0125",
+      "display": "G6PD Deficiency Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0126",
+      "display": "G6PD Screening",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0127",
+      "display": "Gastrostomy Feeding Application",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0128",
+      "display": "Glasgow Coma Scale Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0129",
+      "display": "Glucose Test Strip Blood",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0130",
+      "display": "Glucose Test Strip Urine",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0131",
+      "display": "GXM Blood",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0132",
+      "display": "Hair Shampoo",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0133",
+      "display": "Hair Treatment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0134",
+      "display": "Hand Washing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0135",
+      "display": "Health Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0136",
+      "display": "Hearing Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0137",
+      "display": "Heart Rate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0138",
+      "display": "Heart Rate Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0139",
+      "display": "Heel Prick Capillary Blood Sampling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0140",
+      "display": "HMEF",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0141",
+      "display": "Home Oxygen",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0142",
+      "display": "Home-Base Card",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0143",
+      "display": "ICP Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0144",
+      "display": "Immobilization",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0145",
+      "display": "Immunization Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0146",
+      "display": "Impression for study model",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0147",
+      "display": "Inborn Error Of Metabolism Screening",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0148",
+      "display": "Incentive Inspiratory Spirometry",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0149",
+      "display": "Incubator Nursing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0150",
+      "display": "Incubator-Send To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0151",
+      "display": "Indirect Calorimetry",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0152",
+      "display": "Infant Feeding",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0153",
+      "display": "Infant Massage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0154",
+      "display": "Infant Transport",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0155",
+      "display": "Inform Counsellors",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0156",
+      "display": "Inform Doctor Immediately",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0157",
+      "display": "Inform Police",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0158",
+      "display": "Inform Relatives",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0159",
+      "display": "Inform Specialist",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0160",
+      "display": "Inform Tissue Organ Procurement Team",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0161",
+      "display": "Infuse Dextrose 5% From 12.00 MIDNIGHT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0162",
+      "display": "Infuse Intravenous Fluid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0163",
+      "display": "Inhalation With Aerochamber",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0164",
+      "display": "Insert Airway",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0165",
+      "display": "Insert Central Venous Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0166",
+      "display": "Insert Indwelling Urinary Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0167",
+      "display": "Insert Intravenous Cannula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0168",
+      "display": "Insert Pleural Drain",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0169",
+      "display": "Insert Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0170",
+      "display": "Intellectual Functioning Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0171",
+      "display": "Intra Aortic Ballon Catherer",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0172",
+      "display": "Intra Aortic Ballon Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0173",
+      "display": "Intraosseous Access",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0174",
+      "display": "Intraosseous Line",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0175",
+      "display": "Intravenous Cannula-Insertion/Removal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0176",
+      "display": "Isolation Nursing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0177",
+      "display": "IV Line Before Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0178",
+      "display": "Jujenostomy Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0179",
+      "display": "Labour Progress Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0180",
+      "display": "Labour Progress Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0181",
+      "display": "Lactation Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0182",
+      "display": "Last Office",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0183",
+      "display": "Lavage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0184",
+      "display": "Limb Physiotherapy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0185",
+      "display": "Long Term Ventilation (Home Visit)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0186",
+      "display": "LTV Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0187",
+      "display": "Magnesium Sulphate Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0188",
+      "display": "Maintain Neutral Thermal Enviroment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0189",
+      "display": "Mantoux Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0190",
+      "display": "Manual Bagging",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0191",
+      "display": "Measure Abdominal Girth",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0192",
+      "display": "Measure Circumference of Head",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0193",
+      "display": "Measure Circumference of Neck",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0194",
+      "display": "Measure Girth",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0195",
+      "display": "Measure Head Circumference",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0196",
+      "display": "Measure Height",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0197",
+      "display": "Measure Length Of Baby",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0198",
+      "display": "Medical Nutrition Therapy Intervention",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0199",
+      "display": "Medical Nutrition Therapy Presumption",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0200",
+      "display": "Medical Report",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0201",
+      "display": "Medico-legal Related Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0202",
+      "display": "Mental Status Examination",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0203",
+      "display": "Morse Fall Assessment Chart - Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0204",
+      "display": "Mother Accompany Child",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0205",
+      "display": "N/Ventilator Bacterial Filter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0206",
+      "display": "N/Ventilator Bipap Mask",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0207",
+      "display": "N/Ventilator Bipap Tubing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0208",
+      "display": "Nasal Toilet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0209",
+      "display": "NBM From 12.00 Midnight",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0210",
+      "display": "Nebulization",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0211",
+      "display": "Nebulize Pt 6 Hrly Before Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0212",
+      "display": "Nebulize Pt Before Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0213",
+      "display": "Neonatal Jaundice Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0214",
+      "display": "Nephrotic Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0215",
+      "display": "Neuro-Psychological Functioning Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0216",
+      "display": "New Born Screening",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0217",
+      "display": "Newborn-Admission",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0218",
+      "display": "Newborn-Head Box Oxygen",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0219",
+      "display": "Newborn-Stomach Washout",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0220",
+      "display": "Nil Orally",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0221",
+      "display": "Nil Per Orally (NBM)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0222",
+      "display": "No Need Premedication",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0223",
+      "display": "Notify Adverse Blood Reaction",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0224",
+      "display": "Notify Adverse Drug Reaction",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0225",
+      "display": "Notify Communicable Disease",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0226",
+      "display": "Nutrition Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0227",
+      "display": "Observation-Pain Score",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0228",
+      "display": "Open Resuscitaire Nursing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0229",
+      "display": "OR Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0230",
+      "display": "Oral Hygiene",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0231",
+      "display": "Oral Hygiene Teaching",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0232",
+      "display": "Oral Toilet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0233",
+      "display": "Oral Toileting",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0234",
+      "display": "Orientate Patient On Admission",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0235",
+      "display": "Oxygen Therapy Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0236",
+      "display": "Oxygen-Administration",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0237",
+      "display": "P.A Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0238",
+      "display": "Pacing Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0239",
+      "display": "Pad and Bandage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0240",
+      "display": "Pad Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0241",
+      "display": "Paediatric Basic Life Support Training",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0242",
+      "display": "Pain Free Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0243",
+      "display": "Pain Score",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0244",
+      "display": "Palliative Care Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0245",
+      "display": "Paring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0246",
+      "display": "Patient Drug Counselling",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0247",
+      "display": "Patient Health Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0248",
+      "display": "Patient Safety",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0249",
+      "display": "Peak Flow",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0250",
+      "display": "Peak Flow Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0251",
+      "display": "Penilaian Pemakanan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0252",
+      "display": "Per Rectum Examination",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0253",
+      "display": "Perform Dextrostix Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0254",
+      "display": "Pericardial Drain",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0255",
+      "display": "Perineal Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0256",
+      "display": "Perineal Care OLD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0257",
+      "display": "Peripheral Arterial Cannulation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0258",
+      "display": "Peripheral Arterial Cannulation-Change Site",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0259",
+      "display": "Peripheral Arterial Catheterization",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0260",
+      "display": "Peripheral IV Cannulation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0261",
+      "display": "Peripheral IV Cannulation-Change Site",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0262",
+      "display": "Peripheral Long Line Insertion",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0263",
+      "display": "Peripheral Venous Catheterization",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0264",
+      "display": "Peritoneal Drain",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0265",
+      "display": "Personality Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0266",
+      "display": "Phototherapy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0267",
+      "display": "Phototherapy-Baby",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0268",
+      "display": "Physiotherapy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0269",
+      "display": "Pleural Drain",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0270",
+      "display": "Portable Incubator To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0271",
+      "display": "Position Patient",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0272",
+      "display": "Post Natal Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0273",
+      "display": "Postural Drainage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0274",
+      "display": "Pre Eclampsia Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0275",
+      "display": "Pressure Bandage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0276",
+      "display": "Pressure Sore Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0277",
+      "display": "Primasol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0278",
+      "display": "Propped Up Patient When Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0279",
+      "display": "Protective Plastic Sheeting Or Cover",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0280",
+      "display": "Psoriasis Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0281",
+      "display": "Psycho-Emotion Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0282",
+      "display": "Psychological Assessment Report",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0283",
+      "display": "Pulmonary Toilet (TMSL)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0284",
+      "display": "Pulse",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0285",
+      "display": "Pulse Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0286",
+      "display": "Radiant Warmer Nursing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0287",
+      "display": "Release of IMF",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0288",
+      "display": "Remove CBD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0289",
+      "display": "Remove Central Venous Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0290",
+      "display": "Remove Condom Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0291",
+      "display": "Remove Drainage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0292",
+      "display": "Remove Foreign Body",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0293",
+      "display": "Remove Genta Beads",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0294",
+      "display": "Remove Indwelling Urinary Catheter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0295",
+      "display": "Remove Intravenous Cannula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0296",
+      "display": "Remove Pleural Drain",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0297",
+      "display": "Remove Skin Closures",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0298",
+      "display": "Remove Tube",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0299",
+      "display": "Remove Urinary Catheter In Newborn",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0300",
+      "display": "Repeat Lab Investigations As Indicated",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0301",
+      "display": "Request For Porter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0302",
+      "display": "Request For Porter ( 7 am - 9 pm )",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0303",
+      "display": "Request For Porter ( 9 pm -7am )",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0304",
+      "display": "Respiration",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0305",
+      "display": "Respiratory Rate Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0306",
+      "display": "Rest In Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0307",
+      "display": "Restrain Patient",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0308",
+      "display": "Resuscitation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0309",
+      "display": "Resuturing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0310",
+      "display": "Rewarming Hypothermic Infant",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0311",
+      "display": "Risk Assessment",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0312",
+      "display": "School Attendance (SDH)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0313",
+      "display": "Sedation Score",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0314",
+      "display": "Seizure Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0315",
+      "display": "Semen Analysis And Preparation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0316",
+      "display": "Sent Blood Together With Pt To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0317",
+      "display": "Sent Pt In Left Lateral Position",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0318",
+      "display": "Serve All Cardiac Drugs On The Morning Of Op Day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0319",
+      "display": "Serve Antihypertensive Drugs 1 Hour Before Sending to OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0320",
+      "display": "Serve Antihypertensive Drugs On The Morning Of op Day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0321",
+      "display": "Serve Medications At 6.00 am On The Day Of Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0322",
+      "display": "Serve Premedication Drugs At 6.00 am With Minimal H20",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0323",
+      "display": "Serve Premedication Drugs At 7.00 am With Minimal H20",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0324",
+      "display": "Serve Selected Cardiac Drugs On The Morning Of Op Day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0325",
+      "display": "Serve To Antacids Before Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0326",
+      "display": "Servo Control Mode -Temp Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0327",
+      "display": "Set IV Line Before Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0328",
+      "display": "Shaving",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0329",
+      "display": "Sitz Bath",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0330",
+      "display": "Skin Preparation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0331",
+      "display": "Sleep Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0332",
+      "display": "Sleep Studies",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0333",
+      "display": "Snake Bite Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0334",
+      "display": "Speculum Examination-Assist",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0335",
+      "display": "Splinting",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0336",
+      "display": "SPO2 Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0337",
+      "display": "Steam Inhalation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0338",
+      "display": "Stoma Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0339",
+      "display": "Stool Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0340",
+      "display": "Suctioning",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0341",
+      "display": "Suicidal Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0342",
+      "display": "Suture Removal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0343",
+      "display": "Suture Removal (STO) Extra-Oral",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0344",
+      "display": "Suture Removal (STO) Intra-Oral",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0345",
+      "display": "Temperature",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0346",
+      "display": "Temporary Pacemaker Monitoring",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0347",
+      "display": "Tepid Sponging",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0348",
+      "display": "Terapi Diet Berkumpulan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0349",
+      "display": "Terapi Diet Individu",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0350",
+      "display": "Terapi Diet Individu: Pemakanan Enteral",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0351",
+      "display": "Terapi Diet Individu: Tambahan Pemakanan Oral",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0352",
+      "display": "Thalassaemia Education",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0353",
+      "display": "Time Contraction",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0354",
+      "display": "To Book ICU Bed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0355",
+      "display": "To Do Chest X-RAY",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0356",
+      "display": "To Do RBS On The Morning Of Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0357",
+      "display": "To Get Consent",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0358",
+      "display": "To Get High Risk Consent",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0359",
+      "display": "To Give IV Metoclopromide 10 mg 1 Hour Before Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0360",
+      "display": "To Give IV Ranitidine 50 mg Before Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0361",
+      "display": "To Give O2 Via Facemask/nasal Prong When Sending To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0362",
+      "display": "To Monitor Vital Signs On The Way To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0363",
+      "display": "To Sent Incubator To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0364",
+      "display": "To Serve NSAID's 1 Hour Before Op",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0365",
+      "display": "Top & Tail Baby",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0366",
+      "display": "Top To Toe",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0367",
+      "display": "Tracheostomy Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0368",
+      "display": "Transfer Patient",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0369",
+      "display": "Transfuse Blood/Blood Product",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0370",
+      "display": "Urinary Bladder Catheterization",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0371",
+      "display": "Urinary Catheter Release",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0372",
+      "display": "Urinary Catheter Removal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0373",
+      "display": "Urinary Catheterisation In Newborn",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0374",
+      "display": "Urine Pregnancy Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0375",
+      "display": "Urine Specimen Via Urine Bag",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0376",
+      "display": "Urine Strip Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0377",
+      "display": "Ventilator Bacterial Filter",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0378",
+      "display": "Vital Sign Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0379",
+      "display": "Vital Signs/Fetal Heart-On The Way To OT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0380",
+      "display": "Vomit Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0381",
+      "display": "Vulva Swabbing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0382",
+      "display": "Weaning Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0383",
+      "display": "Weigh Diapers",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0384",
+      "display": "Weight",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0385",
+      "display": "Weight Chart OLD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0386",
+      "display": "Withdrawal Chart",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0387",
+      "display": "Withhold All Anticoagulants",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0388",
+      "display": "Withhold All Diabetic Drugs On The Morning Of Op Day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0389",
+      "display": "Wound Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0390",
+      "display": "Wound Care Management",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0391",
+      "display": "Wound Care OLD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0392",
+      "display": "Wound Inspection",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "PCARE-0393",
+      "display": "Wound Irrigation",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    }
+  ]
+}

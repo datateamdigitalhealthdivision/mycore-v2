@@ -14,6 +14,7 @@ CodeSystem/diagnosis-role-my-core
 CodeSystem/diagnostic-procedure-my-core
 CodeSystem/discharge-disposition-my-core
 CodeSystem/district-my-core
+CodeSystem/drug-dose-form-my-core
 CodeSystem/ethnic-my-core
 CodeSystem/imaging-my-core
 CodeSystem/imaging-region-my-core
@@ -24,6 +25,9 @@ CodeSystem/nutritionist-consultation-my-core
 CodeSystem/organization-category-my-core
 CodeSystem/organization-type-my-core
 CodeSystem/person-title-my-core
+CodeSystem/phis-frequency-my-core
+CodeSystem/phis-route-my-core
+CodeSystem/phis-uom-my-core
 CodeSystem/phlebotomy-my-core
 CodeSystem/practitioner-role-code-my-core
 CodeSystem/reason-code-my-core
@@ -37,10 +41,15 @@ CodeSystem/visit-type-my-core
 CodeSystem/ward-category-my-core
 CodeSystem/ward-class-my-core
 CodeSystem/ward-specialty-my-core
+NamingSystem/accession-number
+NamingSystem/document-id
 NamingSystem/encounter-id
 NamingSystem/my-kad-no
+NamingSystem/order-id
 NamingSystem/organization-id
+NamingSystem/patient-foreign-worker
 NamingSystem/patient-mrn
+NamingSystem/patient-newborn
 NamingSystem/professional-registration-no
 StructureDefinition/address-district-my-core
 StructureDefinition/ethnic-my-core
@@ -48,6 +57,7 @@ StructureDefinition/religion-my-core
 ValueSet/diagnosis-role-my-core
 ValueSet/discharge-disposition-my-core
 ValueSet/district-my-core
+ValueSet/drug-dose-form-my-core
 ValueSet/ethnic-my-core
 ValueSet/imaging-region-my-core
 ValueSet/lab-method-my-core
@@ -55,6 +65,9 @@ ValueSet/location-type-my-core
 ValueSet/organization-category-my-core
 ValueSet/organization-type-my-core
 ValueSet/person-title-my-core
+ValueSet/phis-frequency-my-core
+ValueSet/phis-route-my-core
+ValueSet/phis-uom-my-core
 ValueSet/reason-code-my-core
 ValueSet/religion-my-core
 ValueSet/specimen-container-type-my-core

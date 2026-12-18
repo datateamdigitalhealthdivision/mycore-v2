@@ -319,6 +319,18 @@ def _ig_version() -> str:
 IG_VERSION = _ig_version()
 
 
+# Titles and descriptions for legacy lists returned to publication in MY Core 2.2.
+# Metadata only: the concepts are exactly as published in MY Core 2.0.
+_PHIS_NOTE = (' PROVISIONAL. Republished unchanged from MY Core 2.0 for the 2.2 medication profiles; '
+              'the content has not been reviewed for 2.2 and the bindings to it are extensible.')
+PUBLICATION_OVERRIDES = {
+    'phis-route-my-core': ('PhIS Route Of Administration', 'Routes of administration as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+    'phis-frequency-my-core': ('PhIS Dose Frequency', 'Dose frequencies as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+    'phis-uom-my-core': ('PhIS Unit Of Measure', 'Units of measure as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+    'drug-dose-form-my-core': ('Drug Dose Form', 'Pharmaceutical dose forms as coded in the Pharmacy Information System (PhIS).' + _PHIS_NOTE),
+}
+
+
 def stamp_publication_metadata(resource: dict) -> None:
     """Normalise publication metadata on every regenerated artefact (CHG-42).
 
@@ -331,6 +343,11 @@ def stamp_publication_metadata(resource: dict) -> None:
     """
     rt = resource.get('resourceType', '')
     resource['version'] = IG_VERSION
+    override = PUBLICATION_OVERRIDES.get(resource.get('id', ''))
+    if override and rt in ('CodeSystem', 'ValueSet'):
+        resource['title'] = override[0] if rt == 'CodeSystem' else override[0] + ' (value set)'
+        resource['description'] = override[1]
+        resource['publisher'] = DEFAULT_PUBLISHER
     resource.setdefault('status', 'active')
     resource['experimental'] = False
     if rt == 'CodeSystem':
@@ -361,94 +378,66 @@ def publish_resource(resource: dict, source_path: str, processed_rows: list, leg
 
 
 def naming_systems() -> list[dict]:
-    return [
-        {
-            'resourceType': 'NamingSystem',
-            'id': 'my-kad-no',
-            'name': 'MYKadNumberNamingSystem',
-            'status': 'active',
-            'kind': 'identifier',
-            'date': '2026-04-02',
-            'publisher': DEFAULT_PUBLISHER,
-            'description': 'Draft naming system for the Malaysian civil identity number namespace used in MY Core examples.',
-            'uniqueId': [
-                {
-                    'type': 'uri',
-                    'value': 'https://id.kkmhub.moh.gov.my/sid/my-kad-no',
-                    'preferred': True,
-                }
-            ],
-        },
-        {
-            'resourceType': 'NamingSystem',
-            'id': 'patient-mrn',
-            'name': 'MYPatientMedicalRecordNumberNamingSystem',
-            'status': 'active',
-            'kind': 'identifier',
-            'date': '2026-04-02',
-            'publisher': DEFAULT_PUBLISHER,
-            'description': 'Draft naming system for local patient medical record numbers within the MyEHR publication model.',
-            'uniqueId': [
-                {
-                    'type': 'uri',
-                    'value': 'https://id.kkmhub.moh.gov.my/sid/patient-mrn',
-                    'preferred': True,
-                }
-            ],
-        },
-        {
-            'resourceType': 'NamingSystem',
-            'id': 'encounter-id',
-            'name': 'MYEncounterIdentifierNamingSystem',
-            'status': 'active',
-            'kind': 'identifier',
-            'date': '2026-04-02',
-            'publisher': DEFAULT_PUBLISHER,
-            'description': 'Draft naming system for encounter identifiers used in MY Core examples and starter workflow bundles.',
-            'uniqueId': [
-                {
-                    'type': 'uri',
-                    'value': 'https://id.kkmhub.moh.gov.my/sid/encounter-id',
-                    'preferred': True,
-                }
-            ],
-        },
-        {
-            'resourceType': 'NamingSystem',
-            'id': 'professional-registration-no',
-            'name': 'MYProfessionalRegistrationNumberNamingSystem',
-            'status': 'active',
-            'kind': 'identifier',
-            'date': '2026-04-02',
-            'publisher': DEFAULT_PUBLISHER,
-            'description': 'Draft naming system for healthcare professional registration numbers used in MY Core examples.',
-            'uniqueId': [
-                {
-                    'type': 'uri',
-                    'value': 'https://id.kkmhub.moh.gov.my/sid/professional-registration-no',
-                    'preferred': True,
-                }
-            ],
-        },
-        {
-            'resourceType': 'NamingSystem',
-            'id': 'organization-id',
-            'name': 'MYOrganizationIdentifierNamingSystem',
-            'status': 'active',
-            'kind': 'identifier',
-            'date': '2026-04-02',
-            'publisher': DEFAULT_PUBLISHER,
-            'description': 'Draft naming system for organisation identifiers used in the MY Core baseline.',
-            'uniqueId': [
-                {
-                    'type': 'uri',
-                    'value': 'https://id.kkmhub.moh.gov.my/sid/organization-id',
-                    'preferred': True,
-                }
-            ],
-        },
-    ]
+    """Identifier namespaces the profiles and examples actually use.
 
+    Since the consolidated scheme of 14 Sep 2026 the profiles use
+    https://id.kkmhub.moh.gov.my/{domain}/{identifier}. Until 2.2 the five
+    NamingSystems published here still carried the older /sid/ addresses,
+    so the registry disagreed with the profiles (issue #38). The /sid/
+    address is kept on each as a non-preferred uniqueId so that older data
+    can still be recognised.
+    """
+    per_facility = ' Each issuing facility has its own namespace: this root followed by "/" and the facility code from facility-my-core.'
+
+    def ns(resource_id, name, description, preferred, legacy=None):
+        unique = [{'type': 'uri', 'value': preferred, 'preferred': True}]
+        if legacy:
+            unique.append({'type': 'uri', 'value': legacy, 'preferred': False,
+                           'comment': 'Address published before MY Core 2.2. Do not use in new data.'})
+        return {
+            'resourceType': 'NamingSystem',
+            'id': resource_id,
+            'name': name,
+            'status': 'active',
+            'kind': 'identifier',
+            'date': '2026-12-17',
+            'publisher': DEFAULT_PUBLISHER,
+            'description': description,
+            'uniqueId': unique,
+        }
+
+    return [
+        ns('my-kad-no', 'MYKadNumberNamingSystem',
+           'Malaysian civil identity number issued by JPN. MyKad, MyKid, MyTentera and MyPolis are one identifier and share this namespace.',
+           f'{ID_ROOT}/patient/nric', f'{ID_ROOT}/sid/my-kad-no'),
+        ns('patient-newborn', 'MYNewbornIdentifierNamingSystem',
+           'Identifier for a newborn who has no JPN identity number yet.',
+           f'{ID_ROOT}/patient/newborn'),
+        ns('patient-foreign-worker', 'MYForeignWorkerIdentifierNamingSystem',
+           'Identifier for a foreign worker.',
+           f'{ID_ROOT}/patient/foreign-worker'),
+        ns('patient-mrn', 'MYPatientMedicalRecordNumberNamingSystem',
+           'Medical record number issued by a facility.' + per_facility,
+           f'{ID_ROOT}/patient/mrn', f'{ID_ROOT}/sid/patient-mrn'),
+        ns('encounter-id', 'MYEncounterIdentifierNamingSystem',
+           'Encounter identifier issued by a facility.' + per_facility,
+           f'{ID_ROOT}/encounter', f'{ID_ROOT}/sid/encounter-id'),
+        ns('professional-registration-no', 'MYProfessionalRegistrationNumberNamingSystem',
+           'Registration number issued to a health professional by the registering body.',
+           f'{ID_ROOT}/practitioner/registration', f'{ID_ROOT}/sid/professional-registration-no'),
+        ns('organization-id', 'MYOrganizationIdentifierNamingSystem',
+           'National facility code from facility-my-core. This is the system of Organization.identifier[facilityCode].',
+           f'{ID_ROOT}/facility', f'{ID_ROOT}/sid/organization-id'),
+        ns('order-id', 'MYOrderIdentifierNamingSystem',
+           'Placer and filler order numbers issued by a facility.' + per_facility,
+           f'{ID_ROOT}/order'),
+        ns('accession-number', 'MYAccessionNumberNamingSystem',
+           'Radiology accession number issued by a facility. The value follows the DICOM Data Standard: the facility accession prefix followed by a 12-digit counter.' + per_facility,
+           f'{ID_ROOT}/accession'),
+        ns('document-id', 'MYDocumentIdentifierNamingSystem',
+           'Clinical document identifier issued by a facility.' + per_facility,
+           f'{ID_ROOT}/document'),
+    ]
 
 def helper_code_system(resource_id: str, name: str, title: str, description: str, concepts: list[dict]) -> dict:
     url = f'{NEW_ROOT}/CodeSystem/{resource_id}'

@@ -1,0 +1,19 @@
+{
+  "resourceType": "NamingSystem",
+  "id": "patient-newborn",
+  "name": "MYNewbornIdentifierNamingSystem",
+  "status": "active",
+  "kind": "identifier",
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "Identifier for a newborn who has no JPN identity number yet.",
+  "uniqueId": [
+    {
+      "type": "uri",
+      "value": "https://id.kkmhub.moh.gov.my/patient/newborn",
+      "preferred": true
+    }
+  ],
+  "version": "2.2.0",
+  "experimental": false
+}

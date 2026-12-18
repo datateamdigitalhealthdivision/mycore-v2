@@ -1,0 +1,1887 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "departmental-diagnostic-order-hospital-to-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/ConceptMap/departmental-diagnostic-order-hospital-to-my-core",
+  "version": "2.2.0",
+  "name": "DepartmentalDiagnosticOrderHospitalToMyCore",
+  "title": "Departmental Diagnostic Orders - hospital codes to national codes (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "PROVISIONAL. Maps each hospital's own order catalogue code to the provisional national code in departmental-diagnostic-order-my-core. One group per hospital. The source system of a group is https://id.kkmhub.moh.gov.my/order-catalogue/{facilityCode}, a PROVISIONAL address for that hospital's own order catalogue codes; the hospitals are Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh.",
+  "targetCanonical": "https://standards.moh.gov.my/fhir/my-core/ValueSet/departmental-diagnostic-order-my-core",
+  "group": [
+    {
+      "source": "https://id.kkmhub.moh.gov.my/order-catalogue/11-10090018",
+      "target": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/departmental-diagnostic-order-my-core",
+      "element": [
+        {
+          "code": "0UJTZZZ",
+          "display": "Doppler Study-Gynae",
+          "target": [
+            {
+              "code": "DDIAG-0024",
+              "display": "Doppler Study-Gynae",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "0UJVZZZ",
+          "display": "Transvaginal Scan - Gynae",
+          "target": [
+            {
+              "code": "DDIAG-0116",
+              "display": "Transvaginal Scan - Gynae",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "1000001",
+          "display": "Ultrasound Obstetrics",
+          "target": [
+            {
+              "code": "DDIAG-0127",
+              "display": "Ultrasound Obstetrics",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ANEST001",
+          "display": "Transesophageal Echo (TEE)-Anest",
+          "target": [
+            {
+              "code": "DDIAG-0113",
+              "display": "Transesophageal Echo (TEE)-Anest",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD002",
+          "display": "Abdominal Angiogram",
+          "target": [
+            {
+              "code": "DDIAG-0001",
+              "display": "Abdominal Angiogram",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD0020",
+          "display": "Echocardiogram (TTE) (2D)",
+          "target": [
+            {
+              "code": "DDIAG-0029",
+              "display": "Echocardiogram (TTE) (2D)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD0022",
+          "display": "Portable Echo - C/thorasic",
+          "target": [
+            {
+              "code": "DDIAG-0090",
+              "display": "Portable Echo - C/thorasic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD003",
+          "display": "Implantable Cardioverter Device (ICD) Check At Clinic",
+          "target": [
+            {
+              "code": "DDIAG-0057",
+              "display": "Implantable Cardioverter Device (ICD) Check At Clinic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD004",
+          "display": "Angiogram",
+          "target": [
+            {
+              "code": "DDIAG-0004",
+              "display": "Angiogram",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD005",
+          "display": "Aortic Valvuloplasty",
+          "target": [
+            {
+              "code": "DDIAG-0005",
+              "display": "Aortic Valvuloplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD006",
+          "display": "Arteriogram",
+          "target": [
+            {
+              "code": "DDIAG-0006",
+              "display": "Arteriogram",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD0069",
+          "display": "Transesophageal Echo (TEE)-C/thorasic",
+          "target": [
+            {
+              "code": "DDIAG-0114",
+              "display": "Transesophageal Echo (TEE)-C/thorasic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD007",
+          "display": "Balloon Atrial Septostomy",
+          "target": [
+            {
+              "code": "DDIAG-0009",
+              "display": "Balloon Atrial Septostomy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD008",
+          "display": "Balloon Valvuloplasty",
+          "target": [
+            {
+              "code": "DDIAG-0013",
+              "display": "Balloon Valvuloplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD009",
+          "display": "Balloon Dilat. (Valvuloplasty)(Aortic)",
+          "target": [
+            {
+              "code": "DDIAG-0010",
+              "display": "Balloon Dilat. (Valvuloplasty)(Aortic)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD010",
+          "display": "Balloon Dilatition Of Coarctation Of Aorta (Paed)",
+          "target": [
+            {
+              "code": "DDIAG-0012",
+              "display": "Balloon Dilatition Of Coarctation Of Aorta (Paed)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD011",
+          "display": "Balloon Dilat. (Valvuloplasty-Pulmonary)",
+          "target": [
+            {
+              "code": "DDIAG-0011",
+              "display": "Balloon Dilat. (Valvuloplasty-Pulmonary)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD013",
+          "display": "Ballon Angioplasty with Stents (BAS)",
+          "target": [
+            {
+              "code": "DDIAG-0008",
+              "display": "Ballon Angioplasty with Stents (BAS)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD017",
+          "display": "Coil Embolization Of Coronary Fistulae",
+          "target": [
+            {
+              "code": "DDIAG-0018",
+              "display": "Coil Embolization Of Coronary Fistulae",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD020",
+          "display": "Echocardiogram (TTE) (2D)",
+          "target": [
+            {
+              "code": "DDIAG-0029",
+              "display": "Echocardiogram (TTE) (2D)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD021",
+          "display": "Electrophysiology Study (EPS)",
+          "target": [
+            {
+              "code": "DDIAG-0035",
+              "display": "Electrophysiology Study (EPS)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD024",
+          "display": "Foetal Echocardiogram",
+          "target": [
+            {
+              "code": "DDIAG-0044",
+              "display": "Foetal Echocardiogram",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD025",
+          "display": "Heart Catheterization & Angiogram (Adult)",
+          "target": [
+            {
+              "code": "DDIAG-0047",
+              "display": "Heart Catheterization & Angiogram (Adult)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD026",
+          "display": "Heart Catheterization & Angiogram (Paediatric)",
+          "target": [
+            {
+              "code": "DDIAG-0048",
+              "display": "Heart Catheterization & Angiogram (Paediatric)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD027",
+          "display": "Holter Monitoring",
+          "target": [
+            {
+              "code": "DDIAG-0049",
+              "display": "Holter Monitoring",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD028",
+          "display": "I.A.B.P",
+          "target": [
+            {
+              "code": "DDIAG-0051",
+              "display": "I.A.B.P",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD029",
+          "display": "Foetal Echocardiogram (Paed Cardio)(2D)",
+          "target": [
+            {
+              "code": "DDIAG-0045",
+              "display": "Foetal Echocardiogram (Paed Cardio)(2D)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD031",
+          "display": "Implantable Cardioverter Device (ICD) - Implantation",
+          "target": [
+            {
+              "code": "DDIAG-0055",
+              "display": "Implantable Cardioverter Device (ICD) - Implantation",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD032",
+          "display": "Implantable Cardioverter Device (ICD) Check",
+          "target": [
+            {
+              "code": "DDIAG-0056",
+              "display": "Implantable Cardioverter Device (ICD) Check",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD038",
+          "display": "Pacemaker Check - Dual Chamber",
+          "target": [
+            {
+              "code": "DDIAG-0069",
+              "display": "Pacemaker Check - Dual Chamber",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD039",
+          "display": "Pacemaker Check - Single Chamber",
+          "target": [
+            {
+              "code": "DDIAG-0070",
+              "display": "Pacemaker Check - Single Chamber",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD041",
+          "display": "Pacemaker Permanent Program",
+          "target": [
+            {
+              "code": "DDIAG-0074",
+              "display": "Pacemaker Permanent Program",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD042",
+          "display": "Pacemaker Permanent Dual Chamber Program",
+          "target": [
+            {
+              "code": "DDIAG-0072",
+              "display": "Pacemaker Permanent Dual Chamber Program",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD044",
+          "display": "Pacemaker Permanent Single Chamber Program",
+          "target": [
+            {
+              "code": "DDIAG-0075",
+              "display": "Pacemaker Permanent Single Chamber Program",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD046",
+          "display": "Pacemaker Temporary",
+          "target": [
+            {
+              "code": "DDIAG-0077",
+              "display": "Pacemaker Temporary",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD048",
+          "display": "Patent Ductus Arteriosus (PDA) Occlusion By Occluder Device",
+          "target": [
+            {
+              "code": "DDIAG-0078",
+              "display": "Patent Ductus Arteriosus (PDA) Occlusion By Occluder Device",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD049",
+          "display": "Patent Ductus Ateriosus Occlusion By Coil",
+          "target": [
+            {
+              "code": "DDIAG-0079",
+              "display": "Patent Ductus Ateriosus Occlusion By Coil",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD051",
+          "display": "Percut. Transluminal Coron. Angioplasty (PTCA)",
+          "target": [
+            {
+              "code": "DDIAG-0080",
+              "display": "Percut. Transluminal Coron. Angioplasty (PTCA)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD052",
+          "display": "Percut. Transluminal Coron. Rotational Ablation (PTCRA)",
+          "target": [
+            {
+              "code": "DDIAG-0081",
+              "display": "Percut. Transluminal Coron. Rotational Ablation (PTCRA)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD053",
+          "display": "Percutt. Transeptal Mitral Commisurotomy (PTMC)",
+          "target": [
+            {
+              "code": "DDIAG-0083",
+              "display": "Percutt. Transeptal Mitral Commisurotomy (PTMC)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD056",
+          "display": "Radiofrequency Catheter Ablation",
+          "target": [
+            {
+              "code": "DDIAG-0093",
+              "display": "Radiofrequency Catheter Ablation",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD059",
+          "display": "Rt & Lt Heart Catheterization (Coron. Angiogram- Adult)",
+          "target": [
+            {
+              "code": "DDIAG-0100",
+              "display": "Rt & Lt Heart Catheterization (Coron. Angiogram- Adult)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD060",
+          "display": "Rt & Lt Heart Catheterization For Cardiac Output - Adult",
+          "target": [
+            {
+              "code": "DDIAG-0101",
+              "display": "Rt & Lt Heart Catheterization For Cardiac Output - Adult",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD061",
+          "display": "Rt Heart Catheterization (No Angiogram)",
+          "target": [
+            {
+              "code": "DDIAG-0102",
+              "display": "Rt Heart Catheterization (No Angiogram)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD062",
+          "display": "Signal Averaging ECG (SAECG)",
+          "target": [
+            {
+              "code": "DDIAG-0103",
+              "display": "Signal Averaging ECG (SAECG)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD064",
+          "display": "Stress Echo (Exercise)",
+          "target": [
+            {
+              "code": "DDIAG-0106",
+              "display": "Stress Echo (Exercise)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD065",
+          "display": "Stress Test (Exercise)",
+          "target": [
+            {
+              "code": "DDIAG-0107",
+              "display": "Stress Test (Exercise)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD066",
+          "display": "Cardiac CT",
+          "target": [
+            {
+              "code": "DDIAG-0015",
+              "display": "Cardiac CT",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD067",
+          "display": "Cardiac MRI",
+          "target": [
+            {
+              "code": "DDIAG-0016",
+              "display": "Cardiac MRI",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD069",
+          "display": "Transesophageal Echo (TEE)",
+          "target": [
+            {
+              "code": "DDIAG-0112",
+              "display": "Transesophageal Echo (TEE)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD071",
+          "display": "Vena Cava Filter Insertion",
+          "target": [
+            {
+              "code": "DDIAG-0133",
+              "display": "Vena Cava Filter Insertion",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD072",
+          "display": "ASD Device Closure",
+          "target": [
+            {
+              "code": "DDIAG-0007",
+              "display": "ASD Device Closure",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD073",
+          "display": "Carotid Angiogram / Angioplasty",
+          "target": [
+            {
+              "code": "DDIAG-0017",
+              "display": "Carotid Angiogram / Angioplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD074",
+          "display": "Stress Echo (Dobutamine)",
+          "target": [
+            {
+              "code": "DDIAG-0105",
+              "display": "Stress Echo (Dobutamine)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD075",
+          "display": "Graft Study",
+          "target": [
+            {
+              "code": "DDIAG-0046",
+              "display": "Graft Study",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD076",
+          "display": "Pacemaker Check - Biventricular",
+          "target": [
+            {
+              "code": "DDIAG-0068",
+              "display": "Pacemaker Check - Biventricular",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD077",
+          "display": "Pacemaker Permanent Biventricular Check",
+          "target": [
+            {
+              "code": "DDIAG-0071",
+              "display": "Pacemaker Permanent Biventricular Check",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD078",
+          "display": "Pacemaker Permanent Dual Check",
+          "target": [
+            {
+              "code": "DDIAG-0073",
+              "display": "Pacemaker Permanent Dual Check",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD079",
+          "display": "Pacemaker Permanent Single Check",
+          "target": [
+            {
+              "code": "DDIAG-0076",
+              "display": "Pacemaker Permanent Single Check",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD081",
+          "display": "Percutaneous Transeptal Myocardium Ablation (PTSMA)",
+          "target": [
+            {
+              "code": "DDIAG-0082",
+              "display": "Percutaneous Transeptal Myocardium Ablation (PTSMA)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD082",
+          "display": "Pericardiocentisis (Blind)",
+          "target": [
+            {
+              "code": "DDIAG-0084",
+              "display": "Pericardiocentisis (Blind)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD083",
+          "display": "Pericardiocentisis with Echo Guidance",
+          "target": [
+            {
+              "code": "DDIAG-0085",
+              "display": "Pericardiocentisis with Echo Guidance",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD084",
+          "display": "Peripheral Angiogram / Angioplasty",
+          "target": [
+            {
+              "code": "DDIAG-0086",
+              "display": "Peripheral Angiogram / Angioplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD085",
+          "display": "PFO Device Closure",
+          "target": [
+            {
+              "code": "DDIAG-0087",
+              "display": "PFO Device Closure",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD087",
+          "display": "Pulmonary Angiogram/Angioplasty",
+          "target": [
+            {
+              "code": "DDIAG-0092",
+              "display": "Pulmonary Angiogram/Angioplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD088",
+          "display": "Renal Angiogram / Angioplasty",
+          "target": [
+            {
+              "code": "DDIAG-0096",
+              "display": "Renal Angiogram / Angioplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD089",
+          "display": "Swan-Gantz Insertion",
+          "target": [
+            {
+              "code": "DDIAG-0109",
+              "display": "Swan-Gantz Insertion",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD090",
+          "display": "ECG (Resting)",
+          "target": [
+            {
+              "code": "DDIAG-0027",
+              "display": "ECG (Resting)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD091",
+          "display": "Rhythm Card Monitoring",
+          "target": [
+            {
+              "code": "DDIAG-0098",
+              "display": "Rhythm Card Monitoring",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD092",
+          "display": "Loop Recorder Monitoring",
+          "target": [
+            {
+              "code": "DDIAG-0063",
+              "display": "Loop Recorder Monitoring",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD093",
+          "display": "Tilt Table Test",
+          "target": [
+            {
+              "code": "DDIAG-0111",
+              "display": "Tilt Table Test",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD094",
+          "display": "Portable Echo",
+          "target": [
+            {
+              "code": "DDIAG-0089",
+              "display": "Portable Echo",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD098",
+          "display": "Stent Study",
+          "target": [
+            {
+              "code": "DDIAG-0104",
+              "display": "Stent Study",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD100",
+          "display": "Adenosine Areas Perfusion",
+          "target": [
+            {
+              "code": "DDIAG-0003",
+              "display": "Adenosine Areas Perfusion",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD101",
+          "display": "Dobutamine Areas Perfusion",
+          "target": [
+            {
+              "code": "DDIAG-0023",
+              "display": "Dobutamine Areas Perfusion",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD111",
+          "display": "Epicardial Echo",
+          "target": [
+            {
+              "code": "DDIAG-0038",
+              "display": "Epicardial Echo",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CART001",
+          "display": "Echocardiogram (TTE) 2D - C/thorasic",
+          "target": [
+            {
+              "code": "DDIAG-0031",
+              "display": "Echocardiogram (TTE) 2D - C/thorasic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CART002",
+          "display": "Echocardiogram (TTE) (3D) - C/thorasic",
+          "target": [
+            {
+              "code": "DDIAG-0030",
+              "display": "Echocardiogram (TTE) (3D) - C/thorasic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "DDCARM004",
+          "display": "I/I Orthopaedic",
+          "target": [
+            {
+              "code": "DDIAG-0052",
+              "display": "I/I Orthopaedic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "DDCARM005",
+          "display": "I/I Orthopaedic",
+          "target": [
+            {
+              "code": "DDIAG-0052",
+              "display": "I/I Orthopaedic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT01IC",
+          "display": "Rigid Endoscopic Procedure",
+          "target": [
+            {
+              "code": "DDIAG-0099",
+              "display": "Rigid Endoscopic Procedure",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT03IC",
+          "display": "Examination Under Microscope",
+          "target": [
+            {
+              "code": "DDIAG-0041",
+              "display": "Examination Under Microscope",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT07IC",
+          "display": "Myringoplasty",
+          "target": [
+            {
+              "code": "DDIAG-0065",
+              "display": "Myringoplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT08IC",
+          "display": "Myringotomy",
+          "target": [
+            {
+              "code": "DDIAG-0066",
+              "display": "Myringotomy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT15IC",
+          "display": "FESS",
+          "target": [
+            {
+              "code": "DDIAG-0043",
+              "display": "FESS",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GENM015",
+          "display": "Electrocardiography (ECG)",
+          "target": [
+            {
+              "code": "DDIAG-0034",
+              "display": "Electrocardiography (ECG)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC001",
+          "display": "Upper GI Endoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0128",
+              "display": "Upper GI Endoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC002",
+          "display": "Lower GI Endoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0064",
+              "display": "Lower GI Endoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC003",
+          "display": "ERCP - Dudodenoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0040",
+              "display": "ERCP - Dudodenoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC004",
+          "display": "Cystoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0020",
+              "display": "Cystoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC005",
+          "display": "Laparoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0062",
+              "display": "Laparoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC006",
+          "display": "Bronchoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0014",
+              "display": "Bronchoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC007",
+          "display": "Photomicrography",
+          "target": [
+            {
+              "code": "DDIAG-0088",
+              "display": "Photomicrography",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC008",
+          "display": "Digital Camera Imaging",
+          "target": [
+            {
+              "code": "DDIAG-0022",
+              "display": "Digital Camera Imaging",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSUS001",
+          "display": "Intra-Operative Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0060",
+              "display": "Intra-Operative Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSUS002",
+          "display": "Endoultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0036",
+              "display": "Endoultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSUS004",
+          "display": "FAST",
+          "target": [
+            {
+              "code": "DDIAG-0042",
+              "display": "FAST",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GUS003",
+          "display": "TRUS",
+          "target": [
+            {
+              "code": "DDIAG-0117",
+              "display": "TRUS",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ICOBGYN001",
+          "display": "Image for Laparoscopy (OBGYN)",
+          "target": [
+            {
+              "code": "DDIAG-0054",
+              "display": "Image for Laparoscopy (OBGYN)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ICORL001",
+          "display": "Image for Endoscopy (ORL)",
+          "target": [
+            {
+              "code": "DDIAG-0053",
+              "display": "Image for Endoscopy (ORL)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0061",
+          "display": "Renal Allograft Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0094",
+              "display": "Renal Allograft Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0062",
+          "display": "Renal Allograft Ultrasound Doppler",
+          "target": [
+            {
+              "code": "DDIAG-0095",
+              "display": "Renal Allograft Ultrasound Doppler",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0076",
+          "display": "Vascular Access Ultrasound Doppler",
+          "target": [
+            {
+              "code": "DDIAG-0132",
+              "display": "Vascular Access Ultrasound Doppler",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0077",
+          "display": "Ultrasound KUB",
+          "target": [
+            {
+              "code": "DDIAG-0126",
+              "display": "Ultrasound KUB",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0078",
+          "display": "Ultrasound Kidney",
+          "target": [
+            {
+              "code": "DDIAG-0125",
+              "display": "Ultrasound Kidney",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OG100",
+          "display": "Ultrasound - Screening",
+          "target": [
+            {
+              "code": "DDIAG-0120",
+              "display": "Ultrasound - Screening",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OG101",
+          "display": "Ultrasound - Detail Scan",
+          "target": [
+            {
+              "code": "DDIAG-0118",
+              "display": "Ultrasound - Detail Scan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OG102",
+          "display": "Ultrasound - Fetal doppler",
+          "target": [
+            {
+              "code": "DDIAG-0119",
+              "display": "Ultrasound - Fetal doppler",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OG103",
+          "display": "Ultrasound - Uterine artery doppler",
+          "target": [
+            {
+              "code": "DDIAG-0121",
+              "display": "Ultrasound - Uterine artery doppler",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OG104",
+          "display": "Ultrasound Gynae",
+          "target": [
+            {
+              "code": "DDIAG-0124",
+              "display": "Ultrasound Gynae",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OPTH054",
+          "display": "Ultrasound A-scan",
+          "target": [
+            {
+              "code": "DDIAG-0122",
+              "display": "Ultrasound A-scan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OPTH055",
+          "display": "Ultrasound B-scan",
+          "target": [
+            {
+              "code": "DDIAG-0123",
+              "display": "Ultrasound B-scan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ORTHOIC001",
+          "display": "Digital Camera / Arthroscopy Image",
+          "target": [
+            {
+              "code": "DDIAG-0021",
+              "display": "Digital Camera / Arthroscopy Image",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAED0002",
+          "display": "Abdominal Ultrasound Scan",
+          "target": [
+            {
+              "code": "DDIAG-0002",
+              "display": "Abdominal Ultrasound Scan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAED0009",
+          "display": "Cranial Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0019",
+              "display": "Cranial Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAED0033",
+          "display": "Renal Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0097",
+              "display": "Renal Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC001",
+          "display": "Transthoracic Echocardiogram (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0115",
+              "display": "Transthoracic Echocardiogram (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC003",
+          "display": "Intracardiac Echocardiogram (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0061",
+              "display": "Intracardiac Echocardiogram (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC004",
+          "display": "Epicardial Echocardiogram (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0039",
+              "display": "Epicardial Echocardiogram (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC005",
+          "display": "Foetal Echocardiogram (Paed Cardio)(2D)",
+          "target": [
+            {
+              "code": "DDIAG-0045",
+              "display": "Foetal Echocardiogram (Paed Cardio)(2D)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC006",
+          "display": "Electrocardiogram (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0033",
+              "display": "Electrocardiogram (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC007",
+          "display": "Stress Test (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0108",
+              "display": "Stress Test (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC008",
+          "display": "Holter Monitoring (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0050",
+              "display": "Holter Monitoring (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PEC009",
+          "display": "PPM Check (Paeds Cardio)",
+          "target": [
+            {
+              "code": "DDIAG-0091",
+              "display": "PPM Check (Paeds Cardio)",
+              "equivalence": "equivalent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "https://id.kkmhub.moh.gov.my/order-catalogue/11-10010019",
+      "target": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/departmental-diagnostic-order-my-core",
+      "element": [
+        {
+          "code": "CARD027",
+          "display": "ECG (Holter)",
+          "target": [
+            {
+              "code": "DDIAG-0026",
+              "display": "ECG (Holter)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD065",
+          "display": "ECG (Stress)",
+          "target": [
+            {
+              "code": "DDIAG-0028",
+              "display": "ECG (Stress)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "CARD090",
+          "display": "ECG (12 Lead)",
+          "target": [
+            {
+              "code": "DDIAG-0025",
+              "display": "ECG (12 Lead)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "DDCARM004",
+          "display": "I/I Orthopaedic",
+          "target": [
+            {
+              "code": "DDIAG-0052",
+              "display": "I/I Orthopaedic",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT01IC",
+          "display": "Rigid Endoscopic Procedure",
+          "target": [
+            {
+              "code": "DDIAG-0099",
+              "display": "Rigid Endoscopic Procedure",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT03IC",
+          "display": "Examination Under Microscope",
+          "target": [
+            {
+              "code": "DDIAG-0041",
+              "display": "Examination Under Microscope",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT07IC",
+          "display": "Myringoplasty",
+          "target": [
+            {
+              "code": "DDIAG-0065",
+              "display": "Myringoplasty",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT08IC",
+          "display": "Myringotomy",
+          "target": [
+            {
+              "code": "DDIAG-0066",
+              "display": "Myringotomy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ENT15IC",
+          "display": "FESS",
+          "target": [
+            {
+              "code": "DDIAG-0043",
+              "display": "FESS",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "FPGSSC001",
+          "display": "Upper GI Endoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0128",
+              "display": "Upper GI Endoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "FPGSSC002",
+          "display": "Lower GI Endoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0064",
+              "display": "Lower GI Endoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "FPGSUS002",
+          "display": "Endoultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0036",
+              "display": "Endoultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "FPGSUS004",
+          "display": "FAST",
+          "target": [
+            {
+              "code": "DDIAG-0042",
+              "display": "FAST",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GENM015",
+          "display": "Electrocardiography (ECG)",
+          "target": [
+            {
+              "code": "DDIAG-0034",
+              "display": "Electrocardiography (ECG)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GIM002",
+          "display": "EEG",
+          "target": [
+            {
+              "code": "DDIAG-0032",
+              "display": "EEG",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GIM003",
+          "display": "NCS/EMG",
+          "target": [
+            {
+              "code": "DDIAG-0067",
+              "display": "NCS/EMG",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GIM004",
+          "display": "TCD",
+          "target": [
+            {
+              "code": "DDIAG-0110",
+              "display": "TCD",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GIM005",
+          "display": "EP STUDY",
+          "target": [
+            {
+              "code": "DDIAG-0037",
+              "display": "EP STUDY",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC001",
+          "display": "Upper GI Endoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0128",
+              "display": "Upper GI Endoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC002",
+          "display": "Lower GI Endoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0064",
+              "display": "Lower GI Endoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC003",
+          "display": "ERCP - Dudodenoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0040",
+              "display": "ERCP - Dudodenoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC004",
+          "display": "Cystoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0020",
+              "display": "Cystoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC005",
+          "display": "Laparoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0062",
+              "display": "Laparoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC006",
+          "display": "Bronchoscopy",
+          "target": [
+            {
+              "code": "DDIAG-0014",
+              "display": "Bronchoscopy",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC007",
+          "display": "Photomicrography",
+          "target": [
+            {
+              "code": "DDIAG-0088",
+              "display": "Photomicrography",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSSC008",
+          "display": "Digital Camera Imaging",
+          "target": [
+            {
+              "code": "DDIAG-0022",
+              "display": "Digital Camera Imaging",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSUS001",
+          "display": "Intra-Operative Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0060",
+              "display": "Intra-Operative Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSUS002",
+          "display": "Endoultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0036",
+              "display": "Endoultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GSUS004",
+          "display": "FAST",
+          "target": [
+            {
+              "code": "DDIAG-0042",
+              "display": "FAST",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "GUS003",
+          "display": "TRUS",
+          "target": [
+            {
+              "code": "DDIAG-0117",
+              "display": "TRUS",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ICORL001",
+          "display": "Image for Endoscopy (ORL)",
+          "target": [
+            {
+              "code": "DDIAG-0053",
+              "display": "Image for Endoscopy (ORL)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0061",
+          "display": "Renal Allograft Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0094",
+              "display": "Renal Allograft Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0062",
+          "display": "Renal Allograft Ultrasound Doppler",
+          "target": [
+            {
+              "code": "DDIAG-0095",
+              "display": "Renal Allograft Ultrasound Doppler",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0075",
+          "display": "Vascular Access Study (Transonic)",
+          "target": [
+            {
+              "code": "DDIAG-0131",
+              "display": "Vascular Access Study (Transonic)",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0076",
+          "display": "Vascular Access Ultrasound Doppler",
+          "target": [
+            {
+              "code": "DDIAG-0132",
+              "display": "Vascular Access Ultrasound Doppler",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0077",
+          "display": "Ultrasound KUB",
+          "target": [
+            {
+              "code": "DDIAG-0126",
+              "display": "Ultrasound KUB",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "NEP0078",
+          "display": "Ultrasound Kidney",
+          "target": [
+            {
+              "code": "DDIAG-0125",
+              "display": "Ultrasound Kidney",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "ORTHOIC001",
+          "display": "Digital Camera / Arthroscopy Image",
+          "target": [
+            {
+              "code": "DDIAG-0021",
+              "display": "Digital Camera / Arthroscopy Image",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OSDD001",
+          "display": "Intra Oral Periapical",
+          "target": [
+            {
+              "code": "DDIAG-0059",
+              "display": "Intra Oral Periapical",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "OSDD002",
+          "display": "Intra Oral Oclusal",
+          "target": [
+            {
+              "code": "DDIAG-0058",
+              "display": "Intra Oral Oclusal",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAED0002",
+          "display": "Abdominal Ultrasound Scan",
+          "target": [
+            {
+              "code": "DDIAG-0002",
+              "display": "Abdominal Ultrasound Scan",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAED0009",
+          "display": "Cranial Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0019",
+              "display": "Cranial Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "PAED0033",
+          "display": "Renal Ultrasound",
+          "target": [
+            {
+              "code": "DDIAG-0097",
+              "display": "Renal Ultrasound",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "US01",
+          "display": "US GYNAECOLOGY",
+          "target": [
+            {
+              "code": "DDIAG-0129",
+              "display": "US GYNAECOLOGY",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "US02",
+          "display": "US OBSTETRICS",
+          "target": [
+            {
+              "code": "DDIAG-0130",
+              "display": "US OBSTETRICS",
+              "equivalence": "equivalent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -651,7 +651,7 @@ Description: "National pathology panel codes for Malaysia. Panel membership is p
 * #C-P45 ^property[=].valueString = "Chemical Pathology"
 * #C-P45 ^property[+].code = #ranking-available
 * #C-P45 ^property[=].valueString = "No"
-* #C-P46 "Renal Profie"
+* #C-P46 "Renal Profile"
 * #C-P46 ^designation.language = #en
 * #C-P46 ^designation.use.system = "http://terminology.hl7.org/CodeSystem/designation-usage"
 * #C-P46 ^designation.use = http://terminology.hl7.org/CodeSystem/designation-usage#short
@@ -1791,11 +1791,11 @@ Description: "National pathology panel codes for Malaysia. Panel membership is p
 * #H-P33 ^property[=].valueString = "Hematology"
 * #H-P33 ^property[+].code = #ranking-available
 * #H-P33 ^property[=].valueString = "No"
-* #H-P34 "JAK2V617F Mutation Anaysis"
+* #H-P34 "JAK2V617F Mutation Analysis"
 * #H-P34 ^designation.language = #en
 * #H-P34 ^designation.use.system = "http://terminology.hl7.org/CodeSystem/designation-usage"
 * #H-P34 ^designation.use = http://terminology.hl7.org/CodeSystem/designation-usage#short
-* #H-P34 ^designation.value = "JAK2V617F Mutation Anaysis"
+* #H-P34 ^designation.value = "JAK2V617F Mutation Analysis"
 * #H-P34 ^property[0].code = #clinician-use
 * #H-P34 ^property[=].valueString = "Yes"
 * #H-P34 ^property[+].code = #discipline

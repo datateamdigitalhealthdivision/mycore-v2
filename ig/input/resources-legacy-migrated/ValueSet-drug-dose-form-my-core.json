@@ -1,0 +1,35 @@
+{
+  "resourceType": "ValueSet",
+  "id": "drug-dose-form-my-core",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h2>ValueSetDrugDoseForm (MY Core)</h2><tt>https://standards.moh.gov.my/fhir/my-core/ValueSet/drug-dose-form-my-core</tt><p>Drug Dose Form</p></div>"
+  },
+  "url": "https://standards.moh.gov.my/fhir/my-core/ValueSet/drug-dose-form-my-core",
+  "name": "ValueSetDrugDoseFormMyCore",
+  "title": "Drug Dose Form (value set)",
+  "status": "active",
+  "date": "2023-01-03T04:47:56.9010407+00:00",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "contact": [
+    {
+      "name": "Saifuldaulah Bin Mohd Hafiz Ngoo",
+      "telecom": [
+        {
+          "system": "email",
+          "value": "saifuldaulah@mhn.asia"
+        }
+      ]
+    }
+  ],
+  "description": "Pharmaceutical dose forms as coded in the Pharmacy Information System (PhIS). PROVISIONAL. Republished unchanged from MY Core 2.0 for the 2.2 medication profiles; the content has not been reviewed for 2.2 and the bindings to it are extensible.",
+  "compose": {
+    "include": [
+      {
+        "system": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/drug-dose-form-my-core"
+      }
+    ]
+  },
+  "version": "2.2.0",
+  "experimental": false
+}

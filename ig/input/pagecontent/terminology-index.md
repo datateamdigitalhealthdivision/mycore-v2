@@ -2,15 +2,17 @@
 
 Every code system, value set, concept map and naming system this guide touches, in one place.
 
-The list is in two halves. **International standards** are owned by someone else: MY Core references them by their official URL and does not redistribute them, so this page tells you where to get each one. **National terminology** is maintained by MOH and published by this guide: every artefact below is downloadable here as FHIR JSON or XML, and the canonical URL shown is the one to use in your system.
+The list is in two halves. **International standards** are owned by someone else: MY Core references them by their official URL and does not redistribute them, so this page tells you where to get each one. **National terminology** is maintained by MOH and published by this guide: every artefact below is downloadable here as FHIR JSON or XML, and as a CSV or Parquet table from the [Downloads](downloads.html) page. The canonical URL shown is the one to use in your system. Three terminologies are [available on request](#terminology-available-on-request).
 
-MY Core publishes **37 code systems** carrying **10,274 concepts**, **320 value sets**, **4 concept maps**, **5 naming systems** and **3 terminology extensions**.
+MY Core publishes **49 code systems** carrying **14,462 concepts**, **343 value sets**, **11 concept maps**, **10 naming systems** and **3 terminology extensions**.
 
 ## How to download
 
 | You want | Do this |
 |---|---|
-| One code system or value set | Click the JSON or XML link on its row below |
+| One code system or value set, as a FHIR resource | Click the JSON or XML link on its row below |
+| One code system, value set or concept map, as a table | The CSV or Parquet link on its row on the [Downloads](downloads.html) page |
+| Every table at once | [`terminology-tables-csv.zip`](terminology-tables-csv.zip) or [`terminology-tables-parquet.zip`](terminology-tables-parquet.zip) |
 | Everything, as a FHIR package | [`package.tgz`](package.tgz) — load this into your validator or terminology server |
 | Everything, as loose JSON files | [`definitions.json.zip`](definitions.json.zip) |
 | Pre-expanded value sets | [`expansions.json`](expansions.json) |
@@ -29,6 +31,7 @@ MY Core references these. It does not copy, modify or redistribute them. Obtain 
 | **SNOMED CT** | SNOMED International | `http://snomed.info/sct` | Clinical findings and procedures, by intensional value set. MY Core enumerates no SNOMED content. | Malaysia has been a Member country since December 2012, so there is **no licence fee** for use here, public or private. Register with the National Release Centre — Health Informatics Centre, Planning Division, MOH — for RF2 files. Browse at [browser.ihtsdotools.org](https://browser.ihtsdotools.org/) · [snomed.org](https://www.snomed.org/) |
 | **LOINC** | Regenstrief Institute | `http://loinc.org` | Laboratory observation codes, discharge summary section codes, and the target of the pathology concept map. Codes are enumerated in value sets; the LOINC table itself is not redistributed. | Free under the LOINC licence, attribution required — [loinc.org](https://loinc.org/) |
 | **ICD-11 MMS** | World Health Organization | `http://id.who.int/icd/release/11/mms` | Diagnosis coding on `Condition.code`. Referenced by URL only; no derivative code system is created. | CC BY-ND 3.0 IGO — [icd.who.int/browse11](https://icd.who.int/browse11) |
+| **WHO ATC** | WHO Collaborating Centre for Drug Statistics Methodology | `http://www.whocc.no/atc` | A second code on medicines and vaccines, alongside the Malaysian Drug Code. Referenced by URL only. | [whocc.no](https://www.whocc.no/atc_ddd_index/) |
 | **ICD-9-CM Volume 3** | US CMS (public domain) | `http://hl7.org/fhir/sid/icd-9-cm` | Procedure coding, included by reference in the national procedure value set for casemix continuity. | Public domain — [CMS ICD-9-CM](https://www.cms.gov/medicare/coding-billing/icd-10-code-lookup) |
 | **DICOM** | NEMA | `http://dicom.nema.org/resources/ontology/DCM` | Imaging modality, study and series semantics in the radiology profiles. | Free — [DICOM PS3.16](https://dicom.nema.org/medical/dicom/current/output/chtml/part16/PS3.16.html) |
 | **RadLex** | RSNA | `http://radlex.org` | Radiology procedure and anatomy terms. | Free with attribution — [radlex.org](https://radlex.org/) |
@@ -78,8 +81,8 @@ Maintained by the Data Team, Digital Health Division, MOH. Open: no licence fee,
 | [CodeSystemDischargeDisposition (MY Core)](CodeSystem-discharge-disposition-my-core.html) | `discharge-disposition-my-core` | 8 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/discharge-disposition-my-core` | [JSON](CodeSystem-discharge-disposition-my-core.json) · [XML](CodeSystem-discharge-disposition-my-core.xml) |
 | [CodeSystemDistrict (My Core)](CodeSystem-district-my-core.html) | `district-my-core` | 156 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/district-my-core` | [JSON](CodeSystem-district-my-core.json) · [XML](CodeSystem-district-my-core.xml) |
 | [CodeSystemEthnic (MY Core)](CodeSystem-ethnic-my-core.html) | `ethnic-my-core` | 16 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/ethnic-my-core` | [JSON](CodeSystem-ethnic-my-core.json) · [XML](CodeSystem-ethnic-my-core.xml) |
-| [MOH Healthcare Facility](CodeSystem-facility-my-core.html) | `facility-my-core` | 3,370 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/facility-my-core` | [JSON](CodeSystem-facility-my-core.json) · [XML](CodeSystem-facility-my-core.xml) |
-| [MOH Healthcare Facility Type](CodeSystem-facility-type-my-core.html) | `facility-type-my-core` | 11 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/facility-type-my-core` | [JSON](CodeSystem-facility-type-my-core.json) · [XML](CodeSystem-facility-type-my-core.xml) |
+| [MOH Healthcare Facility](CodeSystem-facility-my-core.html) | `facility-my-core` | 5,470 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/facility-my-core` | [JSON](CodeSystem-facility-my-core.json) · [XML](CodeSystem-facility-my-core.xml) |
+| [MOH Healthcare Facility Type](CodeSystem-facility-type-my-core.html) | `facility-type-my-core` | 42 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/facility-type-my-core` | [JSON](CodeSystem-facility-type-my-core.json) · [XML](CodeSystem-facility-type-my-core.xml) |
 | [CodeSystemImaging (MY Core)](CodeSystem-imaging-my-core.html) | `imaging-my-core` | 762 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/imaging-my-core` | [JSON](CodeSystem-imaging-my-core.json) · [XML](CodeSystem-imaging-my-core.xml) |
 | [CodeSystemImagingRegion (MY Core)](CodeSystem-imaging-region-my-core.html) | `imaging-region-my-core` | 110 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/imaging-region-my-core` | [JSON](CodeSystem-imaging-region-my-core.json) · [XML](CodeSystem-imaging-region-my-core.xml) |
 | [CodeSystemLabMethod (MY Core)](CodeSystem-lab-method-my-core.html) | `lab-method-my-core` | 93 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/lab-method-my-core` | [JSON](CodeSystem-lab-method-my-core.json) · [XML](CodeSystem-lab-method-my-core.xml) |
@@ -103,11 +106,28 @@ Maintained by the Data Team, Digital Health Division, MOH. Open: no licence fee,
 | [CodeSystemWardClass (MY Core)](CodeSystem-ward-class-my-core.html) | `ward-class-my-core` | 6 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/ward-class-my-core` | [JSON](CodeSystem-ward-class-my-core.json) · [XML](CodeSystem-ward-class-my-core.xml) |
 | [CodeSystemWardSpecialty (MY Core)](CodeSystem-ward-specialty-my-core.html) | `ward-specialty-my-core` | 33 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/ward-specialty-my-core` | [JSON](CodeSystem-ward-specialty-my-core.json) · [XML](CodeSystem-ward-specialty-my-core.xml) |
 
+### Code systems added in 2.2
+
+The Malaysian Drug Code is named here so that profiles can refer to it; its codes are not published. The PhIS lists, the dose-form list and the five hospital order lists are **PROVISIONAL**.
+
+| Artefact | Id | Concepts | Canonical URL | Download |
+|---|---|---|---|---|
+| [Malaysian Drug Code (MDC)](CodeSystem-malaysian-drug-code.html) | `malaysian-drug-code` | On request | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/malaysian-drug-code` | [JSON](CodeSystem-malaysian-drug-code.json) · [XML](CodeSystem-malaysian-drug-code.xml) |
+| [PhIS Dose Frequency](CodeSystem-phis-frequency-my-core.html) | `phis-frequency-my-core` | 230 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-frequency-my-core` | [JSON](CodeSystem-phis-frequency-my-core.json) · [XML](CodeSystem-phis-frequency-my-core.xml) |
+| [PhIS Route Of Administration](CodeSystem-phis-route-my-core.html) | `phis-route-my-core` | 87 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-route-my-core` | [JSON](CodeSystem-phis-route-my-core.json) · [XML](CodeSystem-phis-route-my-core.xml) |
+| [PhIS Unit Of Measure](CodeSystem-phis-uom-my-core.html) | `phis-uom-my-core` | 72 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/phis-uom-my-core` | [JSON](CodeSystem-phis-uom-my-core.json) · [XML](CodeSystem-phis-uom-my-core.xml) |
+| [Drug Dose Form](CodeSystem-drug-dose-form-my-core.html) | `drug-dose-form-my-core` | 118 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/drug-dose-form-my-core` | [JSON](CodeSystem-drug-dose-form-my-core.json) · [XML](CodeSystem-drug-dose-form-my-core.xml) |
+| [Dietary Orders (provisional)](CodeSystem-diet-order-my-core.html) | `diet-order-my-core` | 819 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/diet-order-my-core` | [JSON](CodeSystem-diet-order-my-core.json) · [XML](CodeSystem-diet-order-my-core.xml) |
+| [Patient Care Orders (provisional)](CodeSystem-patient-care-order-my-core.html) | `patient-care-order-my-core` | 393 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/patient-care-order-my-core` | [JSON](CodeSystem-patient-care-order-my-core.json) · [XML](CodeSystem-patient-care-order-my-core.xml) |
+| [Monitoring Orders (provisional)](CodeSystem-monitoring-order-my-core.html) | `monitoring-order-my-core` | 145 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/monitoring-order-my-core` | [JSON](CodeSystem-monitoring-order-my-core.json) · [XML](CodeSystem-monitoring-order-my-core.xml) |
+| [Departmental Diagnostic Orders (provisional)](CodeSystem-departmental-diagnostic-order-my-core.html) | `departmental-diagnostic-order-my-core` | 133 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/departmental-diagnostic-order-my-core` | [JSON](CodeSystem-departmental-diagnostic-order-my-core.json) · [XML](CodeSystem-departmental-diagnostic-order-my-core.xml) |
+| [Miscellaneous Orders (provisional)](CodeSystem-miscellaneous-order-my-core.html) | `miscellaneous-order-my-core` | 58 | `https://standards.moh.gov.my/fhir/my-core/CodeSystem/miscellaneous-order-my-core` | [JSON](CodeSystem-miscellaneous-order-my-core.json) · [XML](CodeSystem-miscellaneous-order-my-core.xml) |
+
 ## Value sets
 
 | Artefact | Id | Codes | Canonical URL | Download |
 |---|---|---|---|---|
-| [MY Core ADT Note Section Codes](ValueSet-adt-section-code-my-core.html) | `adt-section-code-my-core` | 11 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/adt-section-code-my-core` | [JSON](ValueSet-adt-section-code-my-core.json) · [XML](ValueSet-adt-section-code-my-core.xml) |
+| [MY Core Clinical Summary Section Codes](ValueSet-adt-section-code-my-core.html) | `adt-section-code-my-core` | 20 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/adt-section-code-my-core` | [JSON](ValueSet-adt-section-code-my-core.json) · [XML](ValueSet-adt-section-code-my-core.xml) |
 | [ValueSetDiagnosisRole (MY Core)](ValueSet-diagnosis-role-my-core.html) | `diagnosis-role-my-core` | — | `https://standards.moh.gov.my/fhir/my-core/ValueSet/diagnosis-role-my-core` | [JSON](ValueSet-diagnosis-role-my-core.json) · [XML](ValueSet-diagnosis-role-my-core.xml) |
 | [ValueSetDischargeDisposition (MY Core)](ValueSet-discharge-disposition-my-core.html) | `discharge-disposition-my-core` | — | `https://standards.moh.gov.my/fhir/my-core/ValueSet/discharge-disposition-my-core` | [JSON](ValueSet-discharge-disposition-my-core.json) · [XML](ValueSet-discharge-disposition-my-core.xml) |
 | [MY Core Discharge Disposition](ValueSet-discharge-disposition-v21-my-core.html) | `discharge-disposition-v21-my-core` | — | `https://standards.moh.gov.my/fhir/my-core/ValueSet/discharge-disposition-v21-my-core` | [JSON](ValueSet-discharge-disposition-v21-my-core.json) · [XML](ValueSet-discharge-disposition-v21-my-core.xml) |
@@ -134,6 +154,21 @@ Maintained by the Data Team, Digital Health Division, MOH. Open: no licence fee,
 | [ValueSetWardClass (MY Core)](ValueSet-ward-class-my-core.html) | `ward-class-my-core` | — | `https://standards.moh.gov.my/fhir/my-core/ValueSet/ward-class-my-core` | [JSON](ValueSet-ward-class-my-core.json) · [XML](ValueSet-ward-class-my-core.xml) |
 | [ValueSetWardSpecialty (MY Core)](ValueSet-ward-specialty-my-core.html) | `ward-specialty-my-core` | — | `https://standards.moh.gov.my/fhir/my-core/ValueSet/ward-specialty-my-core` | [JSON](ValueSet-ward-specialty-my-core.json) · [XML](ValueSet-ward-specialty-my-core.xml) |
 
+### Value sets added in 2.2
+
+| Artefact | Id | Codes | Canonical URL | Download |
+|---|---|---|---|---|
+| [MY Core Clinical Summary Document Types](ValueSet-summary-document-type-my-core.html) | `summary-document-type-my-core` | 7 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/summary-document-type-my-core` | [JSON](ValueSet-summary-document-type-my-core.json) · [XML](ValueSet-summary-document-type-my-core.xml) |
+| [PhIS Dose Frequency (value set)](ValueSet-phis-frequency-my-core.html) | `phis-frequency-my-core` | 230 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/phis-frequency-my-core` | [JSON](ValueSet-phis-frequency-my-core.json) · [XML](ValueSet-phis-frequency-my-core.xml) |
+| [PhIS Route Of Administration (value set)](ValueSet-phis-route-my-core.html) | `phis-route-my-core` | 87 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/phis-route-my-core` | [JSON](ValueSet-phis-route-my-core.json) · [XML](ValueSet-phis-route-my-core.xml) |
+| [PhIS Unit Of Measure (value set)](ValueSet-phis-uom-my-core.html) | `phis-uom-my-core` | 72 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/phis-uom-my-core` | [JSON](ValueSet-phis-uom-my-core.json) · [XML](ValueSet-phis-uom-my-core.xml) |
+| [Drug Dose Form (value set)](ValueSet-drug-dose-form-my-core.html) | `drug-dose-form-my-core` | 118 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/drug-dose-form-my-core` | [JSON](ValueSet-drug-dose-form-my-core.json) · [XML](ValueSet-drug-dose-form-my-core.xml) |
+| [Dietary Orders (provisional)](ValueSet-diet-order-my-core.html) | `diet-order-my-core` | 819 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/diet-order-my-core` | [JSON](ValueSet-diet-order-my-core.json) · [XML](ValueSet-diet-order-my-core.xml) |
+| [Patient Care Orders (provisional)](ValueSet-patient-care-order-my-core.html) | `patient-care-order-my-core` | 393 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/patient-care-order-my-core` | [JSON](ValueSet-patient-care-order-my-core.json) · [XML](ValueSet-patient-care-order-my-core.xml) |
+| [Monitoring Orders (provisional)](ValueSet-monitoring-order-my-core.html) | `monitoring-order-my-core` | 145 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/monitoring-order-my-core` | [JSON](ValueSet-monitoring-order-my-core.json) · [XML](ValueSet-monitoring-order-my-core.xml) |
+| [Departmental Diagnostic Orders (provisional)](ValueSet-departmental-diagnostic-order-my-core.html) | `departmental-diagnostic-order-my-core` | 133 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/departmental-diagnostic-order-my-core` | [JSON](ValueSet-departmental-diagnostic-order-my-core.json) · [XML](ValueSet-departmental-diagnostic-order-my-core.xml) |
+| [Miscellaneous Orders (provisional)](ValueSet-miscellaneous-order-my-core.html) | `miscellaneous-order-my-core` | 58 | `https://standards.moh.gov.my/fhir/my-core/ValueSet/miscellaneous-order-my-core` | [JSON](ValueSet-miscellaneous-order-my-core.json) · [XML](ValueSet-miscellaneous-order-my-core.xml) |
+
 ## Concept maps
 
 A concept map tells you how a national code translates to an international one. Use these when you need to send MOH-coded data to a system that speaks only HL7 or LOINC.
@@ -143,17 +178,34 @@ A concept map tells you how a national code translates to an international one. 
 | [MY Core Discharge Disposition to HL7 Terminology](ConceptMap-discharge-disposition-my-core-to-tho.html) | `discharge-disposition-my-core-to-tho` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/discharge-disposition-my-core-to-tho` | [JSON](ConceptMap-discharge-disposition-my-core-to-tho.json) · [XML](ConceptMap-discharge-disposition-my-core-to-tho.xml) |
 | [MY Core Religion to HL7 v3-ReligiousAffiliation](ConceptMap-religion-my-core-to-v3-religiousaffiliation.html) | `religion-my-core-to-v3-religiousaffiliation` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/religion-my-core-to-v3-religiousaffiliation` | [JSON](ConceptMap-religion-my-core-to-v3-religiousaffiliation.json) · [XML](ConceptMap-religion-my-core-to-v3-religiousaffiliation.xml) |
 
-## Naming systems
+### Concept maps added in 2.2
 
-A naming system declares an identifier namespace: what a given `Identifier.system` URI means, and who issues those numbers.
+Each maps one hospital's own order codes to the provisional national list. **PROVISIONAL.**
 
 | Artefact | Id | Canonical URL | Download |
 |---|---|---|---|
-| [MYEncounterIdentifierNamingSystem](NamingSystem-encounter-id.html) | `encounter-id` | `` | [JSON](NamingSystem-encounter-id.json) · [XML](NamingSystem-encounter-id.xml) |
-| [MYKadNumberNamingSystem](NamingSystem-my-kad-no.html) | `my-kad-no` | `` | [JSON](NamingSystem-my-kad-no.json) · [XML](NamingSystem-my-kad-no.xml) |
-| [MYOrganizationIdentifierNamingSystem](NamingSystem-organization-id.html) | `organization-id` | `` | [JSON](NamingSystem-organization-id.json) · [XML](NamingSystem-organization-id.xml) |
-| [MYPatientMedicalRecordNumberNamingSystem](NamingSystem-patient-mrn.html) | `patient-mrn` | `` | [JSON](NamingSystem-patient-mrn.json) · [XML](NamingSystem-patient-mrn.xml) |
-| [MYProfessionalRegistrationNumberNamingSystem](NamingSystem-professional-registration-no.html) | `professional-registration-no` | `` | [JSON](NamingSystem-professional-registration-no.json) · [XML](NamingSystem-professional-registration-no.xml) |
+| [Dietary Orders - hospital codes to national codes (provisional)](ConceptMap-diet-order-hospital-to-my-core.html) | `diet-order-hospital-to-my-core` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/diet-order-hospital-to-my-core` | [JSON](ConceptMap-diet-order-hospital-to-my-core.json) · [XML](ConceptMap-diet-order-hospital-to-my-core.xml) |
+| [Patient Care Orders - hospital codes to national codes (provisional)](ConceptMap-patient-care-order-hospital-to-my-core.html) | `patient-care-order-hospital-to-my-core` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/patient-care-order-hospital-to-my-core` | [JSON](ConceptMap-patient-care-order-hospital-to-my-core.json) · [XML](ConceptMap-patient-care-order-hospital-to-my-core.xml) |
+| [Monitoring Orders - hospital codes to national codes (provisional)](ConceptMap-monitoring-order-hospital-to-my-core.html) | `monitoring-order-hospital-to-my-core` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/monitoring-order-hospital-to-my-core` | [JSON](ConceptMap-monitoring-order-hospital-to-my-core.json) · [XML](ConceptMap-monitoring-order-hospital-to-my-core.xml) |
+| [Departmental Diagnostic Orders - hospital codes to national codes (provisional)](ConceptMap-departmental-diagnostic-order-hospital-to-my-core.html) | `departmental-diagnostic-order-hospital-to-my-core` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/departmental-diagnostic-order-hospital-to-my-core` | [JSON](ConceptMap-departmental-diagnostic-order-hospital-to-my-core.json) · [XML](ConceptMap-departmental-diagnostic-order-hospital-to-my-core.xml) |
+| [Miscellaneous Orders - hospital codes to national codes (provisional)](ConceptMap-miscellaneous-order-hospital-to-my-core.html) | `miscellaneous-order-hospital-to-my-core` | `https://standards.moh.gov.my/fhir/my-core/ConceptMap/miscellaneous-order-hospital-to-my-core` | [JSON](ConceptMap-miscellaneous-order-hospital-to-my-core.json) · [XML](ConceptMap-miscellaneous-order-hospital-to-my-core.xml) |
+
+## Naming systems
+
+A naming system declares an identifier namespace: what a given `Identifier.system` URI means, and who issues those numbers. `{facilityCode}` stands for the code of the issuing facility. From 2.2 each naming system states the address the profiles use; the earlier `/sid/` address is kept on it as non-preferred.
+
+| Artefact | Id | Identifier namespace | Download |
+|---|---|---|---|
+| [MYAccessionNumberNamingSystem](NamingSystem-accession-number.html) | `accession-number` | `https://id.kkmhub.moh.gov.my/accession` | [JSON](NamingSystem-accession-number.json) · [XML](NamingSystem-accession-number.xml) |
+| [MYDocumentIdentifierNamingSystem](NamingSystem-document-id.html) | `document-id` | `https://id.kkmhub.moh.gov.my/document` | [JSON](NamingSystem-document-id.json) · [XML](NamingSystem-document-id.xml) |
+| [MYEncounterIdentifierNamingSystem](NamingSystem-encounter-id.html) | `encounter-id` | `https://id.kkmhub.moh.gov.my/encounter` | [JSON](NamingSystem-encounter-id.json) · [XML](NamingSystem-encounter-id.xml) |
+| [MYKadNumberNamingSystem](NamingSystem-my-kad-no.html) | `my-kad-no` | `https://id.kkmhub.moh.gov.my/patient/nric` | [JSON](NamingSystem-my-kad-no.json) · [XML](NamingSystem-my-kad-no.xml) |
+| [MYOrderIdentifierNamingSystem](NamingSystem-order-id.html) | `order-id` | `https://id.kkmhub.moh.gov.my/order` | [JSON](NamingSystem-order-id.json) · [XML](NamingSystem-order-id.xml) |
+| [MYOrganizationIdentifierNamingSystem](NamingSystem-organization-id.html) | `organization-id` | `https://id.kkmhub.moh.gov.my/facility` | [JSON](NamingSystem-organization-id.json) · [XML](NamingSystem-organization-id.xml) |
+| [MYForeignWorkerIdentifierNamingSystem](NamingSystem-patient-foreign-worker.html) | `patient-foreign-worker` | `https://id.kkmhub.moh.gov.my/patient/foreign-worker` | [JSON](NamingSystem-patient-foreign-worker.json) · [XML](NamingSystem-patient-foreign-worker.xml) |
+| [MYPatientMedicalRecordNumberNamingSystem](NamingSystem-patient-mrn.html) | `patient-mrn` | `https://id.kkmhub.moh.gov.my/patient/mrn` | [JSON](NamingSystem-patient-mrn.json) · [XML](NamingSystem-patient-mrn.xml) |
+| [MYNewbornIdentifierNamingSystem](NamingSystem-patient-newborn.html) | `patient-newborn` | `https://id.kkmhub.moh.gov.my/patient/newborn` | [JSON](NamingSystem-patient-newborn.json) · [XML](NamingSystem-patient-newborn.xml) |
+| [MYProfessionalRegistrationNumberNamingSystem](NamingSystem-professional-registration-no.html) | `professional-registration-no` | `https://id.kkmhub.moh.gov.my/practitioner/registration` | [JSON](NamingSystem-professional-registration-no.json) · [XML](NamingSystem-professional-registration-no.xml) |
 
 ## Terminology extensions
 
@@ -191,9 +243,21 @@ The national orderable laboratory test catalogue, published as its own block bec
 
 ### Panel membership value sets
 
-Each orderable panel has its own value set listing the tests it contains, so a LIS can expand a panel code into its members. There are **291 of them**, one per panel. They are listed under *Malaysian Pathology Catalogue — panels* on the [Artefact Index](artifacts.html), and all of them are inside [`package.tgz`](package.tgz) and [`expansions.json`](expansions.json).
+Each orderable panel has its own value set listing the tests it contains, so a LIS can expand a panel code into its members. There are **291 of them**, one per panel. They are listed under *Malaysian Pathology Catalogue — panels* on the [Artefact Index](artifacts.html), and all of them are inside [`package.tgz`](package.tgz) and [`expansions.json`](expansions.json). The membership of every panel is also in one table, as [CSV](ValueSet-pathology-panels.table.csv) or [Parquet](ValueSet-pathology-panels.table.parquet).
 
 ---
+
+## Terminology available on request
+
+Three terminologies used by MY Core are not published in this guide. Each can be requested.
+
+| Terminology | Owner | Used for | In this guide |
+|---|---|---|---|
+| **SNOMED CT** | SNOMED International. The National Release Centre is the Health Informatics Centre, Planning Division, MOH | Clinical findings and procedures, as an alternate code | Referenced by URL. No content published |
+| **ICD-11 MMS** | World Health Organization | Diagnosis coding | Referenced by URL. No content published |
+| **Malaysian Drug Code (MDC)** | Ministry of Health Malaysia | Medicines and vaccines | Named as the code system [`malaysian-drug-code`](CodeSystem-malaysian-drug-code.html) with no content. The codes are not published |
+
+To request any of them, write to **<datadigitalph@moh.gov.my>**.
 
 ## Licence
 

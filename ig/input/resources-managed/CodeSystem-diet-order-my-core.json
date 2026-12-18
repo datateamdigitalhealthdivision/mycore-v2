@@ -1,0 +1,8788 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "diet-order-my-core",
+  "url": "https://standards.moh.gov.my/fhir/my-core/CodeSystem/diet-order-my-core",
+  "version": "2.2.0",
+  "name": "DietOrderMyCore",
+  "title": "Dietary Orders (provisional)",
+  "status": "draft",
+  "experimental": false,
+  "date": "2026-12-17",
+  "publisher": "Data Team, Digital Health Division, Ministry of Health Malaysia",
+  "description": "National list of dietary orders: diets, feeds and nutritional products ordered for a patient. PROVISIONAL. Harmonised from the order catalogues of three MOH hospitals (Hospital Tengku Ampuan Afzan, Hospital Sultan Idris Shah (Hospital Serdang), Hospital Sungai Buloh), as exported from their hospital information system and received on 16 December 2026. Items were merged only when their descriptions were identical apart from case, spacing and punctuation; spelling is as received. The list has not yet been reviewed by the content team, is not bound by any profile in MY Core 2.2, and its codes may be merged or withdrawn before it is made final. The source of every code is mappings/hospital-order-catalogue-merge.csv.",
+  "caseSensitive": true,
+  "valueSet": "https://standards.moh.gov.my/fhir/my-core/ValueSet/diet-order-my-core",
+  "content": "complete",
+  "count": 819,
+  "property": [
+    {
+      "code": "reportedBy",
+      "description": "Facility code (facility-my-core) of a hospital whose order catalogue carries this item.",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "DIET-0001",
+      "display": "Activmax Breakfast",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0002",
+      "display": "ActivMax Chocalate 400gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0003",
+      "display": "Activmax Diabecare",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0004",
+      "display": "ActivMax Diabetic 400gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0005",
+      "display": "ActivMax FOS",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0006",
+      "display": "Activmax FOS 400gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0007",
+      "display": "Activmax Hi Carb 400gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0008",
+      "display": "Activmax Keto",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0009",
+      "display": "ActivMax Optimum Plus 400gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0010",
+      "display": "ActivMax Vanilla 400 gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0011",
+      "display": "Adult Elemental Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0012",
+      "display": "Adult Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0013",
+      "display": "Adult Supplement Nutrient Dense",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0014",
+      "display": "Adult Supplement Standard Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0015",
+      "display": "Adult Supplement Standard Supplement With Fibre",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0016",
+      "display": "Ala Carte",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0017",
+      "display": "AlitraQ",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0018",
+      "display": "Aminoleban 450gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0019",
+      "display": "Anti Regurgitation Formula (AR)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0020",
+      "display": "Anti Regurgitation Formula (AR) - 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0021",
+      "display": "Anti Vomiting Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0022",
+      "display": "Baby 6-11 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0023",
+      "display": "Basic F",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0024",
+      "display": "Basic P",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0025",
+      "display": "BCAD 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0026",
+      "display": "BCAD 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0027",
+      "display": "Blackcurrant drink",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0028",
+      "display": "Bland",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0029",
+      "display": "Bland Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0030",
+      "display": "Bland Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0031",
+      "display": "Blenderised",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0032",
+      "display": "Blenderised Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0033",
+      "display": "Bone Marrow Transplant (BMT)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0034",
+      "display": "Boost Isocal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0035",
+      "display": "Caffein Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0036",
+      "display": "Caffein Free Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0037",
+      "display": "Caffine Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0038",
+      "display": "Calcilo XD Vanilla",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0039",
+      "display": "Calco 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0040",
+      "display": "Calorie Modification 1200kcal/day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0041",
+      "display": "Calorie Modification 2100kcal/day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0042",
+      "display": "Calorie Modification 2400kcal/day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0043",
+      "display": "CAPD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0044",
+      "display": "CAPD (Diabetic)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0045",
+      "display": "Carborie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0046",
+      "display": "Carborie - 300 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0047",
+      "display": "Ceprolac 1g Sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0048",
+      "display": "Ceprolac 300 gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0049",
+      "display": "Ceprolac 6.3 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0050",
+      "display": "Child 1-3 years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0051",
+      "display": "Child 4-6 years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0052",
+      "display": "Child 6mths - 1year",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0053",
+      "display": "Child 7-12 years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0054",
+      "display": "Children",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0055",
+      "display": "Children 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0056",
+      "display": "Children 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0057",
+      "display": "Children 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0058",
+      "display": "Chocolate milk UHT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0059",
+      "display": "Choice DM",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0060",
+      "display": "Chrysanthemum tea drink",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0061",
+      "display": "Clear Fluid Nutrition",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0062",
+      "display": "Clear Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0063",
+      "display": "Clear Liquid Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0064",
+      "display": "Clear Liquid Nutrition",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0065",
+      "display": "Clear Liquid Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0066",
+      "display": "COAD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0067",
+      "display": "Comidagen",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0068",
+      "display": "Comidagen - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0069",
+      "display": "Comidagen Plus",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0070",
+      "display": "Corn oil",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0071",
+      "display": "Cyclinex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0072",
+      "display": "Cyclinex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0073",
+      "display": "Diabetasol Cappucino 360 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0074",
+      "display": "Diabetasol Chocalate 360gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0075",
+      "display": "Diabetasol Chocolate 360 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0076",
+      "display": "Diabetic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0077",
+      "display": "Diabetic Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0078",
+      "display": "Diabetic Diet 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0079",
+      "display": "Diabetic Diet 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0080",
+      "display": "Diabetic Diet 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0081",
+      "display": "Diabetic H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0082",
+      "display": "Diabetic H Protein L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0083",
+      "display": "Diabetic H Protein L Cholesterol Vegeterian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0084",
+      "display": "Diabetic H Protein L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0085",
+      "display": "Diabetic H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0086",
+      "display": "Diabetic High Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0087",
+      "display": "Diabetic High Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0088",
+      "display": "Diabetic High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0089",
+      "display": "Diabetic High Protein Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0090",
+      "display": "Diabetic High Protein High Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0091",
+      "display": "Diabetic High Protein Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0092",
+      "display": "Diabetic High Protein Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0093",
+      "display": "Diabetic High Protein Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0094",
+      "display": "Diabetic High Protein Low Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0095",
+      "display": "Diabetic High Protein Low Salt Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0096",
+      "display": "Diabetic L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0097",
+      "display": "Diabetic L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0098",
+      "display": "Diabetic L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0099",
+      "display": "Diabetic L Fat Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0100",
+      "display": "Diabetic L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0101",
+      "display": "Diabetic L Phosphate Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0102",
+      "display": "Diabetic L Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0103",
+      "display": "Diabetic L Potassium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0104",
+      "display": "Diabetic L Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0105",
+      "display": "Diabetic L Protein L Phosph.Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0106",
+      "display": "Diabetic L Protein L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0107",
+      "display": "Diabetic L Protein L Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0108",
+      "display": "Diabetic L Protein L Potassium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0109",
+      "display": "Diabetic L Protein L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0110",
+      "display": "Diabetic L Protein L Salt L Potassium L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0111",
+      "display": "Diabetic L Protein L Salt L Potassium L Phosphate Vege",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0112",
+      "display": "Diabetic L Protein L Salt Vegetarianq",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0113",
+      "display": "Diabetic L Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0114",
+      "display": "Diabetic L Purine",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0115",
+      "display": "Diabetic L Purine Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0116",
+      "display": "Diabetic L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0117",
+      "display": "Diabetic L Salt H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0118",
+      "display": "Diabetic L Salt H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0119",
+      "display": "Diabetic L Salt L Chol L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0120",
+      "display": "Diabetic L Salt L Chol L Fat Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0121",
+      "display": "Diabetic L Salt L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0122",
+      "display": "Diabetic L Salt L Cholesterol L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0123",
+      "display": "Diabetic L Salt L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0124",
+      "display": "Diabetic L Salt L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0125",
+      "display": "Diabetic L Salt L Fat Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0126",
+      "display": "Diabetic L Salt L Potassium L Phosph",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0127",
+      "display": "Diabetic L Salt L Potassium L Phosph H Protein-",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0128",
+      "display": "Diabetic L Salt L Potassium L Phosph.H Protein Veg",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0129",
+      "display": "Diabetic L Salt L Potassium L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0130",
+      "display": "Diabetic L Salt L Potassium L Phosphate H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0131",
+      "display": "Diabetic L Salt L Potassium L Phosphate Veg",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0132",
+      "display": "Diabetic L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0133",
+      "display": "Diabetic Low Chol Low Fat Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0134",
+      "display": "Diabetic Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0135",
+      "display": "Diabetic Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0136",
+      "display": "Diabetic Low Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0137",
+      "display": "Diabetic Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0138",
+      "display": "Diabetic Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0139",
+      "display": "Diabetic Low Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0140",
+      "display": "Diabetic Low Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0141",
+      "display": "Diabetic Low Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0142",
+      "display": "Diabetic Low Protein Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0143",
+      "display": "Diabetic Low Protein Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0144",
+      "display": "Diabetic Low Protein Low Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0145",
+      "display": "Diabetic Low Protein Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0146",
+      "display": "Diabetic Low Protein Low Salt Low Potassium Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0147",
+      "display": "Diabetic Low Purine",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0148",
+      "display": "Diabetic Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0149",
+      "display": "Diabetic Low Salt Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0150",
+      "display": "Diabetic Low Salt High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0151",
+      "display": "Diabetic Low Salt Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0152",
+      "display": "Diabetic Low Salt Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0153",
+      "display": "Diabetic Low Salt Low Cholesterol Low Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0154",
+      "display": "Diabetic Low Salt Low Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0155",
+      "display": "Diabetic Low Salt Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0156",
+      "display": "Diabetic Low Salt Low Potassium Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0157",
+      "display": "Diabetic Low Salt Low Potassium Low Phosphate High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0158",
+      "display": "Diabetic Low Vitamin K Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0159",
+      "display": "Diabetic Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0160",
+      "display": "Dialysis Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0161",
+      "display": "Diben",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0162",
+      "display": "Disease Specific Cancer",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0163",
+      "display": "Disease Specific Diabetes",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0164",
+      "display": "Disease Specific Dialysis",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0165",
+      "display": "Disease Specific Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0166",
+      "display": "Disease Specific Liver",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0167",
+      "display": "Disease Specific Metabolic Stress",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0168",
+      "display": "Disease Specific Pre-Dialysis",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0169",
+      "display": "Disease Specific Respiratory",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0170",
+      "display": "Dugro Complete 600gm/box",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0171",
+      "display": "Dugro Sure Plus (Complete)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0172",
+      "display": "DX Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0173",
+      "display": "Enercal Plus 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0174",
+      "display": "Enercal Plus Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0175",
+      "display": "Enlive",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0176",
+      "display": "Ensure Chocolate - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0177",
+      "display": "Ensure Gold",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0178",
+      "display": "Ensure Gold Liquid - 237 ml / pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0179",
+      "display": "Ensure Gold Vanilla - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0180",
+      "display": "Ensure Plant Based 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0181",
+      "display": "Ensure Plus",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0182",
+      "display": "Ensure Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0183",
+      "display": "Ensure RTD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0184",
+      "display": "Ensure Wheat - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0185",
+      "display": "Enteral Feeding",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0186",
+      "display": "Enteral Feeding Nourishing",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0187",
+      "display": "Enteral Feeding Nourishing fluid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0188",
+      "display": "Faecal Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0189",
+      "display": "Faecal Fat Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0190",
+      "display": "Falkamin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0191",
+      "display": "Fat Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0192",
+      "display": "Fat Free Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0193",
+      "display": "Fat Modified Diet (Fat Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0194",
+      "display": "Fat Modified Diet (Low Fat Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0195",
+      "display": "FD (Complimentary)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0196",
+      "display": "FD (Toddler)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0197",
+      "display": "FDNonSpicy (Adult)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0198",
+      "display": "Fecal Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0199",
+      "display": "Follow Up Formula (FU)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0200",
+      "display": "Follow-up Powdered Formula (>12m.o.) - 900gm/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0201",
+      "display": "Fresubin Renal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0202",
+      "display": "Frisolac AR 400g",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0203",
+      "display": "Full cream milk UHT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0204",
+      "display": "Full Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0205",
+      "display": "Full Diet 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0206",
+      "display": "Full Diet 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0207",
+      "display": "Full Diet 6-12 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0208",
+      "display": "Full Diet 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0209",
+      "display": "Full Diet Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0210",
+      "display": "Full Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0211",
+      "display": "Full Term Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0212",
+      "display": "Glucerna - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0213",
+      "display": "Glucerna Chocolate 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0214",
+      "display": "Glucerna RPB",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0215",
+      "display": "Glucerna RTD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0216",
+      "display": "Glucerna RTD - 250 ml / tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0217",
+      "display": "Glucerna SR",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0218",
+      "display": "Glucerna Triple Care",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0219",
+      "display": "Glucerna Wheat 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0220",
+      "display": "Glutamine Plus",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0221",
+      "display": "Glutarex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0222",
+      "display": "Glutarex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0223",
+      "display": "Gluten Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0224",
+      "display": "Gluten Free Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0225",
+      "display": "Gucil",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0226",
+      "display": "Gucil - 160 gm/can",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0227",
+      "display": "H Calcium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0228",
+      "display": "H Calcium H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0229",
+      "display": "H Calcium H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0230",
+      "display": "H Calcium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0231",
+      "display": "H Calorie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0232",
+      "display": "H Calorie Vegeterian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0233",
+      "display": "H Fiber",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0234",
+      "display": "H Fiber H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0235",
+      "display": "H Fibre",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0236",
+      "display": "H Fibre H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0237",
+      "display": "H Fibre H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0238",
+      "display": "H Fibre Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0239",
+      "display": "H Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0240",
+      "display": "H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0241",
+      "display": "H Protein H Calorie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0242",
+      "display": "H Protein H Calorie L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0243",
+      "display": "H Protein H Calorie Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0244",
+      "display": "H Protein L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0245",
+      "display": "H Protein L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0246",
+      "display": "H Protein L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0247",
+      "display": "H Protein L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0248",
+      "display": "H Protein L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0249",
+      "display": "H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0250",
+      "display": "H-Ala Carte",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0251",
+      "display": "H-Baby 6-11 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0252",
+      "display": "H-Bland Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0253",
+      "display": "H-Blenderised",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0254",
+      "display": "H-Calorie Modification 1200kcal/day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0255",
+      "display": "H-Calorie Modification 2100kcal/day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0256",
+      "display": "H-Calorie Modification 2400kcal/day",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0257",
+      "display": "H-CAPD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0258",
+      "display": "H-CAPD Diabetic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0259",
+      "display": "H-Children 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0260",
+      "display": "H-Children 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0261",
+      "display": "H-Children 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0262",
+      "display": "H-Clear Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0263",
+      "display": "H-Diabetic Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0264",
+      "display": "H-Diabetic High Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0265",
+      "display": "H-Diabetic High Protein Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0266",
+      "display": "H-Diabetic High Protein High Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0267",
+      "display": "H-Diabetic High Protein Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0268",
+      "display": "H-Diabetic High Protein Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0269",
+      "display": "H-Diabetic High Protein Low Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0270",
+      "display": "H-Diabetic High Protein Low Salt Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0271",
+      "display": "H-Diabetic Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0272",
+      "display": "H-Diabetic Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0273",
+      "display": "H-Diabetic Low Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0274",
+      "display": "H-Diabetic Low Protein Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0275",
+      "display": "H-Diabetic Low Salt Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0276",
+      "display": "H-Diabetic Low Salt Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0277",
+      "display": "H-Diabetic Low Salt Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0278",
+      "display": "H-Diabetic Low Vitamin K Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0279",
+      "display": "H-Dialysis Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0280",
+      "display": "H-Fat Modified Diet (Fat Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0281",
+      "display": "H-Fat Modified Diet (Low Fat Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0282",
+      "display": "H-HDU (Dialysis Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0283",
+      "display": "H-Ketogenik",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0284",
+      "display": "H-Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0285",
+      "display": "H-Low Cholesterol Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0286",
+      "display": "H-Low Salt Low Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0287",
+      "display": "H-MAC",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0288",
+      "display": "H-Micronutrient Modified Diet (High Potassium Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0289",
+      "display": "H-Micronutrient Modified Diet (Low Copper Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0290",
+      "display": "H-Micronutrient Modified Diet (Low Oxalate Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0291",
+      "display": "H-Micronutrient Modified Diet (Low Phosphate Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0292",
+      "display": "H-Micronutrient Modified Diet (Low Potassium Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0293",
+      "display": "H-Micronutrient Modified Diet (Low Purine Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0294",
+      "display": "H-Micronutrient Modified Diet (Low Salt Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0295",
+      "display": "H-Micronutrient Modified Diet (Low Vitamin K Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0296",
+      "display": "H-Minced Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0297",
+      "display": "H-Miscellaneous (Gluten Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0298",
+      "display": "H-Miscellaneous (High Fiber Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0299",
+      "display": "H-Miscellaneous (Lactose Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0300",
+      "display": "H-Miscellaneous (Low Residue Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0301",
+      "display": "H-Miscellaneous (Post Gastrectomy Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0302",
+      "display": "H-Miscellaneous (Tonsilectomy Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0303",
+      "display": "H-Mixed Porridge",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0304",
+      "display": "H-Neutropenic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0305",
+      "display": "H-Non Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0306",
+      "display": "H-Normal Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0307",
+      "display": "H-Nourishing Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0308",
+      "display": "H-Pre Dialysis Renal Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0309",
+      "display": "H-Pre Dialysis Renal Diet Diabetic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0310",
+      "display": "H-Protein Modified Diet (High Protein)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0311",
+      "display": "H-Protein Modified Diet (Low Protein)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0312",
+      "display": "H-Soft Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0313",
+      "display": "H-Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0314",
+      "display": "H-Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0315",
+      "display": "H-Western",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0316",
+      "display": "HD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0317",
+      "display": "HD (Diabetic)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0318",
+      "display": "HDU Diabetic Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0319",
+      "display": "HDU Diabetic Diet Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0320",
+      "display": "HDU Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0321",
+      "display": "HDU Diet Vegeterian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0322",
+      "display": "Hemodialysis",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0323",
+      "display": "Hemodialysis, Diabetic Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0324",
+      "display": "Hexbio MCP Granule (Probiotic) - 3 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0325",
+      "display": "Hidangan Ringan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0326",
+      "display": "Hidangan Ringan (vegetarian)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0327",
+      "display": "High Calcium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0328",
+      "display": "High Calcium High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0329",
+      "display": "High Calorie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0330",
+      "display": "High Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0331",
+      "display": "High Fiber",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0332",
+      "display": "High Fiber High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0333",
+      "display": "High Iron",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0334",
+      "display": "High Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0335",
+      "display": "High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0336",
+      "display": "High Protein 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0337",
+      "display": "High Protein 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0338",
+      "display": "High Protein 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0339",
+      "display": "High Protein High Calorie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0340",
+      "display": "High Protein High Calorie 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0341",
+      "display": "High Protein High Calorie 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0342",
+      "display": "High Protein High Calorie 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0343",
+      "display": "High Protein Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0344",
+      "display": "High Protein Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0345",
+      "display": "HIV(M) - Paed Extensively Hydrolyzed Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0346",
+      "display": "HIV(M) - Powder Anti Regurgitate Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0347",
+      "display": "HIV(M) - Powdered Lactose Free Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0348",
+      "display": "HIV(M)-Human Milk Fortifier",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0349",
+      "display": "HIV(M)-Paediatric Amino Acid Based Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0350",
+      "display": "HIV(M)-Paediatric Complete Nutrition Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0351",
+      "display": "HIV(M)-Paediatric Elemental Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0352",
+      "display": "HIV(M)-Paediatric Low Fat Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0353",
+      "display": "HIV(M)-Powdered Full Term Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0354",
+      "display": "HIV(M)-Powdered Inborn Error of Metabolism",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0355",
+      "display": "HIV(M)-Powdered Premature Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0356",
+      "display": "HIV(M)-Powdered Semi Elemental Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0357",
+      "display": "HIV(M)-Powdered Soy Based Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0358",
+      "display": "HIV(M)-Special Paediatric Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0359",
+      "display": "Hominex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0360",
+      "display": "Human Milk Fortifier",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0361",
+      "display": "Human Milk Fortifier (HMF)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0362",
+      "display": "Human Milk Fortifier - 0.9 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0363",
+      "display": "Hyperemesis",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0364",
+      "display": "Hyperemesis Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0365",
+      "display": "Hyperemesis Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0366",
+      "display": "I-Valex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0367",
+      "display": "I-Valex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0368",
+      "display": "Infant Cereal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0369",
+      "display": "Infant Cereal Product",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0370",
+      "display": "Infant Formula (IF)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0371",
+      "display": "Infant Formula Ready To Feed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0372",
+      "display": "Infant Liquid Formula (0-12m.o.)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0373",
+      "display": "Infant Powdered Formula (0-12m.o)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0374",
+      "display": "Infant Powdered Formula (0-12m.o.) - 900gm/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0375",
+      "display": "Infatrini",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0376",
+      "display": "Infatrini 400mg/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0377",
+      "display": "Inflammatory Bowel Disease",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0378",
+      "display": "Isocal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0379",
+      "display": "Isocal Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0380",
+      "display": "Isosource 1.5 cal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0381",
+      "display": "Isosource Protein Fibre - 500ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0382",
+      "display": "Jevity",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0383",
+      "display": "Ketogenic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0384",
+      "display": "Ketogenic Diet 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0385",
+      "display": "Ketogenic Diet 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0386",
+      "display": "Ketogenic diet 6-12 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0387",
+      "display": "Ketogenic Diet 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0388",
+      "display": "Ketogenik",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0389",
+      "display": "Ketonex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0390",
+      "display": "Ketonex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0391",
+      "display": "Ketonia",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0392",
+      "display": "L Calcium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0393",
+      "display": "L Calcium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0394",
+      "display": "L Calorie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0395",
+      "display": "L Calorie Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0396",
+      "display": "L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0397",
+      "display": "L Cholesterol L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0398",
+      "display": "L Cholesterol L Salt L Vit K",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0399",
+      "display": "L Cholesterol L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0400",
+      "display": "L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0401",
+      "display": "L Copper",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0402",
+      "display": "L Copper Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0403",
+      "display": "L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0404",
+      "display": "L Fat L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0405",
+      "display": "L Fat L Salt L Chol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0406",
+      "display": "L Fat L Salt L Chol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0407",
+      "display": "L Fat L Salt L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0408",
+      "display": "L Fat L Salt L Cholesterol, L Vit K",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0409",
+      "display": "L Fat L Salt L Vit K",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0410",
+      "display": "L Fat L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0411",
+      "display": "L Fat Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0412",
+      "display": "L Fiber",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0413",
+      "display": "L Phosph.H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0414",
+      "display": "L Phosph.H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0415",
+      "display": "L Phosph.L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0416",
+      "display": "L Phosph.L Salt H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0417",
+      "display": "L Phosph.L Salt H Protein L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0418",
+      "display": "L Phosph.L Salt H Protein L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0419",
+      "display": "L Phosph.L Salt H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0420",
+      "display": "L Phosph.L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0421",
+      "display": "L Phosph.Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0422",
+      "display": "L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0423",
+      "display": "L Phosphate H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0424",
+      "display": "L Phosphate L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0425",
+      "display": "L Phosphate L Salt H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0426",
+      "display": "L Phosphate L Salt H Protein L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0427",
+      "display": "L Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0428",
+      "display": "L Potassium H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0429",
+      "display": "L Potassium H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0430",
+      "display": "L Potassium High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0431",
+      "display": "L Potassium L Phosph.",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0432",
+      "display": "L Potassium L Phosph.H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0433",
+      "display": "L Potassium L Phosph.H Protein L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0434",
+      "display": "L Potassium L Phosph.H Protein L Salt L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0435",
+      "display": "L Potassium L Phosph.H Protein L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0436",
+      "display": "L Potassium L Phosph.H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0437",
+      "display": "L Potassium L Phosph.L Salt H Protein L Cholest Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0438",
+      "display": "L Potassium L Phosph.Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0439",
+      "display": "L Potassium L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0440",
+      "display": "L Potassium L Phosphate H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0441",
+      "display": "L Potassium L Phosphate H Protein L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0442",
+      "display": "L Potassium L Phosphate L Salt H Protein L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0443",
+      "display": "L Potassium L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0444",
+      "display": "L Potassium L Salt H Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0445",
+      "display": "L Potassium L Salt H Protein L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0446",
+      "display": "L Potassium L Salt H Protein L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0447",
+      "display": "L Potassium L Salt H Protein L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0448",
+      "display": "L Potassium L Salt H Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0449",
+      "display": "L Potassium L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0450",
+      "display": "L Potassium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0451",
+      "display": "L Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0452",
+      "display": "L Protein L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0453",
+      "display": "L Protein L Salt L Phosph.",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0454",
+      "display": "L Protein L Salt L Phosph.Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0455",
+      "display": "L Protein L Salt L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0456",
+      "display": "L Protein L Salt L Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0457",
+      "display": "L Protein L Salt L Potassium L Phosph.",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0458",
+      "display": "L Protein L Salt L Potassium L Phosph.Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0459",
+      "display": "L Protein L Salt L Potassium L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0460",
+      "display": "L Protein L Salt L Potassium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0461",
+      "display": "L Protein L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0462",
+      "display": "L Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0463",
+      "display": "L Protein, L Salt, L Potassium, L Phosphate, L Purine",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0464",
+      "display": "L Purine",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0465",
+      "display": "L Purine L Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0466",
+      "display": "L Purine L Cholesterol Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0467",
+      "display": "L Purine L Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0468",
+      "display": "L Purine L Fat Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0469",
+      "display": "L Purine L Phosph.",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0470",
+      "display": "L Purine L Phosph.Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0471",
+      "display": "L Purine L Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0472",
+      "display": "L Purine L Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0473",
+      "display": "L Purine L Potassium Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0474",
+      "display": "L Purine L Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0475",
+      "display": "L Purine L Protein Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0476",
+      "display": "L Purine L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0477",
+      "display": "L Purine L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0478",
+      "display": "L Purine Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0479",
+      "display": "L Residue Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0480",
+      "display": "L Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0481",
+      "display": "L Salt Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0482",
+      "display": "Lactose Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0483",
+      "display": "Lactose Free (LF) Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0484",
+      "display": "Lactose Free Formula - 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0485",
+      "display": "Lactose Free Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0486",
+      "display": "LMD",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0487",
+      "display": "Low Calcium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0488",
+      "display": "Low Calorie",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0489",
+      "display": "Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0490",
+      "display": "Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0491",
+      "display": "Low Cholesterol Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0492",
+      "display": "Low Cholesterol Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0493",
+      "display": "Low Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0494",
+      "display": "Low Fat 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0495",
+      "display": "Low Fat 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0496",
+      "display": "Low Fat 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0497",
+      "display": "Low Fat Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0498",
+      "display": "Low Fat Low Salt Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0499",
+      "display": "Low fat milk UHT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0500",
+      "display": "Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0501",
+      "display": "Low Phosphate High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0502",
+      "display": "Low Phosphate Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0503",
+      "display": "Low Phosphate Low Salt High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0504",
+      "display": "Low Phosphate Low Salt Low Cholesterol High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0505",
+      "display": "Low Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0506",
+      "display": "Low Potassium High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0507",
+      "display": "Low Potassium Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0508",
+      "display": "Low Potassium Low Phosphate High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0509",
+      "display": "Low Potassium Low Phosphate low Cholesterol High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0510",
+      "display": "Low Potassium Low Phosphate Low Salt High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0511",
+      "display": "Low Potassium Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0512",
+      "display": "Low Potassium Low Salt Low Cholesterol High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0513",
+      "display": "Low Potasssium Low Salt High Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0514",
+      "display": "Low Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0515",
+      "display": "Low Protein 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0516",
+      "display": "Low Protein 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0517",
+      "display": "Low Protein 6-12 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0518",
+      "display": "Low Protein 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0519",
+      "display": "Low Protein Diet (Metabolic)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0520",
+      "display": "Low Protein Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0521",
+      "display": "Low Protein Low Salt Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0522",
+      "display": "Low Protein Low Salt Low Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0523",
+      "display": "Low Protein Low Salt Low Potassium Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0524",
+      "display": "Low Purine",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0525",
+      "display": "Low Purine Low Cholesterol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0526",
+      "display": "Low Purine Low Fat",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0527",
+      "display": "Low Purine Low Phosphate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0528",
+      "display": "Low Purine Low Potassium",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0529",
+      "display": "Low Purine Low Protein",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0530",
+      "display": "Low Purine Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0531",
+      "display": "Low Residue",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0532",
+      "display": "Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0533",
+      "display": "Low Salt 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0534",
+      "display": "Low Salt 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0535",
+      "display": "Low Salt 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0536",
+      "display": "Low Salt Low Chol",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0537",
+      "display": "Low Vit K Low Salt",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0538",
+      "display": "Low Vitamin K",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0539",
+      "display": "Lychee drink",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0540",
+      "display": "MAC",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0541",
+      "display": "MAC Normal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0542",
+      "display": "MAC Normal - NICU",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0543",
+      "display": "MAC Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0544",
+      "display": "MAC Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0545",
+      "display": "Mamex Pepti",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0546",
+      "display": "Maple Syrup Urine Disease",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0547",
+      "display": "Mashed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0548",
+      "display": "MCT oil",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0549",
+      "display": "MCT Oil - 120 ml/bottle",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0550",
+      "display": "Metabolic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0551",
+      "display": "Micronutrient Modified Diet (High Potassium Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0552",
+      "display": "Micronutrient Modified Diet (Low Copper Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0553",
+      "display": "Micronutrient Modified Diet (Low Oxalate Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0554",
+      "display": "Micronutrient Modified Diet (Low Phosphate Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0555",
+      "display": "Micronutrient Modified Diet (Low Potassium Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0556",
+      "display": "Micronutrient Modified Diet (Low Purine Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0557",
+      "display": "Micronutrient Modified Diet (Low Salt Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0558",
+      "display": "Micronutrient Modified Diet (Low Vitamin K Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0559",
+      "display": "Minced",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0560",
+      "display": "Minced Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0561",
+      "display": "Minced Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0562",
+      "display": "Miralac 300 gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0563",
+      "display": "Miralac 6.3 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0564",
+      "display": "Miscellaneous (Gluten Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0565",
+      "display": "Miscellaneous (High Fiber Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0566",
+      "display": "Miscellaneous (Lactose Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0567",
+      "display": "Miscellaneous (Low Residue Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0568",
+      "display": "Miscellaneous (Post Gastrectomy Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0569",
+      "display": "Miscellaneous (Tonsilectomy Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0570",
+      "display": "Mixed Porridge",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0571",
+      "display": "Mixed Porridge Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0572",
+      "display": "Morning Snack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0573",
+      "display": "Mother Accompanied Child (MAC)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0574",
+      "display": "Myotein - 300 gm/can",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0575",
+      "display": "Myotein - 6.3 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0576",
+      "display": "Myotein Plus",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0577",
+      "display": "Myotein Plus - 300 gm/can",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0578",
+      "display": "Myotein Plus - 5.4 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0579",
+      "display": "Myotein Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0580",
+      "display": "Myotein Sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0581",
+      "display": "Nan LF",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0582",
+      "display": "Nan LF 400g",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0583",
+      "display": "Neocate - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0584",
+      "display": "Neocate Advance",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0585",
+      "display": "Neocate LCP",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0586",
+      "display": "Neomune 400 gm",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0587",
+      "display": "Nepro",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0588",
+      "display": "Nepro HP - 220 ml/bottle",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0589",
+      "display": "Nestle Boost",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0590",
+      "display": "Neutropenic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0591",
+      "display": "Nil By Mouth",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0592",
+      "display": "Non Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0593",
+      "display": "Non-dialysis Renal Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0594",
+      "display": "Non-dialysis Renal Diet (Diabetic)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0595",
+      "display": "Normal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0596",
+      "display": "Normal Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0597",
+      "display": "Normal Diet - Makan Tengahari",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0598",
+      "display": "Normal Diet - Minum Petang",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0599",
+      "display": "Normal Diet - Sarapan Pagi",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0600",
+      "display": "Normal Non Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0601",
+      "display": "Normal Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0602",
+      "display": "Normal Western",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0603",
+      "display": "Nourishing Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0604",
+      "display": "Nova ActivMax Junior",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0605",
+      "display": "Novalac AR 400g",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0606",
+      "display": "Novalac Novarice 800g",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0607",
+      "display": "Novarice - 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0608",
+      "display": "Novasource Renal",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0609",
+      "display": "Novasource Renal - 200 ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0610",
+      "display": "Nutren Diabetic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0611",
+      "display": "Nutren Diabetic - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0612",
+      "display": "Nutren Diabetic Plus - 200ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0613",
+      "display": "Nutren Fibre",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0614",
+      "display": "Nutren Fibre - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0615",
+      "display": "Nutren Junior - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0616",
+      "display": "Nutren Optimum - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0617",
+      "display": "Nutren Optimum powder Osmolite HN",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0618",
+      "display": "Nutricomp",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0619",
+      "display": "Nutrien Junior",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0620",
+      "display": "OA 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0621",
+      "display": "OA 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0622",
+      "display": "Optimaxe Lite 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0623",
+      "display": "Oral Impact Powder - 74 gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0624",
+      "display": "Osmolite 1cal RTD - 237 ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0625",
+      "display": "P-Ala Carte",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0626",
+      "display": "P-Bland Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0627",
+      "display": "P-Blenderised",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0628",
+      "display": "P-Clear Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0629",
+      "display": "P-Diabetic Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0630",
+      "display": "P-Diabetic High Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0631",
+      "display": "P-Diabetic High Protein Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0632",
+      "display": "P-Diabetic High Protein High Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0633",
+      "display": "P-Diabetic High Protein Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0634",
+      "display": "P-Diabetic High Protein Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0635",
+      "display": "P-Diabetic High Protein Low Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0636",
+      "display": "P-Diabetic High Protein Low Salt Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0637",
+      "display": "P-Diabetic Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0638",
+      "display": "P-Diabetic Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0639",
+      "display": "P-Diabetic Low Potassium Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0640",
+      "display": "P-Diabetic Low Protein Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0641",
+      "display": "P-Diabetic Low Salt Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0642",
+      "display": "P-Diabetic Low Salt Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0643",
+      "display": "P-Diabetic Low Salt Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0644",
+      "display": "P-Diabetic Low Vitamin K Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0645",
+      "display": "P-Dialysis Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0646",
+      "display": "P-Fat Modified Diet (Fat Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0647",
+      "display": "P-Fat Modified Diet (Low Fat Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0648",
+      "display": "P-Ketogenik",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0649",
+      "display": "P-Low Cholesterol Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0650",
+      "display": "P-Low Cholesterol Low Fat Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0651",
+      "display": "P-Micronutrient Modified Diet (High Potassium Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0652",
+      "display": "P-Micronutrient Modified Diet (Low Copper Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0653",
+      "display": "P-Micronutrient Modified Diet (Low Oxalate Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0654",
+      "display": "P-Micronutrient Modified Diet (Low Phosphate Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0655",
+      "display": "P-Micronutrient Modified Diet (Low Potassium Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0656",
+      "display": "P-Micronutrient Modified Diet (Low Purine Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0657",
+      "display": "P-Micronutrient Modified Diet (Low Salt Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0658",
+      "display": "P-Micronutrient Modified Diet (Low Vitamin K Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0659",
+      "display": "P-Minced Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0660",
+      "display": "P-Miscellaneous (Gluten Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0661",
+      "display": "P-Miscellaneous (High Fiber Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0662",
+      "display": "P-Miscellaneous (Lactose Free Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0663",
+      "display": "P-Miscellaneous (Low Residue Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0664",
+      "display": "P-Miscellaneous (Post Gastrectomy Diet)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0665",
+      "display": "P-Mixed Porridge",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0666",
+      "display": "P-Non Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0667",
+      "display": "P-Nourishing Liquid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0668",
+      "display": "P-Pre Dialysis Renal Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0669",
+      "display": "P-Pre dialysis Renal Diet Diabetic",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0670",
+      "display": "P-Protein Modified Diet (High Protein)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0671",
+      "display": "P-Protein Modified Diet (Low Protein)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0672",
+      "display": "P-Soft Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0673",
+      "display": "P-Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0674",
+      "display": "P-Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0675",
+      "display": "Paed Extensively Hydrolyzed Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0676",
+      "display": "Paediatric Amino Acid Based Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0677",
+      "display": "Paediatric Complete Nutrition Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0678",
+      "display": "Paediatric Complete Nutrition Formula (1 - 10 yr)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0679",
+      "display": "Paediatric Elemental Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0680",
+      "display": "Paediatric Elemental Formula (1 - 10 yr)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0681",
+      "display": "Paediatric Low Fat Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0682",
+      "display": "Pediasure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0683",
+      "display": "Pediasure - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0684",
+      "display": "Pediasure Chocolate",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0685",
+      "display": "Pediasure Vanilla",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0686",
+      "display": "Pediatric Semi Elemental Formula (1 - 10 yr)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0687",
+      "display": "Peptamen - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0688",
+      "display": "Peptamen AF",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0689",
+      "display": "Peptamen AF - 250ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0690",
+      "display": "Peptamen Junior",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0691",
+      "display": "Peptamen Junior - 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0692",
+      "display": "Peptamen Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0693",
+      "display": "Perative",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0694",
+      "display": "Phenex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0695",
+      "display": "Phenex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0696",
+      "display": "Phenyl-Free 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0697",
+      "display": "Phenyl-Free 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0698",
+      "display": "Phenylketonuria",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0699",
+      "display": "Polycose",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0700",
+      "display": "Portagen",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0701",
+      "display": "Portagen 410gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0702",
+      "display": "Powder Anti Regurgitate Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0703",
+      "display": "Powdered Anti Vomiting Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0704",
+      "display": "Powdered Elemental Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0705",
+      "display": "Powdered Full Term Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0706",
+      "display": "Powdered Inborn Error of Metabolism",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0707",
+      "display": "Powdered Inborn Error of Metabolism Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0708",
+      "display": "Powdered Infant Formula 0 -12 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0709",
+      "display": "Powdered Infant Formula above 1 yr",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0710",
+      "display": "Powdered Infant Formula For HIV Infected Mother",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0711",
+      "display": "Powdered Lactose Free Infant formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0712",
+      "display": "Powdered Lactose Free Infant formula 0 - 12 months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0713",
+      "display": "Powdered Lactose Free Infant formula above 1 yr",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0714",
+      "display": "Powdered Premature Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0715",
+      "display": "Powdered Semi Elemental Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0716",
+      "display": "Powdered Soy Based Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0717",
+      "display": "Powdered Soy Based Infant Formula 1 yr above",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0718",
+      "display": "Powdered Soy Based, Milk free Infant Formula 0 - 12 months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0719",
+      "display": "Premature Formula (Prem)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0720",
+      "display": "Premature Formula Ready To Feed",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0721",
+      "display": "Premature Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0722",
+      "display": "Premature Liquid Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0723",
+      "display": "Premature Powdered Formula - 400 gm/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0724",
+      "display": "ProMod",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0725",
+      "display": "Prophree",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0726",
+      "display": "Propimex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0727",
+      "display": "Propimex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0728",
+      "display": "Prosure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0729",
+      "display": "Prosure - 380 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0730",
+      "display": "Protegen - 50 ml/bottle",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0731",
+      "display": "Protein Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0732",
+      "display": "Protein Modified Diet (High Protein)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0733",
+      "display": "Protein Modified Diet (Low Protein)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0734",
+      "display": "Protemed 300gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0735",
+      "display": "Protemed 6.25gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0736",
+      "display": "ProviteXtra",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0737",
+      "display": "Pulmocare",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0738",
+      "display": "Puree",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0739",
+      "display": "RCF",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0740",
+      "display": "Renal Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0741",
+      "display": "Renomed HP 237 ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0742",
+      "display": "Renopro HP 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0743",
+      "display": "Renopro LP 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0744",
+      "display": "Resource Fruit Beverage - 200 ml/pack",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0745",
+      "display": "ReSource Fruite Beverage",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0746",
+      "display": "RTF Anti Vomiting Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0747",
+      "display": "RTF Full Term Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0748",
+      "display": "RTF Lactose Free Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0749",
+      "display": "RTF Premature Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0750",
+      "display": "RTF Semi Elemental Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0751",
+      "display": "RTF Soy Based Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0752",
+      "display": "Sahur",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0753",
+      "display": "Salycylate Free",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0754",
+      "display": "Salycylate Free Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0755",
+      "display": "Semi Elemental Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0756",
+      "display": "Semital 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0757",
+      "display": "Similac LF 400g",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0758",
+      "display": "Similac Neosure",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0759",
+      "display": "Single Nutrient Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0760",
+      "display": "Single Nutrient Supplement Carbohydrate Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0761",
+      "display": "Single Nutrient Supplement Fat Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0762",
+      "display": "Single Nutrient Supplement Protein Supplement",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0763",
+      "display": "Skimmed milk sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0764",
+      "display": "Soft Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0765",
+      "display": "Soft Diet 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0766",
+      "display": "Soft Diet 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0767",
+      "display": "Soft Diet 6-11 Months",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0768",
+      "display": "Soft Diet 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0769",
+      "display": "Soy Based Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0770",
+      "display": "Soy oil",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0771",
+      "display": "Soya Based Formula - 400gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0772",
+      "display": "Soya Based Infant Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0773",
+      "display": "Soybean milk drink",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0774",
+      "display": "Special Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0775",
+      "display": "Special Paediatric Formula",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0776",
+      "display": "Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0777",
+      "display": "Strawberry milk UHT",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0778",
+      "display": "Suplement D 400 gm/tin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0779",
+      "display": "Suplena",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0780",
+      "display": "Supportan",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0781",
+      "display": "Supporton",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0782",
+      "display": "Sustinex Carbomax 300gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0783",
+      "display": "Sustinex Whey Protein Concentrate 300gm /tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0784",
+      "display": "Sustinex Whey Protein Concentrate 6.3gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0785",
+      "display": "Sustinex Whey Protein Isolate 300gm/tub",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0786",
+      "display": "Sustinex Whey Protein Plus 6.3gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0787",
+      "display": "Technonutri Whey Protein - 6.3gm/sachet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0788",
+      "display": "TEST",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0789",
+      "display": "Thixer",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0790",
+      "display": "Thixer - 300 gm/can",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0791",
+      "display": "Tonsillectomy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0792",
+      "display": "Tonsillectomy 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0793",
+      "display": "Tonsillectomy 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0794",
+      "display": "Tonsillectomy 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0795",
+      "display": "Tonsillectomy Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0796",
+      "display": "Tyrex 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0797",
+      "display": "Tyrex 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0798",
+      "display": "Vanillymandelic Acid Test",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0799",
+      "display": "Vanillymandelic Acid Test (VMA)",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0800",
+      "display": "Vanillymandelic Acid Test Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0801",
+      "display": "Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0802",
+      "display": "Vegetarian 1-3 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0803",
+      "display": "Vegetarian 4-6 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0804",
+      "display": "Vegetarian 7-12 Years",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0805",
+      "display": "Vegetarian Non Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0806",
+      "display": "Vegetarian Spicy",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0807",
+      "display": "Vegetarian Western",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0808",
+      "display": "Vethionine L-Methionine USP Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0809",
+      "display": "Veucin L-Isoleucine USP Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0810",
+      "display": "Vevalin L-Valine USP Powder",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0811",
+      "display": "Vital 1.5kcal - 200 ml/bottle",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0812",
+      "display": "Vutycid",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0813",
+      "display": "Warfarin",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0814",
+      "display": "Warfarin Vegetarian",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0815",
+      "display": "Weaning",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0816",
+      "display": "Weaning Diet",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0817",
+      "display": "Western",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10090018"
+        },
+        {
+          "code": "reportedBy",
+          "valueCode": "11-10010019"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0818",
+      "display": "WND 1",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    },
+    {
+      "code": "DIET-0819",
+      "display": "WND 2",
+      "property": [
+        {
+          "code": "reportedBy",
+          "valueCode": "11-06050013"
+        }
+      ]
+    }
+  ]
+}

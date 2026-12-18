@@ -119,6 +119,12 @@ fi
 echo 'Checking for duplicate artefacts across migrated and FSH-generated streams...'
 run_collision_audit
 
+# Flat-table downloads (CSV, and Parquet when pyarrow is installed) for every
+# terminology artefact. Must run after SUSHI, which writes fsh-generated/resources,
+# and before the Publisher, which copies input/images to the site.
+echo 'Exporting terminology tables (CSV / Parquet)...'
+run_python_script "export-terminology-tables.py" "Python is required to export terminology tables."
+
 PUBLISHER_JAR="$ROOT_DIR/input-cache/publisher.jar"
 if [[ ! -f "$PUBLISHER_JAR" ]]; then
   curl -L https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -o "$PUBLISHER_JAR"
